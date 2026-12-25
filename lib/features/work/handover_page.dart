@@ -32,26 +32,26 @@ class _HandoverPageState extends State<HandoverPage> {
   static List<Task> _jobs(Db db, String id) =>
       [for (final r in db.all('SELECT * FROM tasks WHERE patient_id = ? AND done IS NULL ORDER BY urgent DESC, due IS NULL, due', [id])) Task(r)];
 
-  static String _job(Task t) => '${t.urgent ? '(urgent) ' : ''}${t.title}${t.due == null ? '' : ', ${midSentence(fmtDayTime(t.due!))}'}';
+  static String _job(Task t, {bool export = false}) => '${t.urgent ? '(urgent) ' : ''}${t.title}${t.due == null ? '' : ', ${export ? fmtStamp(t.due!) : midSentence(fmtDayTime(t.due!))}'}';
 
   Future<void> _export(List<Patient> l, {required bool pdf}) async {
     final s = context.session, db = s.db;
     if (l.isEmpty) return toast(context, 'Tick at least one patient first.');
     if (!pdf) {
       return shareText([
-        'Handover, ${midSentence(fmtDayTime(DateTime.now()))}${s.settings.name.isEmpty ? '' : ', ${s.settings.name}'}',
+        'Handover, ${fmtStamp(DateTime.now())}${s.settings.name.isEmpty ? '' : ', ${s.settings.name}'}',
         for (final p in l)
           [
             '',
             '${p.severity.label.toUpperCase()}: ${[p.name, p.ageSex, p.place].where((x) => x.isNotEmpty).join(', ')}',
             if (p.diagnosis != null || p.plan != null) 'Summary: ${[?p.diagnosis, ?p.plan].join('. ')}',
             if (p.allergies != null) 'Allergies: ${p.allergies}',
-            for (final t in _jobs(db, p.id)) '[ ] ${_job(t)}',
+            for (final t in _jobs(db, p.id)) '[ ] ${_job(t, export: true)}',
             if (db.kv('handover.${p.id}') case final w?) 'Watch for: $w',
           ].join('\n'),
       ].join('\n'));
     }
-    final d = PdfDoc(title: 'Handover', subtitle: fmtDayTime(DateTime.now()), landscape: true)
+    final d = PdfDoc(title: 'Handover', subtitle: fmtStamp(DateTime.now()), landscape: true)
       ..table(
         const ['Severity', 'Patient', 'Summary', 'To do', 'Watch for'],
         [
@@ -60,7 +60,7 @@ class _HandoverPageState extends State<HandoverPage> {
               p.severity.label,
               [p.name, p.ageSex, ?p.mrn, p.place].where((x) => x.isNotEmpty).join('\n'),
               [?p.diagnosis, ?p.plan, if (p.allergies != null) 'Allergies: ${p.allergies}'].join('\n'),
-              _jobs(db, p.id).map((t) => '[ ] ${_job(t)}').join('\n'),
+              _jobs(db, p.id).map((t) => '[ ] ${_job(t, export: true)}').join('\n'),
               db.kv('handover.${p.id}') ?? '',
             ]
         ],

@@ -31,7 +31,7 @@ class _HistoryPreviewState extends State<HistoryPreview> {
 
     Future<void> pdf(bool print) async {
       final settings = context.session.settings;
-      final d = PdfDoc(title: '${widget.template.name} history', subtitle: fmtDayTime(DateTime.now()));
+      final d = PdfDoc(title: '${widget.template.name} history', subtitle: fmtStamp(DateTime.now()));
       if (p != null) d.patientBox(p, deidentified: _anon);
       for (final s in doc) {
         d.heading(s.title);

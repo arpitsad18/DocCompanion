@@ -303,7 +303,7 @@ class _CameraPageState extends State<CameraPage> with WidgetsBindingObserver {
     final m = context.db.byId('media', _shots.last.id);
     return Semantics(
       button: true,
-      label: 'Sort ${_shots.length} photos',
+      label: _shots.length == 1 ? 'Sort 1 photo' : 'Sort ${_shots.length} photos',
       child: GestureDetector(
         onTap: _done,
         child: Stack(clipBehavior: Clip.none, children: [

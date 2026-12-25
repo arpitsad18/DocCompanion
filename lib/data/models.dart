@@ -141,7 +141,7 @@ extension type Recording(Rec r) implements Object {
   /// `recording` (or cut short), `saved`, `transcribed`.
   String get state => r['state'] as String;
   bool get consent => r['consent'] == 1;
-  String get label => title ?? '${kind.label}, ${fmtDayTime(started)}';
+  String get label => title ?? '${kind.label}, ${fmtShortDate(started)}, ${fmtTime(started)}';
 
   List<Utterance>? get transcript {
     final t = r['transcript'] as String?;
@@ -323,6 +323,11 @@ extension type LogEntry(Rec r) implements Object {
 String fmtTime(DateTime d) => DateFormat.Hm().format(d);
 String fmtDate(DateTime d) => DateFormat('d MMM y').format(d);
 String fmtShortDate(DateTime d) => d.year == DateTime.now().year ? DateFormat('d MMM').format(d) : fmtDate(d);
+/// For anything that leaves the app or is kept as text: "today" means nothing
+/// on paper, so documents always carry the full date.
+String fmtStamp(DateTime d) => '${fmtDate(d)}, ${fmtTime(d)}';
+
+/// For the screen only.
 String fmtDayTime(DateTime d) => '${fmtDay(d)}, ${fmtTime(d)}';
 
 DateTime dayOf(DateTime d) => DateTime(d.year, d.month, d.day);

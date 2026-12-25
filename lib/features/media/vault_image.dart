@@ -39,7 +39,7 @@ class VaultThumb extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Semantics(
-        label: '${m.category.label}, ${m.label}, ${fmtShortDate(m.taken)}',
+        label: '${{m.category.label, m.label}.join(', ')}, ${fmtShortDate(m.taken)}',
         image: true,
         excludeSemantics: true,
         child: ClipRRect(

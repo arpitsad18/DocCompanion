@@ -1,3 +1,6 @@
+import 'dart:async';
+import 'dart:math' show max;
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -306,15 +309,113 @@ Future<T?> showDcSheet<T>(BuildContext context, {required String title, required
       ),
     );
 
+OverlayEntry? _toast;
+
+/// A short message. It sits above everything, because a sheet or dialog covers
+/// the page's own snack bars and the message would be lost behind it.
 void toast(BuildContext context, String message, {String? action, VoidCallback? onAction}) {
-  ScaffoldMessenger.of(context)
-    ..hideCurrentSnackBar()
-    ..showSnackBar(SnackBar(
-      content: Text(message),
-      persist: false,
-      duration: Duration(seconds: action == null ? 3 : 5),
-      action: action == null ? null : SnackBarAction(label: action, onPressed: onAction!),
-    ));
+  final overlay = Navigator.maybeOf(context, rootNavigator: true)?.overlay;
+  if (overlay == null) return;
+  if (_toast?.mounted ?? false) _toast!.remove();
+  late final OverlayEntry entry;
+  entry = OverlayEntry(
+    builder: (_) => _Toast(
+      message: message,
+      action: action,
+      onAction: onAction,
+      onDone: () {
+        if (entry.mounted) entry.remove();
+        if (identical(_toast, entry)) _toast = null;
+      },
+    ),
+  );
+  overlay.insert(_toast = entry);
+}
+
+class _Toast extends StatefulWidget {
+  const _Toast({required this.message, required this.onDone, this.action, this.onAction});
+  final String message;
+  final String? action;
+  final VoidCallback? onAction;
+  final VoidCallback onDone;
+
+  @override
+  State<_Toast> createState() => _ToastState();
+}
+
+class _ToastState extends State<_Toast> with SingleTickerProviderStateMixin {
+  late final _in = AnimationController(vsync: this, duration: const Duration(milliseconds: 180))..forward();
+
+  // Long enough to read: longer messages, and ones with a button, stay longer.
+  late final _timer = Timer(Duration(milliseconds: (2200 + widget.message.length * 45).clamp(3000, 8000) + (widget.action == null ? 0 : 2000)), () async {
+    await _in.reverse();
+    widget.onDone();
+  });
+
+  @override
+  void initState() {
+    super.initState();
+    _timer;
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    _in.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final m = MediaQuery.of(context), dc = context.dc;
+    return Positioned(
+      left: 16,
+      right: 16,
+      // Clear of the tab bar, the main button on a page, and the keyboard.
+      bottom: 88 + max(m.viewInsets.bottom, m.viewPadding.bottom),
+      child: FadeTransition(
+        opacity: _in,
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 560),
+            child: Semantics(
+              liveRegion: true,
+              container: true,
+              child: Material(
+                color: dc.ink,
+                elevation: 6,
+                borderRadius: BorderRadius.circular(14),
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 18, right: 8),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 52),
+                    child: Row(children: [
+                      Expanded(
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 13),
+                          child: Text(widget.message, style: context.t.body.copyWith(color: dc.bg)),
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      if (widget.action != null)
+                        TextButton(
+                          style: TextButton.styleFrom(foregroundColor: Theme.of(context).snackBarTheme.actionTextColor),
+                          onPressed: () {
+                            widget.onAction!();
+                            widget.onDone();
+                          },
+                          child: Text(widget.action!),
+                        ),
+                    ]),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 Future<bool> confirm(BuildContext context,

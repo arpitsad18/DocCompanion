@@ -652,7 +652,7 @@ final calculators = <Calc>[
     final now = DateTime.now();
     final days = DateTime.utc(now.year, now.month, now.day).difference(DateTime.utc(l.year, l.month, l.day)).inDays - adj;
     return Res(fmtDate(plus(280)), lines: [
-      if (days >= 0 && days <= 308) 'Today: ${days ~/ 7} weeks ${days % 7} days' else 'Check the date: that would be ${days ~/ 7} weeks.',
+      if (days >= 0 && days <= 308) 'On ${fmtDate(now)}: ${days ~/ 7} weeks ${days % 7} days' else 'Check the date: that would be ${days ~/ 7} weeks.',
       'First-trimester scan window: ${fmtDate(plus(11 * 7))} to ${fmtDate(plus(13 * 7 + 6))}',
       'Anomaly scan: ${fmtDate(plus(18 * 7))} to ${fmtDate(plus(20 * 7 + 6))}',
       'Term (37 weeks): ${fmtDate(plus(37 * 7))}',

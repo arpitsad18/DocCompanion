@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:math' show max;
 
 import 'package:local_auth/local_auth.dart';
 import 'package:material_ui/material_ui.dart';
@@ -136,7 +137,11 @@ class _SettingsPageState extends State<SettingsPage> {
           RowGroup(children: [
             block(
               'Lock when I leave the app for',
-              Choice(options: const {0: 'Any time', 60: '1 minute', 300: '5 minutes', 900: '15 minutes'}, value: s.lockAfter, onChanged: (v) => s.lockAfter = v),
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Choice(options: const {0: 'Any time', 60: '1 minute', 300: '5 minutes', 900: '15 minutes'}, value: s.lockAfter, onChanged: (v) => s.lockAfter = v),
+                const SizedBox(height: 8),
+                Text('It also locks when nobody touches it for ${max(2, s.lockAfter ~/ 60)} minutes, unless it’s recording.', style: context.t.small),
+              ]),
             ),
             toggle('Unlock with fingerprint or face', _bioAvailable ? 'The PIN always works too' : 'Set one up in your phone’s settings first', _bio ?? false,
                 _bio == null || (!_bioAvailable && !_bio!) ? null : _toggleBio),

@@ -14,6 +14,8 @@ import 'package:doc_companion/features/patients/patient_page.dart';
 import 'package:doc_companion/features/research/pubmed.dart';
 import 'package:doc_companion/features/schedule/reminders.dart';
 import 'package:doc_companion/features/settings/sample_data.dart';
+import 'package:doc_companion/features/tools/calc.dart';
+import 'package:doc_companion/features/tools/calculators.dart';
 import 'package:doc_companion/features/voice/transcriber.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -181,6 +183,27 @@ void main() {
       final plain = await size('Noradrenaline 0.1 \u00b5g/kg/min → 0.2');
       expect(await size('नमस्ते'), greaterThan(plain)); // carries the notice
     });
+  });
+
+  test('documents and saved labels never say "today"', () {
+    final now = DateTime.now();
+    expect(fmtStamp(now), startsWith('${now.day} '));
+    expect(fmtStamp(now), contains('${now.year}'));
+    final r = Recording({'id': 'x', 'kind': 'visit', 'started': now.millisecondsSinceEpoch});
+    expect(r.label, isNot(contains('oday')));
+    final edd = calcById['edd']!;
+    expect(edd.run(V({...edd.initial, 'lmp': now.subtract(const Duration(days: 70))})).text, allOf(contains('10 weeks 0 days'), isNot(contains('Today'))));
+    // Exports are built from strings, so check the source: relative dates are for the screen.
+    for (final (file, from) in [
+      ('lib/features/patients/patient_page.dart', 'Future<dynamic> patientPdf('),
+      ('lib/features/history/history_export.dart', ''),
+      ('lib/core/pdf.dart', ''),
+      ('lib/features/work/cme_page.dart', '_export('),
+      ('lib/features/work/logbook_page.dart', '_export('),
+    ]) {
+      final src = File(file).readAsStringSync();
+      expect(src.substring(src.indexOf(from)), isNot(matches(RegExp(r'fmtDay(Time)?\('))), reason: file);
+    }
   });
 
   test('spreadsheet cells can’t run as formulas', () {

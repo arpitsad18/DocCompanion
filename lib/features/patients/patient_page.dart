@@ -455,7 +455,7 @@ Future<void> exportPatient(BuildContext context, Patient p) async {
 
 Future<dynamic> patientPdf(Session s, Patient p, {bool anon = false, List<Media> pictures = const [], bool notes = true}) async {
   final db = s.db, si = s.settings.si;
-  final d = PdfDoc(title: 'Patient summary', subtitle: fmtDayTime(DateTime.now()))..patientBox(p, deidentified: anon);
+  final d = PdfDoc(title: 'Patient summary', subtitle: fmtStamp(DateTime.now()))..patientBox(p, deidentified: anon);
   for (final (k, v) in [('Main problem', p.diagnosis), ('Background', p.problems), ('Medicines', p.meds), ('Plan', p.plan)]) {
     if (v != null) {
       d.heading(k);
@@ -469,7 +469,7 @@ Future<dynamic> patientPdf(Session s, Patient p, {bool anon = false, List<Media>
     d.table([
       'Test',
       'Unit',
-      for (final t in times) fmtDayTime(t),
+      for (final t in times) fmtStamp(t),
     ], [
       for (final t in labTests)
         if (labs.any((l) => l.test == t.key && times.contains(l.taken)))
@@ -487,7 +487,7 @@ Future<dynamic> patientPdf(Session s, Patient p, {bool anon = false, List<Media>
   if (notes) {
     for (final r in db.all('SELECT * FROM histories WHERE patient_id = ? ORDER BY created DESC', [p.id])) {
       final h = HistoryRow(r), t = templateById(h.template);
-      d.heading('${t.name} history, ${midSentence(fmtDayTime(h.created))}');
+      d.heading('${t.name} history, ${fmtStamp(h.created)}');
       for (final x in compose(t, Answers(h.data))) {
         d.line('${x.title}: ${x.lines.first}');
         x.lines.skip(1).forEach(d.paragraph);
@@ -495,7 +495,7 @@ Future<dynamic> patientPdf(Session s, Patient p, {bool anon = false, List<Media>
     }
     for (final r in db.all('SELECT * FROM notes WHERE patient_id = ? ORDER BY created DESC', [p.id])) {
       final n = Note(r);
-      d.heading('${n.title ?? n.kind.label}, ${midSentence(fmtDayTime(n.created))}');
+      d.heading('${n.title ?? n.kind.label}, ${fmtStamp(n.created)}');
       d.paragraph(n.body);
     }
   }
@@ -504,7 +504,7 @@ Future<dynamic> patientPdf(Session s, Patient p, {bool anon = false, List<Media>
     final items = <({String caption, dynamic bytes})>[];
     for (final m in pictures) {
       final im = await decodeBounded(await s.vault.readAll(m.id), maxSide: 1100);
-      items.add((bytes: await encodeJpeg(im, quality: 80), caption: '${m.label}, ${midSentence(fmtDayTime(m.taken))}'));
+      items.add((bytes: await encodeJpeg(im, quality: 80), caption: '${m.label}, ${fmtStamp(m.taken)}'));
       im.dispose();
     }
     d.images([for (final i in items) (bytes: i.bytes, caption: i.caption)]);
