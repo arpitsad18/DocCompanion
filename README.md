@@ -86,8 +86,10 @@ and at large text on a small phone. Set `DC_SHOTS=some/folder` to save pictures.
 ### Speech model tests
 
 `test/speech_models_test.dart` runs the real speech models and is skipped unless
-`DC_MODELS` points at a folder holding the unpacked sherpa-onnx packs named at the
-top of that file.
+`DC_MODELS` points at a folder holding the unpacked
+[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases) packs. On Linux,
+`LD_LIBRARY_PATH` must also include the `linux/x64` folder of the
+`sherpa_onnx_linux` package in your pub cache.
 
 ## Layout
 

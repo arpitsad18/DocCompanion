@@ -98,4 +98,10 @@ void main() {
     expect(r.map((u) => u.speaker).toSet(), {0, 1});
     expect(last, closeTo(1, .01));
   }, skip: skip, timeout: const Timeout(Duration(minutes: 3)));
+
+  test('silence ends quickly, with no invented words', () async {
+    final sw = Stopwatch()..start();
+    expect(await transcribe(Uint8List(50 * 16000 * 2), medJob), isEmpty);
+    expect(sw.elapsed, lessThan(const Duration(seconds: 30)));
+  }, skip: skip);
 }
