@@ -160,7 +160,11 @@ void main() {
       final r = await p.search('sleep', study: Study.rct, core: true, years: 5);
       expect(r.total, 57);
       expect(r.items.map((a) => a.pmid), ['22222222', '11111111']);
-      expect(asked.first.queryParameters['term'], '(sleep) AND randomized controlled trial[pt] AND jsubsetaim[sb]');
+      final term = asked.first.queryParameters['term']!;
+      expect(term, startsWith('(sleep) AND randomized controlled trial[pt] AND ("N Engl J Med"[ta] OR "Lancet"[ta] OR '));
+      expect('[ta]'.allMatches(term).length, majorJournals.length);
+      expect(majorJournals.toSet().length, majorJournals.length);
+      expect('${asked.first}'.length, lessThan(4000)); // sent as a web address
       expect(asked.first.queryParameters['reldate'], '1825');
       expect(asked.first.queryParameters.keys, isNot(contains('email')));
     });

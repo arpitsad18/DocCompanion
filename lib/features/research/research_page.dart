@@ -143,11 +143,23 @@ class _ResearchPageState extends State<ResearchPage> {
               ),
           ]),
         ),
+        if (_core)
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton(
+              onPressed: () => showDcSheet<void>(context, title: 'Major journals', children: [
+                Text('A fixed list of ${majorJournals.length} general and specialty journals. Good papers appear elsewhere too, so turn this off for a full search.', style: context.t.body),
+                const SizedBox(height: 14),
+                Text(majorJournals.join(', '), style: context.t.small),
+              ]),
+              child: Text('See the ${majorJournals.length} journals'),
+            ),
+          ),
         const SizedBox(height: 6),
         if (_items == null && !_busy && _error == null)
           const EmptyState(
             icon: Icons.menu_book_outlined,
-            title: 'Search 38 million abstracts',
+            title: 'Search over 41 million papers',
             body: 'Searches go to PubMed at the US National Library of Medicine. Leave out anything that could identify a patient.',
           ),
         if (_busy && _items == null) const Padding(padding: EdgeInsets.all(40), child: Center(child: CircularProgressIndicator())),

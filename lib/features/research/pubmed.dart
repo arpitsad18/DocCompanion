@@ -101,6 +101,19 @@ enum Study {
   final String label, term;
 }
 
+/// What "Major journals" covers, by MEDLINE abbreviation. A fixed list, because
+/// PubMed's own core clinical journals subset no longer returns anything.
+const majorJournals = [
+  'N Engl J Med', 'Lancet', 'JAMA', 'BMJ', 'Ann Intern Med', 'JAMA Intern Med', 'Nat Med', 'PLoS Med',
+  'Cochrane Database Syst Rev', 'CMAJ', 'Mayo Clin Proc', 'Circulation', 'J Am Coll Cardiol', 'Eur Heart J', 'JAMA Cardiol',
+  'Intensive Care Med', 'Crit Care Med', 'Am J Respir Crit Care Med', 'Lancet Respir Med', 'Chest', 'Thorax', 'Gut',
+  'Gastroenterology', 'Hepatology', 'Kidney Int', 'J Am Soc Nephrol', 'Am J Kidney Dis', 'Diabetes Care',
+  'Lancet Diabetes Endocrinol', 'Clin Infect Dis', 'Lancet Infect Dis', 'Blood', 'J Clin Oncol', 'Lancet Oncol', 'Ann Rheum Dis',
+  'Lancet Neurol', 'Neurology', 'Stroke', 'JAMA Neurol', 'JAMA Psychiatry', 'Lancet Psychiatry', 'Ann Surg', 'Br J Surg',
+  'JAMA Surg', 'Anesthesiology', 'Br J Anaesth', 'Ann Emerg Med', 'Pediatrics', 'JAMA Pediatr', 'Arch Dis Child', 'Obstet Gynecol',
+  'Am J Obstet Gynecol', 'BJOG', 'Radiology', 'Ophthalmology', 'J Bone Joint Surg Am', 'JAMA Dermatol', 'Eur Urol',
+];
+
 class PubMedError implements Exception {
   PubMedError(this.message);
   final String message;
@@ -118,7 +131,7 @@ class PubMed {
   static String term(String q, {Study study = Study.any, bool core = false, bool free = false}) => [
         '(${q.trim()})',
         if (study.term.isNotEmpty) study.term,
-        if (core) 'jsubsetaim[sb]',
+        if (core) '(${majorJournals.map((j) => '"$j"[ta]').join(' OR ')})',
         if (free) 'free full text[sb]',
       ].join(' AND ');
 
