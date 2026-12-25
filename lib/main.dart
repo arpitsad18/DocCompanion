@@ -15,6 +15,8 @@ Future<void> main() async {
   ]);
   LicenseRegistry.addLicense(() async* {
     yield LicenseEntryWithLineBreaks(['Atkinson Hyperlegible Next, Mono'], await rootBundle.loadString('assets/fonts/OFL.txt'));
+    yield LicenseEntryWithLineBreaks(['Silero VAD'], await rootBundle.loadString('assets/models/silero_LICENSE.txt'));
+    yield LicenseEntryWithLineBreaks(['pyannote segmentation'], await rootBundle.loadString('assets/models/pyannote_LICENSE.txt'));
   });
   // Anything decrypted for sharing or playback last time is gone before the UI shows.
   await Session.clearScratch();

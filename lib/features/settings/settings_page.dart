@@ -286,7 +286,7 @@ class SafetyPage extends StatelessWidget {
         part('This is not a medical device',
             'DocCompanion supports your memory, not your judgement. It hasn’t been assessed by any regulator, and nothing in it should be the only reason for a clinical decision.'),
         part('Calculators and cheat sheets',
-            'They were drafted by AI from published papers and guidelines, and tested against worked examples. No clinician has reviewed them yet. Check doses and thresholds against your local protocol or formulary.'),
+            'They were drafted by AI from published papers and guidelines. The calculators were tested against worked examples, but no clinician has reviewed any of it yet. Check doses and thresholds against your local protocol or formulary.'),
         part('Transcripts', 'Speech recognition mishears names, numbers and negatives, such as “no chest pain”. Read a transcript against the audio before you use it.'),
         part('Reference ranges', 'Results are flagged against typical adult ranges. Your laboratory’s own ranges take priority.'),
         part('Patient information',

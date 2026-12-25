@@ -176,6 +176,7 @@ Severe | 6.5 or more
 # Protect the heart: severe, or any ECG change
 1. Calcium chloride 10%, 10 mL IV over 5 minutes, or calcium gluconate 10%, 30 mL IV over 10 minutes.
 2. Repeat the ECG. Repeat the dose if changes remain after 5 to 10 minutes.
+! 10 mL of gluconate is a third of the dose. The two calcium salts aren’t interchangeable by volume.
 # Shift it into cells: moderate and severe
 1. 10 units soluble insulin with 25 g glucose IV over 15 minutes.
 2. If glucose was under 7 mmol/L (126 mg/dL) beforehand, follow with 10% glucose at 50 mL/h for 5 hours.
@@ -185,7 +186,7 @@ Severe | 6.5 or more
 - Sodium zirconium cyclosilicate 10 g by mouth.
 - Stop potassium, ACE inhibitors, ARBs, spironolactone, trimethoprim, NSAIDs.
 - Refractory, or anuric: dialysis. Call nephrology early.
-''', 'Resuscitation Council UK special circumstances 2025; UK Kidney Association hyperkalaemia guideline', keywords: 'hyperkalaemia hyperkalemia calcium gluconate insulin dextrose', tools: ['calc:aki']),
+''', 'Resuscitation Council UK special circumstances 2025; MHRA alert NatPSA/2023/007 on calcium doses', keywords: 'hyperkalaemia hyperkalemia calcium gluconate insulin dextrose', tools: ['calc:aki']),
   Sheet('asthma', 'Acute severe asthma', 'Emergencies', '''
 # How bad
 Severe (any one) | Life-threatening (any one)

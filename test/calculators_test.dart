@@ -53,6 +53,34 @@ void main() {
     }
   });
 
+  test('shock index', () {
+    expect(run('shock', {'hr': 70.0, 'sbp': 100.0}).band, 'Usual range');
+    expect(run('shock', {'hr': 85.0, 'sbp': 100.0}).band, 'Raised');
+    expect(all('shock', {'hr': 120.0, 'sbp': 100.0}), allOf(contains('1.2'), contains('High')));
+  });
+
+  test('Wells DVT: 2 or more is likely, another likely diagnosis takes off 2', () {
+    expect(run('wellsdvt', {'calf': true}).band, 'DVT unlikely');
+    expect(run('wellsdvt', {'calf': true, 'pit': true}).band, 'DVT likely');
+    expect(run('wellsdvt', {'calf': true, 'pit': true, 'alt': true}).value, '0');
+    expect(run('wellsdvt', {'calf': true, 'pit': true, 'ca': true, 'alt': true}).band, 'DVT unlikely');
+  });
+
+  test('Centor with McIsaac age points', () {
+    final all4 = {'ex': true, 'ln': true, 'fe': true, 'co': true};
+    expect(run('centor', {'age': 1, ...all4}).value, '5');
+    expect(run('centor', {'age': 0, ...all4}).band, 'High');
+    expect(run('centor', {'age': -1, ...all4}).band, 'Higher');
+    expect(run('centor', {'age': 0, 'ex': true, 'co': true}).band, 'Intermediate');
+    expect(run('centor', {'age': -1}).value, '-1');
+  });
+
+  test('Canadian CT head: any high-risk sign outranks both medium ones', () {
+    expect(run('cthead', {}).band, contains('not needed'));
+    expect(run('cthead', {'am': true, 'm': true}).band, contains('medium'));
+    expect(run('cthead', {'v': true}).band, contains('high'));
+  });
+
   test('score maxima match the published totals', () {
     const top = {
       'chads': 9, 'hasbled': 9, 'heart': 10, 'timi': 7, 'rcri': 6, 'perc': 8, 'qsofa': 3, 'sirs': 4, 'sofa': 24, 'curb': 5, 'stopbang': 8, 'gcs': 15, //
