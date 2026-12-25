@@ -1,0 +1,63 @@
+name: doc_companion
+description: A private, on-device clinical companion for doctors, interns and residents.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  audioplayers: ^6.8.1
+  camera: ^0.12.2
+  crypto: ^3.0.8
+  file_picker: ^13.6.3
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.2.0
+  flutter_localizations:
+    sdk: flutter
+  flutter_secure_storage: ^11.2.0
+  flutter_timezone: ^5.1.1
+  home_widget: ^0.11.0
+  http: ^1.7.0
+  image: ^4.14.0
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  local_auth: ^3.0.4
+  material_ui: ^1.14.0
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  pdf: ^3.14.0
+  printing: ^6.0.0
+  record: ^7.2.0
+  share_plus: ^13.3.1
+  sherpa_onnx: ^2.0.4
+  sqlite3: ^3.9.4
+  timezone: ^0.11.2
+  url_launcher: ^6.3.3
+  webcrypto: ^0.6.4
+  xml: ^7.2.0
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlite3mc
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/OFL.txt
+    - assets/fonts/Pdf-Regular.ttf
+    - assets/fonts/Pdf-Bold.ttf
+    - assets/models/
+  fonts:
+    - family: Atkinson
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext.ttf
+    - family: AtkinsonMono
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleMono.ttf

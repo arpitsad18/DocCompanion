@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocCompanion</string>
+    <string name="widget_about">Next event, open jobs and quick capture</string>
+    <string name="widget_nothing">Nothing coming up</string>
+    <string name="widget_tomorrow">tomorrow</string>
+    <string name="widget_no_jobs">No open jobs</string>
+    <plurals name="widget_jobs">
+        <item quantity="one">%d open job</item>
+        <item quantity="other">%d open jobs</item>
+    </plurals>
+    <string name="act_photo">Photo</string>
+    <string name="act_record">Record</string>
+    <string name="act_note">Note</string>
+    <string name="act_search">Search</string>
+</resources>

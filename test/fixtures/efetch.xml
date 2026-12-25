@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<PubmedArticleSet>
+<PubmedArticle><MedlineCitation Status="MEDLINE" Owner="NLM"><PMID Version="1">11111111</PMID>
+<Article PubModel="Print"><Journal><ISSN IssnType="Print">0000-0000</ISSN><JournalIssue CitedMedium="Print"><Volume>12</Volume><Issue>3</Issue><PubDate><Year>2024</Year><Month>Mar</Month><Day>5</Day></PubDate></JournalIssue><Title>The Journal of Made-Up Trials</Title></Journal>
+<ArticleTitle>Effect of <i>placebo</i> on CO<sub>2</sub> &amp; sleep:
+  a randomised trial.</ArticleTitle><Pagination><MedlinePgn>101-9</MedlinePgn></Pagination>
+<Abstract><AbstractText Label="BACKGROUND" NlmCategory="BACKGROUND">Sleep matters.</AbstractText><AbstractText Label="METHODS">We tossed coins (P&lt;0.05).</AbstractText></Abstract>
+<AuthorList CompleteYN="Y"><Author ValidYN="Y"><LastName>Sample</LastName><ForeName>Ann B</ForeName><Initials>AB</Initials></Author><Author><CollectiveName>COIN Trial Group</CollectiveName></Author></AuthorList>
+<PublicationTypeList><PublicationType UI="D016449">Randomized Controlled Trial</PublicationType></PublicationTypeList></Article>
+<MedlineJournalInfo><MedlineTA>J Made Up Trials</MedlineTA></MedlineJournalInfo></MedlineCitation>
+<PubmedData><ReferenceList><Reference><Citation>Other</Citation><ArticleIdList><ArticleId IdType="doi">10.9999/wrong</ArticleId></ArticleIdList></Reference></ReferenceList>
+<ArticleIdList><ArticleId IdType="pubmed">11111111</ArticleId><ArticleId IdType="doi">10.1000/right.1</ArticleId><ArticleId IdType="pmc">PMC1234567</ArticleId></ArticleIdList></PubmedData></PubmedArticle>
+<PubmedArticle><MedlineCitation Status="PubMed"><PMID Version="1">22222222</PMID>
+<Article><Journal><JournalIssue><PubDate><MedlineDate>1998 Nov-Dec</MedlineDate></PubDate></JournalIssue><Title>Old Journal</Title></Journal><ArticleTitle>No abstract here</ArticleTitle></Article></MedlineCitation></PubmedArticle>
+</PubmedArticleSet>
