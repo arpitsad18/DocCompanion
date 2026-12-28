@@ -248,9 +248,11 @@ void main() {
       expect(unread('Potassium much the same'), ['Potassium much the same'], reason: 'named, but no number to compare');
       expect(unread('Allergic to penicillin'), isEmpty);
       final j = jobs.firstWhere((t) => t.doneAt == null && t.test == null);
-      expect(unread('${j.title}, ticked off by the day team'), hasLength(1), reason: 'the job is known, what is said of it isn’t');
+      expect(unread('${j.title}, the registrar has it in hand'), hasLength(1), reason: 'the job is known, what is said of it isn’t');
+      expect(run([...draft(), Line(id: 'own:1', section: Sect.aware, text: '${j.title} ticked off')], w()).single.key, 'job:${j.id}');
       expect(unread(j.title), isEmpty);
-      expect(unread('6.9 is the newest potassium (5.4 last time)'), hasLength(1), reason: 'only one of the two numbers was understood');
+      expect(unread('Potassium 4.9 and 6.9'), hasLength(1), reason: 'only one of the two numbers was understood');
+      expect(run([...draft(), Line(id: 'own:1', section: Sect.aware, text: '6.9 is the newest potassium (5.4 last time)')], w()).single.critical, isTrue);
     });
 
     test('names with accents, ticks and ages in brackets', () {

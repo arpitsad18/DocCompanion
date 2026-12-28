@@ -140,19 +140,27 @@ class _HandoverPageState extends State<HandoverPage> {
     });
   }
 
-  void _save(Item i) => context.db.put('handover_items', i.row(_id!));
-
-  /// What was found, and which typed lines couldn't be checked at all.
-  (List<Finding>, Set<String>) _check(Item i, WardPatient w, List<Patient> all) {
-    final s = context.session, read = <String>{};
-    final found = [
-      for (final f in check(i.lines, w, now: DateTime.now(), limit: s.settings.stale, si: s.settings.si, others: all, people: {s.settings.me, ...knownPeople(s)}, read: read))
-        if (!i.dismissed.contains(f.key)) f
-    ];
-    return (found, {for (final l in notChecked(i.lines, read)) l.id});
+  void _save(Item i) {
+    if (i.confirmed == null) {
+      for (final l in i.lines) {
+        if (l.mark == notCheckedMark) l.mark = null;
+      }
+    }
+    context.db.put('handover_items', i.row(_id!));
   }
 
-  Future<void> _confirm(Item i, WardPatient w, List<Finding> f) async {
+  /// What was found, and which typed lines weren't checked in full, with the
+  /// words that weren't. No words: the whole line.
+  (List<Finding>, Map<String, List<String>>) _check(Item i, WardPatient w, List<Patient> all) {
+    final s = context.session, read = <String>{}, left = <String, List<String>>{};
+    final found = [
+      for (final f in check(i.lines, w, now: DateTime.now(), limit: s.settings.stale, si: s.settings.si, others: all, people: {s.settings.me, ...knownPeople(s)}, read: read, left: left))
+        if (!i.dismissed.contains(f.key)) f
+    ];
+    return (found, {for (final l in notChecked(i.lines, read)) l.id: left[l.id] ?? const []});
+  }
+
+  Future<void> _confirm(Item i, WardPatient w, List<Finding> f, Set<String> unread) async {
     final bad = f.where((x) => x.critical).toList();
     if (bad.isNotEmpty) {
       final ok = await confirm(context,
@@ -160,6 +168,9 @@ class _HandoverPageState extends State<HandoverPage> {
       if (!ok || !mounted) return;
     }
     HapticFeedback.lightImpact();
+    for (final l in i.lines) {
+      if (unread.contains(l.id)) l.mark ??= notCheckedMark;
+    }
     i
       ..open = [for (final x in bad) x.title]
       ..confirmed = DateTime.now();
@@ -279,8 +290,8 @@ class _HandoverPageState extends State<HandoverPage> {
                     i.confirmed = null; // any change means looking again
                     _save(i);
                   },
-                  onConfirm: (f) => i.confirmed == null
-                      ? _confirm(i, v.ward[i.patientId]!, f)
+                  onConfirm: (f, unread) => i.confirmed == null
+                      ? _confirm(i, v.ward[i.patientId]!, f, unread)
                       : setState(() {
                           i.confirmed = null;
                           _save(i);
@@ -334,10 +345,10 @@ class _Card extends StatelessWidget {
   const _Card({required this.item, required this.w, required this.checked, required this.expanded, required this.onTap, required this.onSave, required this.onConfirm, required this.onLeaveOut});
   final Item item;
   final WardPatient w;
-  final (List<Finding>, Set<String>) checked;
+  final (List<Finding>, Map<String, List<String>>) checked;
   final bool expanded;
   final VoidCallback onTap, onSave, onLeaveOut;
-  final ValueChanged<List<Finding>> onConfirm;
+  final void Function(List<Finding>, Set<String>) onConfirm;
 
   void _add(Line l) {
     item.removed.remove(l.id);
@@ -385,7 +396,7 @@ class _Card extends StatelessWidget {
                     Wrap(spacing: 6, runSpacing: 6, children: [
                       Pill(p.severity.label, color: severityColor(context, p.severity), icon: Icons.circle),
                       if (ok) Pill('Confirmed', color: dc.ok, icon: Icons.check),
-                      if (findings.isNotEmpty) Pill('${findings.length} to check', color: bad > 0 ? dc.danger : dc.warn, icon: Icons.rule) else if (!ok) Pill('Nothing flagged', icon: Icons.rule),
+                      if (findings.isNotEmpty) Pill('${findings.length} to check', color: bad > 0 ? dc.danger : dc.warn, icon: Icons.rule) else if (!ok && unread.isEmpty) Pill('Nothing flagged', icon: Icons.rule),
                       if (unread.isNotEmpty && !ok) Pill('${unread.length} not checked', icon: Icons.help_outline),
                     ]),
                   ]),
@@ -402,7 +413,7 @@ class _Card extends StatelessWidget {
             if (item.lines.any((l) => l.section == s) || s == Sect.aware) ...[
               Padding(padding: const EdgeInsets.fromLTRB(16, 12, 16, 2), child: Semantics(header: true, child: Text(s.label, style: context.t.smallStrong.copyWith(color: dc.primary)))),
               for (final l in item.lines.where((l) => l.section == s)) ...[
-                _LineRow(l, unread: unread.contains(l.id), onTap: () => _edit(context, l)),
+                _LineRow(l, unread: unread[l.id], onTap: () => _edit(context, l)),
                 for (final f in byLine[l.id] ?? const <Finding>[])
                   _FindingRow(
                     f,
@@ -433,8 +444,8 @@ class _Card extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
             child: ok
-                ? OutlinedButton(onPressed: () => onConfirm(findings), child: const Text('Confirmed. Change it'))
-                : FilledButton.tonal(onPressed: () => onConfirm(findings), child: Text('Confirm ${p.name}', textAlign: TextAlign.center)),
+                ? OutlinedButton(onPressed: () => onConfirm(findings, unread.keys.toSet()), child: const Text('Confirmed. Change it'))
+                : FilledButton.tonal(onPressed: () => onConfirm(findings, unread.keys.toSet()), child: Text('Confirm ${p.name}', textAlign: TextAlign.center)),
           ),
         ],
       ]),
@@ -488,11 +499,12 @@ class _Card extends StatelessWidget {
 }
 
 class _LineRow extends StatelessWidget {
-  const _LineRow(this.l, {this.unread = false, this.onTap});
+  const _LineRow(this.l, {this.unread, this.onTap});
   final Line l;
 
-  /// Its wording couldn't be compared with the chart, so nobody has checked it.
-  final bool unread;
+  /// Words that couldn't be compared with the chart, so nobody has checked them.
+  /// Empty: the whole line. Null: all of it was.
+  final List<String>? unread;
   final VoidCallback? onTap;
 
   @override
@@ -506,8 +518,8 @@ class _LineRow extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(l.text, style: context.t.body),
-                  if (l.mark != null || l.edited || l.own || unread)
-                    Text([?l.mark, if (l.edited) 'Edited', if (l.own) 'Typed', if (unread) 'Not checked against the chart'].join(' · '), style: context.t.small.copyWith(color: l.mark == null ? null : context.dc.warn)),
+                  if (l.mark != null || l.edited || l.own || unread != null)
+                    Text([if (l.mark != notCheckedMark) ?l.mark, if (l.edited) 'Edited', if (l.own) 'Typed', if (unread != null) unread!.isEmpty ? 'Not checked against the chart' : 'Not checked: “${unread!.take(5).join(' ')}”'].join(' · '), style: context.t.small.copyWith(color: l.mark == null || l.mark == notCheckedMark ? null : context.dc.warn)),
                 ]),
               ),
               if (onTap != null) Padding(padding: const EdgeInsets.only(left: 8), child: Icon(Icons.edit_outlined, size: 18, color: context.dc.ink2, semanticLabel: 'Edit')),

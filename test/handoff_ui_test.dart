@@ -163,6 +163,11 @@ void main() {
     await t.say('Save');
     expect(find.text('Not checked against the chart'), findsOneWidget);
     expect(find.text('1 not checked'), findsOneWidget);
+    // Partly understood: it says which words weren't.
+    await t.say('Add a line');
+    await t.enterText(find.byType(TextField).last, 'Potassium 3.4, haemolysed');
+    await t.say('Save');
+    expect(find.textContaining('Not checked: “haemolysed”'), findsOneWidget);
     await t.pumpWidget(const SizedBox());
     await t.pumpWidget(DocCompanionApp(keys: s.keys, initialSession: s));
     await t.settle();
@@ -199,6 +204,7 @@ void main() {
     expect(find.byType(ReceivePage), findsOneWidget);
     expect(find.text('Confirmed with these unresolved'), findsWidgets);
     expect(find.textContaining('Typed by hand'), findsWidgets);
+    expect(find.textContaining('Not checked'), findsNWidgets(2)); // the receiver sees which lines nobody could check
     for (var i = 0; i < 3; i++) {
       await t.hit(find.textContaining('I have '));
     }
