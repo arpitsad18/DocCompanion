@@ -10,6 +10,7 @@ dependencies:
   audioplayers: ^6.8.1
   camera: ^0.12.2
   crypto: ^3.0.8
+  ffi: ^2.1.4
   file_picker: ^13.6.3
   flutter:
     sdk: flutter

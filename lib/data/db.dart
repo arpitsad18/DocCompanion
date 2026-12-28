@@ -80,6 +80,28 @@ class Db {
     CREATE TABLE articles(id TEXT PRIMARY KEY, data TEXT NOT NULL, note TEXT, created INTEGER NOT NULL, updated INTEGER NOT NULL);
     CREATE TABLE kv(id TEXT PRIMARY KEY, value TEXT, created INTEGER NOT NULL, updated INTEGER NOT NULL);
     ''',
+    // The ward list and handover. Every new column may be null, and null means
+    // "not known", so older rows and older backups say so instead of guessing.
+    '''
+    ALTER TABLE patients ADD COLUMN diagnosis_at INTEGER;
+    ALTER TABLE patients ADD COLUMN plan_at INTEGER;
+    ALTER TABLE patients ADD COLUMN severity_at INTEGER;
+    ALTER TABLE patients ADD COLUMN allergies_at INTEGER;
+    ALTER TABLE tasks ADD COLUMN owner TEXT;
+    ALTER TABLE tasks ADD COLUMN ack INTEGER;
+    ALTER TABLE tasks ADD COLUMN test TEXT;
+    ALTER TABLE tasks ADD COLUMN state TEXT;
+    ALTER TABLE tasks ADD COLUMN state_at INTEGER;
+    ALTER TABLE tasks ADD COLUMN reason TEXT;
+    ALTER TABLE labs ADD COLUMN source TEXT;
+    ALTER TABLE histories ADD COLUMN source TEXT;
+    CREATE TABLE handovers(id TEXT PRIMARY KEY, giver TEXT, receiver TEXT, status TEXT NOT NULL, given INTEGER, accepted INTEGER,
+      note TEXT, created INTEGER NOT NULL, updated INTEGER NOT NULL);
+    CREATE TABLE handover_items(id TEXT PRIMARY KEY, handover_id TEXT NOT NULL, patient_id TEXT NOT NULL, data TEXT NOT NULL,
+      confirmed INTEGER, accepted INTEGER, readback TEXT, created INTEGER NOT NULL, updated INTEGER NOT NULL);
+    CREATE INDEX handover_items_handover ON handover_items(handover_id);
+    CREATE INDEX tasks_patient ON tasks(patient_id, done);
+    ''',
   ];
 
   static void _migrate(Database db) {
@@ -99,8 +121,11 @@ class Db {
   /// Every table a backup carries.
   static const tables = [
     'patients', 'media', 'recordings', 'notes', 'histories', 'labs', 'events', //
-    'tasks', 'consults', 'cme', 'logbook', 'sheets', 'articles', 'kv',
+    'tasks', 'consults', 'cme', 'logbook', 'sheets', 'articles', 'kv', 'handovers', 'handover_items',
   ];
+
+  /// Patient fields whose last review matters at handover.
+  static const reviewed = ['diagnosis', 'plan', 'severity', 'allergies'];
 
   List<Rec> all(String sql, [List<Object?> args = const []]) =>
       [for (final r in _db.select(sql, _args(args))) Map<String, Object?>.of(r)];
@@ -119,8 +144,9 @@ class Db {
     final now = DateTime.now().millisecondsSinceEpoch;
     final id = values['id'] as String? ?? newId();
     final row = {...values, 'id': id, 'updated': now};
-    final exists = values['id'] != null && byId(table, id) != null;
-    if (exists) {
+    final old = values['id'] == null ? null : byId(table, id);
+    if (table == 'patients') _stamp(row, old, now);
+    if (old != null) {
       row.remove('created');
       final cols = row.keys.where((k) => k != 'id').toList();
       _db.execute(
@@ -137,6 +163,16 @@ class Db {
     }
     _changes.add(table);
     return id;
+  }
+
+  /// A field that changed was looked at just now. One saved unchanged was not:
+  /// opening the form to fix a bed number doesn't make yesterday's plan today's.
+  static void _stamp(Rec row, Rec? old, int now) {
+    for (final f in reviewed) {
+      if (!row.containsKey(f)) continue;
+      final v = _sql(row[f]);
+      if (v != old?[f]) row['${f}_at'] = v == null ? null : now;
+    }
   }
 
   /// Writes a row exactly as given: used when restoring a backup.

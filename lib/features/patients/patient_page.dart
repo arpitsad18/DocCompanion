@@ -121,7 +121,10 @@ Future<void> deletePatient(Session s, String id, {required bool everything}) asy
     for (final t in [...linked, 'recordings', 'media']) {
       db.run(everything ? 'DELETE FROM $t WHERE patient_id = ?' : 'UPDATE $t SET patient_id = NULL WHERE patient_id = ?', [id], table: t);
     }
+    // Results and handovers mean nothing without the patient, so neither is ever kept.
     db.run('DELETE FROM labs WHERE patient_id = ?', [id], table: 'labs');
+    db.run('DELETE FROM handover_items WHERE patient_id = ?', [id], table: 'handover_items');
+    db.run('DELETE FROM handovers WHERE id NOT IN (SELECT handover_id FROM handover_items)', const [], table: 'handovers');
     db.run('DELETE FROM kv WHERE id = ?', ['handover.$id'], table: 'kv');
     db.delete('patients', id);
   });
