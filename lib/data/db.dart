@@ -45,7 +45,8 @@ class Db {
     return Db._(db);
   }
 
-  static const _migrations = <String>[
+  @visibleForTesting
+  static const migrations = <String>[
     '''
     CREATE TABLE patients(id TEXT PRIMARY KEY, name TEXT NOT NULL, mrn TEXT, dob TEXT, age TEXT, sex TEXT,
       ward TEXT, bed TEXT, phone TEXT, diagnosis TEXT, problems TEXT, allergies TEXT, meds TEXT, plan TEXT,
@@ -105,10 +106,10 @@ class Db {
   ];
 
   static void _migrate(Database db) {
-    for (var v = db.userVersion; v < _migrations.length; v++) {
+    for (var v = db.userVersion; v < migrations.length; v++) {
       db.execute('BEGIN');
       try {
-        db.execute(_migrations[v]);
+        db.execute(migrations[v]);
         db.userVersion = v + 1;
         db.execute('COMMIT');
       } catch (_) {

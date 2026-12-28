@@ -118,7 +118,7 @@ class _QuickJobState extends State<_QuickJob> {
                 if (widget.patient == null) Pill(who?.name ?? (q.bed != null ? 'Bed ${q.bed}: no single match' : 'No patient'), icon: Icons.person_outline, color: q.bed != null ? context.dc.danger : null),
                 Pill(q.due == null ? 'No time' : 'Due ${midSentence(fmtDayTime(q.due!))}', icon: Icons.schedule),
                 Pill(q.owner == null ? 'Yours' : q.owner!, icon: Icons.badge_outlined),
-                if (testIn(q.title) case final t?) Pill('Waits for ${midSentence(t.name)}', icon: Icons.science_outlined),
+                if (testIn(q.title) case final t?) Pill('Waits for ${t.name}', icon: Icons.science_outlined),
                 if (q.urgent) Pill('Urgent', icon: Icons.priority_high, color: context.dc.danger),
               ]),
             ),
@@ -319,7 +319,7 @@ class JobRow extends StatelessWidget {
       else if (s == JobState.sent)
         ('Sent${t.stateAt == null ? '' : ' ${clock(t.stateAt!, now)}'}, awaiting result', null)
       else if (s == JobState.notDone)
-        ('Not done${t.reason == null ? '' : ': ${midSentence(t.reason!)}'}', dc.warn)
+        ('Not done${t.reason == null ? '' : ': ${t.reason}'}', dc.warn)
       else if (s == JobState.done)
         ('Done ${clock(t.doneAt!, now)}', dc.ok)
       else if (t.due != null)
