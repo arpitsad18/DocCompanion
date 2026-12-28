@@ -132,7 +132,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
     if (p.plan == null && !RegExp(r'not recorded').hasMatch(planLine.text)) {
       out.add(Finding(Issue.unsupported, 'plan', 'The chart has no plan written down', evidence: ['Here: ${planLine.text}'], refs: [me], line: planLine.id));
     } else if (f == Fresh.stale || f == Fresh.undated) {
-      out.add(Finding(Issue.outdated, 'plan-age', f == Fresh.stale ? 'The plan was last reviewed ${ago(p.reviewed('plan')!, now)} ago' : 'Nobody knows when this plan was last reviewed',
+      out.add(Finding(Issue.outdated, 'plan-age', f == Fresh.stale ? 'The plan was last reviewed ${ago(p.reviewed('plan')!, now)} ago' : 'No record of when this plan was last reviewed',
           evidence: ['Chart: ${p.plan!.split('\n').first}${_dated(p.reviewed('plan'), now)}'], refs: [me], line: planLine.id));
     }
   }

@@ -57,8 +57,8 @@ An owner who hasn't tapped "Got it" shows as not acknowledged.
 ## Known limits
 
 - One phone. The next doctor accepts on the giver's device. See the sync design.
-- A scan that hasn't been saved is lost if the app locks. The photo stays, and
-  reading it again takes seconds.
+- A scan that hasn't been saved waits behind the lock screen, but is lost if the
+  phone closes the app. The photo stays and can be read again.
 - Reference ranges and critical limits were drafted by AI and need review.
 - iOS has never been built or run.
 - Everything in the [test limits](../../research/handoffguard/README.md#limits).

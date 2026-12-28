@@ -196,7 +196,7 @@ void main() {
     test('a stale or undated plan', () {
       final old = w(p: {'plan_at': ms(at(8, 0, 26))}), undated = w(p: {'plan_at': null});
       expect(run(draft(old), old).single.key, 'plan-age');
-      expect(run(draft(undated), undated).single.title, contains('Nobody knows'));
+      expect(run(draft(undated), undated).single.title, contains('No record'));
       expect(draft(old).firstWhere((l) => l.id == 'field:plan').mark, 'Out of date');
     });
 

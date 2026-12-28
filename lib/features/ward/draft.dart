@@ -9,7 +9,7 @@ enum Sect {
   illness('Illness severity'),
   summary('Summary'),
   plan('Current plan'),
-  done('Done and new today'),
+  done('Results and jobs done'),
   todo('To do'),
   awaiting('Awaiting'),
   aware('Watch for');

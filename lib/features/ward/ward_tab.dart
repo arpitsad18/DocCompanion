@@ -337,7 +337,7 @@ class _WardCardState extends State<WardCard> {
                   if (p.plan != null)
                     Text(
                       switch (fresh) {
-                        Fresh.undated => 'Nobody knows when this was reviewed. Still right?',
+                        Fresh.undated => 'No record of when this was reviewed. Still right?',
                         Fresh.stale => 'Reviewed ${ago(p.reviewed('plan')!, now)} ago. Still right?',
                         _ => 'Reviewed ${ago(p.reviewed('plan')!, now) == 'now' ? 'just now' : '${ago(p.reviewed('plan')!, now)} ago'}',
                       },
