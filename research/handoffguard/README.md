@@ -130,6 +130,29 @@ app for speech. Google ML Kit was **not** tested: it is closed source and
 can't run in this environment. Tesseract was run with its defaults and might
 do better with tuning.
 
+## 3. The app itself
+
+Every test in `test/` passes (see the main README). They cover, for this part:
+
+- **Interruption and rollback:** an upgrade that fails part-way, an import with one
+  bad row, a takeover stopped half-way, and leaving a draft in the middle. Each
+  leaves things as they were, or carries on.
+- **Security:** the new code has no network, plain-file, log or clipboard calls
+  (checked from the source). Backups are encrypted, and a wrong key opens nothing.
+- **Accessibility:** tap targets, labels, contrast in light and dark, and every
+  screen at 1.6 times text size on a small phone.
+
+**On an Android emulator**, release build, airplane mode on:
+
+- 0.2.0 installed over 0.1.0 and opened the old encrypted data. Three-day-old
+  plans, jobs, results and a consult were shown as old or with no date.
+- A drafted handover and a typed line survived the app being force-stopped, twice.
+- A job typed on one line was understood: patient, time, owner and awaited result.
+- An unsaved scan stayed open behind the lock screen while it was being read.
+- No patient text was found in the phone's log.
+- **Not finished:** a full-page scan. The emulator has no fast vector instructions,
+  and the page was stopped after about 17 minutes. Speed on a phone is unknown.
+
 ## Limits
 
 - Made-up sheets, drawn by a program. No real report, camera, ward light, crease or
