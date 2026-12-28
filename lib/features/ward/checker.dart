@@ -63,47 +63,54 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   }
   final age = int.tryParse(RegExp(r'^\d+').firstMatch(p.age ?? '')?[0] ?? '');
   if (age != null && (p.age!.endsWith('y') || RegExp(r'^\d+$').hasMatch(p.age!))) {
-    final m = RegExp(r'\b(\d{1,3})\s?-?(?:y/?o|yrs?|years?[\s-]old|y)\b').firstMatch(low);
+    final m = RegExp(r'\b(\d{1,3})\s?-?(?:(?:y/?o|yrs?|years?(?:[\s-]old)?|y)\b|(?:m|f|man|woman|male|female|lady|gentleman)\b)').firstMatch(low);
     if (m != null && int.parse(m[1]!) != age && int.parse(m[1]!) > 1) {
       out.add(Finding(Issue.identity, 'age', 'Age ${m[1]} here, ${p.age} in the chart', evidence: ['${p.name}, ${p.age}'], refs: [me], critical: true, line: _where(lines, m[0]!)));
     }
   }
 
   // ---- how sick ----
-  final said = RegExp(r'^(unstable|watcher|stable)\b').firstMatch(lines.where((l) => l.section == Sect.illness).map((l) => l.text.toLowerCase().trim()).firstOrNull ?? '')?[1] ??
-      RegExp(r'\b(?:severity|status|currently|remains|patient is|is now)\s*:?\s*(unstable|watcher|stable)\b').firstMatch(low)?[1];
-  if (said == null) {
-    out.add(Finding(Issue.omission, 'severity', 'Illness severity isn’t given', evidence: ['Chart: ${p.severity.label}${_dated(p.reviewed('severity'), now)}'], refs: [me], critical: p.severity != Severity.stable, add: fresh['field:severity']));
-  } else if (said != p.severity.name) {
-    out.add(Finding(Issue.contradiction, 'severity', '“${_cap(said)}” here, “${p.severity.label}” in the chart',
-        evidence: ['Chart: ${p.severity.label}${_dated(p.reviewed('severity'), now)}'], refs: [me], critical: true, line: _where(lines, said), add: fresh['field:severity']));
+  // Every mention counts: a typed "stable" under a drafted "Unstable" is the slip to catch.
+  final said = <(Line, String)>[
+    for (final l in lines)
+      if (((l.section == Sect.illness ? RegExp(r'^(?:currently\s+)?(unstable|watcher|stable)\b') : null)?.firstMatch(l.text.toLowerCase().trim()) ??
+              RegExp(r'\b(?:severity|status|currently|remains|patient is|is now)\s*:?\s*(unstable|watcher|stable)\b').firstMatch(l.text.toLowerCase()))?[1]
+          case final x?)
+        (l, x)
+  ];
+  final evidence = ['Chart: ${p.severity.label}${_dated(p.reviewed('severity'), now)}'];
+  if (said.isEmpty) {
+    out.add(Finding(Issue.omission, 'severity', 'Illness severity isn’t given', evidence: evidence, refs: [me], critical: p.severity != Severity.stable, add: fresh['field:severity']));
+  } else if (said.where((x) => x.$2 != p.severity.name).firstOrNull case (final l, final x)) {
+    out.add(Finding(Issue.contradiction, 'severity', '“${_cap(x)}” here, “${p.severity.label}” in the chart', evidence: evidence, refs: [me], critical: true, line: l.id, add: fresh['field:severity']));
   }
 
   // ---- allergies ----
   final none = RegExp(r'\b(?:nkda|nkma|no (?:known )?(?:drug )?allerg\w*|allerg\w*\s*:?\s*(?:none|nil|no known)\w*)', caseSensitive: false);
   final chartNone = p.allergies != null && RegExp(r'^\s*(?:nkda|nkma|none|nil|no )', caseSensitive: false).hasMatch(p.allergies!);
-  final allergyLine = lines.where((l) => RegExp(r'\b(?:allerg|nkda|nkma)', caseSensitive: false).hasMatch(l.text)).firstOrNull;
-  final aText = allergyLine == null ? '' : RegExp(r'(?:allerg|nkda|nkma)[^\n.]*', caseSensitive: false).allMatches(allergyLine.text).map((m) => m[0]).join(' ');
-  final saysNone = none.hasMatch(allergyLine?.text ?? '');
-  final saysUnknown = RegExp(r'not recorded|not known|unknown|not asked', caseSensitive: false).hasMatch(aText);
-  if (p.allergies == null) {
-    if (allergyLine == null) {
-      out.add(Finding(Issue.omission, 'allergies', 'Allergies aren’t mentioned, and none are recorded either way', refs: [me], add: fresh['field:allergies']));
-    } else if (!saysUnknown) {
-      out.add(Finding(Issue.unsupported, 'allergies', 'The chart has nothing about allergies', evidence: ['Here: ${allergyLine.text}'], refs: [me], critical: true, line: allergyLine.id));
+  final about = lines.where((l) => RegExp(r'\b(?:allerg|nkda|nkma)', caseSensitive: false).hasMatch(l.text)).toList();
+  if (about.isEmpty) {
+    out.add(p.allergies == null
+        ? Finding(Issue.omission, 'allergies', 'Allergies aren’t mentioned, and none are recorded either way', refs: [me], add: fresh['field:allergies'])
+        : Finding(Issue.omission, 'allergies', 'Allergies aren’t mentioned', evidence: ['Chart: ${p.allergies}'], refs: [me], critical: !chartNone, add: fresh['field:allergies']));
+  }
+  for (final l in about) {
+    final said = RegExp(r'(?:allerg|nkda|nkma)[^\n.]*', caseSensitive: false).allMatches(l.text).map((m) => m[0]).join(' ');
+    final saysNone = none.hasMatch(l.text), saysUnknown = RegExp(r'not recorded|not known|unknown|not asked', caseSensitive: false).hasMatch(said);
+    if (p.allergies == null) {
+      if (saysUnknown) continue;
+      out.add(Finding(Issue.unsupported, 'allergies', 'The chart has nothing about allergies', evidence: ['Here: ${l.text}'], refs: [me], critical: true, line: l.id));
+      break;
     }
-  } else if (allergyLine == null) {
-    out.add(Finding(Issue.omission, 'allergies', 'Allergies aren’t mentioned', evidence: ['Chart: ${p.allergies}'], refs: [me], critical: !chartNone, add: fresh['field:allergies']));
-  } else {
-    final chart = _agents(p.allergies!), here = _agents(aText);
-    final bad = chartNone ? !saysNone : saysNone || saysUnknown || chart.any((x) => !here.any((y) => x == y || within1(x, y)));
-    if (bad) {
-      out.add(Finding(Issue.contradiction, 'allergies', 'Allergies here don’t match the chart', evidence: ['Chart: ${p.allergies}', 'Here: ${allergyLine.text}'], refs: [me], critical: true, line: allergyLine.id, add: fresh['field:allergies']));
+    final chart = _agents(p.allergies!), here = _agents(said);
+    if (chartNone ? !saysNone : saysNone || saysUnknown || chart.any((x) => !here.any((y) => x == y || within1(x, y)))) {
+      out.add(Finding(Issue.contradiction, 'allergies', 'Allergies here don’t match the chart', evidence: ['Chart: ${p.allergies}', 'Here: ${l.text}'], refs: [me], critical: true, line: l.id, add: fresh['field:allergies']));
+      break;
     }
   }
 
   // ---- diagnosis and plan ----
-  if (p.diagnosis != null && !has.contains('field:diagnosis') && _cover(p.diagnosis!, low) < .5) {
+  if (p.diagnosis != null && !has.contains('field:diagnosis') && _cover(p.diagnosis!, low) < .5 && !_shortened(p.diagnosis!, low)) {
     out.add(Finding(Issue.omission, 'diagnosis', 'The main diagnosis isn’t mentioned', evidence: ['Chart: ${p.diagnosis}'], refs: [me], critical: true, add: fresh['field:diagnosis']));
   }
   final planLine = lines.where((l) => l.id == 'field:plan').firstOrNull ?? lines.where((l) => l.section == Sect.plan).firstOrNull;
@@ -160,11 +167,14 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   }
 
   // ---- jobs ----
-  final spoken = <String>{};
+  // Something already questioned as another patient's isn't also a missing job.
+  final spoken = {for (final f in out) if (f.issue == Issue.identity) ?f.line};
   final all = [...w.jobs];
   for (final t in all) {
-    final l = _jobLine(t, lines);
-    if (l != null) spoken.add(l.id);
+    final about = _jobLines(t, lines);
+    spoken.addAll(about.map((l) => l.id));
+    // Of several lines on one job, the one that says it's done is the one to check.
+    final l = about.where((l) => _status(l) == JobState.done).firstOrNull ?? about.firstOrNull;
     final s = jobState(t, now), ref = ['tasks:${t.id}'], chart = 'Chart: ${jobText(t, now)}';
     if (s == JobState.done) {
       if (l != null && _status(l) == JobState.todo) {
@@ -180,7 +190,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
       out.add(Finding(Issue.contradiction, 'job:${t.id}', '“${t.title}” is called done here, but the chart doesn’t say so', evidence: [chart], refs: ref, critical: true, line: l.id, add: fresh['task:${t.id}']));
     } else if (w.answer(t) case final r?) {
       out.add(Finding(Issue.outdated, 'answer:${t.id}', 'A result has come in for “${t.title}”', evidence: ['${labByKey[r.test]!.name} ${showLab(labByKey[r.test]!, r.value, si)}, taken ${clock(r.taken, now)}', chart], refs: [...ref, 'labs:${r.id}'], line: l.id));
-    } else if (s == JobState.unknown && !RegExp(r'no word|not known|unknown|unsure|not sure|\?').hasMatch(l.text.toLowerCase())) {
+    } else if (s == JobState.unknown && !about.any((l) => RegExp(r'no word|not known|unknown|unsure|not sure|\?').hasMatch(l.text.toLowerCase()))) {
       out.add(Finding(Issue.outdated, 'word:${t.id}', '“${t.title}” is past its time and nobody has said whether it was done', evidence: [chart], refs: ref, critical: t.urgent, line: l.id, add: fresh['task:${t.id}']));
     }
   }
@@ -247,29 +257,37 @@ double _cover(String chart, String low) {
   return w.where((x) => t.contains(x) || (x.length > 5 && t.any((y) => within1(x, y)))).length / w.length;
 }
 
-/// The line that talks about a job, if any does.
-Line? _jobLine(Task t, List<Line> lines) {
-  for (final l in lines) {
-    if (l.refs.contains('tasks:${t.id}')) return l;
-  }
-  final want = jobWords(t.title);
-  Line? best;
-  var score = .59;
-  for (final l in lines) {
-    if (l.section == Sect.illness) continue;
+/// "AKI" for acute kidney injury, "cellulitis" for cellulitis of the left leg.
+bool _shortened(String chart, String low) {
+  if (RegExp(r'[a-z]{9,}').allMatches(chart.toLowerCase()).any((m) => low.contains(m[0]!))) return true;
+  final w = [for (final x in chart.toLowerCase().replaceAll('ketoacid', 'keto acid').split(RegExp(r'[^a-z]+'))) if (x.isNotEmpty) x[0]].join();
+  return RegExp(r'\b[a-z]{3,5}\b').allMatches(low).any((m) => w.contains(m[0]!));
+}
+
+/// The lines that talk about a job, the likeliest first.
+List<Line> _jobLines(Task t, List<Line> lines) {
+  final want = jobWords(t.title), found = <(double, int, Line)>[];
+  for (final (i, l) in lines.indexed) {
+    if (l.refs.contains('tasks:${t.id}')) {
+      found.add((2, i, l));
+      continue;
+    }
     // A drafted line about something else isn't about this job just because words overlap.
-    if (l.refs.isNotEmpty && !l.edited) continue;
+    if (l.section == Sect.illness || l.refs.isNotEmpty && !l.edited) continue;
+    var best = 0.0;
     for (final part in l.text.split(RegExp(r'[;.\n]'))) {
       final have = jobWords(part);
-      var s = want.isEmpty ? 0.0 : want.where((x) => have.any((y) => x == y || (x.length > 5 && within1(x, y)))).length / want.length;
-      if (t.test != null && testIn(part)?.key == t.test && RegExp(r'\b(?:repeat|recheck|check|chase|re-?bleed|send|sent|await\w*|pending|due|done|taken)\b', caseSensitive: false).hasMatch(part)) s = 1;
-      if (s > score) {
-        score = s;
-        best = l;
-      }
+      final s = t.test != null && testIn(part)?.key == t.test && RegExp(r'\b(?:repeat|recheck|check|chase|re-?bleed|send|sent|await\w*|pending|due|done|taken)\b', caseSensitive: false).hasMatch(part)
+          ? 1.0
+          : want.isEmpty
+              ? 0.0
+              : want.where((x) => have.any((y) => x == y || (x.length > 5 && within1(x, y)))).length / want.length;
+      if (s > best) best = s;
     }
+    if (best > .59) found.add((best, i, l));
   }
-  return best;
+  found.sort((a, b) => a.$1 != b.$1 ? b.$1.compareTo(a.$1) : a.$2 - b.$2);
+  return [for (final (_, _, l) in found) l];
 }
 
 /// What a line claims about a job.

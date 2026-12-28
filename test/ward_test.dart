@@ -200,6 +200,27 @@ void main() {
       expect(draft(old).firstWhere((l) => l.id == 'field:plan').mark, 'Out of date');
     });
 
+    // Found by the simulation: each of these hid behind a correct drafted line.
+    test('a wrong typed line under a right drafted one', () {
+      List<Finding> typed(Sect at, String t) => run([...draft(), Line(id: 'own:1', section: at, text: t)], w());
+      expect(typed(Sect.illness, 'Stable').single.key, 'severity');
+      expect(typed(Sect.illness, 'Stable').single.line, 'own:1');
+      expect(typed(Sect.aware, 'NKDA').single.key, 'allergies');
+      expect(typed(Sect.aware, '35 woman, pneumonia').single.key, 'age');
+      final j = jobs.firstWhere((t) => t.doneAt == null);
+      expect(typed(Sect.todo, '${j.title} done').where((f) => f.key == 'job:${j.id}').single.issue, Issue.contradiction);
+      expect(typed(Sect.todo, j.title), isEmpty, reason: 'saying it twice is not a mistake');
+    });
+
+    test('a shortened diagnosis is still a mention', () {
+      for (final (chart, said) in [('Acute kidney injury', 'AKI'), ('Diabetic ketoacidosis', 'DKA'), ('Cellulitis of left leg', 'cellulitis')]) {
+        final x = w(p: {'diagnosis': chart});
+        final l = [for (final d in draftLines(x, now: now, limit: limit)) if (d.id != 'field:diagnosis') d];
+        expect(run([...l, Line(id: 'own:1', section: Sect.summary, text: '58 woman, $said')], x).where((f) => f.key == 'diagnosis'), isEmpty, reason: said);
+        expect(run(l, x).where((f) => f.key == 'diagnosis'), hasLength(1));
+      }
+    });
+
     test('says when the chart has moved on', () {
       final before = edit('task:t1', 'Repeat potassium at six, Lena');
       final after = ward(jobs: [job('t1', 'Repeat potassium', due: at(20), test: 'k', ack: at(9)), jobs[1]], labs: labs, consults: [consult]);
