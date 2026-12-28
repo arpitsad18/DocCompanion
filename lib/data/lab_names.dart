@@ -52,6 +52,13 @@ const _names = <String, List<String>>{
   'ferr': ['ferritin', 'serum ferritin'],
 };
 
+/// Short enough for a chip.
+String labShort(LabTest t) => _short[t.key] ?? (t.key.length <= 4 ? t.key.toUpperCase() : t.name);
+const _short = {
+  'hb': 'Hb', 'neut': 'Neut', 'lymph': 'Lymph', 'plt': 'Plt', 'hct': 'Hct', 'na': 'Na', 'k': 'K', 'cl': 'Cl', 'hco3': 'HCO₃', 'urea': 'Urea', 'cr': 'Creat', 'ca': 'Ca', 'mg': 'Mg', 'po4': 'PO₄', //
+  'bili': 'Bili', 'alb': 'Alb', 'ddimer': 'D-dimer', 'pct': 'PCT', 'trop': 'Trop T', 'bnp': 'NT-proBNP', 'lact': 'Lact', 'ph': 'pH', 'pco2': 'PaCO₂', 'po2': 'PaO₂', 'glu': 'Gluc', 'a1c': 'HbA1c', 'chol': 'Chol', 'ferr': 'Ferritin',
+};
+
 String foldName(String s) => s
     .toLowerCase()
     .replaceAll(RegExp(r'[.:*…]+$'), '')

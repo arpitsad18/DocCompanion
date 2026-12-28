@@ -6,6 +6,7 @@ import '../../core/ui.dart';
 import '../../data/db.dart';
 import '../../data/models.dart';
 import '../patients/patient_forms.dart';
+import '../ward/quick_job.dart';
 import 'tiles.dart';
 
 class TasksPage extends StatelessWidget {
@@ -79,7 +80,11 @@ class _QuickAddState extends State<_QuickAdd> {
     final t = _c.text.trim();
     if (t.isEmpty) return;
     HapticFeedback.lightImpact();
-    context.db.put('tasks', {'title': t});
+    final db = context.db, now = DateTime.now();
+    final q = parseJob(t, now: now, patients: [for (final r in db.all("SELECT * FROM patients WHERE status = 'inpatient'")) Patient(r)]);
+    if (q.bed != null) return toast(context, 'No single patient in bed ${q.bed}. Leave the bed out, then choose the patient.');
+    if (q.title.isEmpty) return;
+    db.put('tasks', jobRow(q, me: context.session.settings.me, now: now));
     _c.clear();
     _f.requestFocus();
   }

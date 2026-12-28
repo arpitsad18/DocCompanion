@@ -1,4 +1,3 @@
-import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/session.dart';
@@ -6,63 +5,18 @@ import '../../core/ui.dart';
 import '../../data/models.dart';
 import '../patients/patient_forms.dart';
 import '../schedule/event_form.dart';
+import '../ward/job_sheet.dart';
 
 String? patientName(BuildContext context, String? id) => context.db.byId('patients', id)?['name'] as String?;
 
+/// A job, wherever jobs are listed.
 class TaskTile extends StatelessWidget {
   const TaskTile(this.t, {super.key, this.showPatient = true});
   final Task t;
   final bool showPatient;
 
   @override
-  Widget build(BuildContext context) {
-    final due = t.due;
-    final late = due != null && !t.done && due.isBefore(DateTime.now());
-    final who = showPatient ? patientName(context, t.patientId) : null;
-    return InkWell(
-      onTap: () => editTask(context, t: t),
-      child: Padding(
-        padding: const EdgeInsets.only(left: 4, right: 16, top: 2, bottom: 2),
-        child: Row(children: [
-          Semantics(
-            label: t.done ? 'Mark as not done' : 'Mark as done',
-            child: Checkbox(
-              value: t.done,
-              onChanged: (v) {
-                HapticFeedback.lightImpact();
-                final db = context.db;
-                db.put('tasks', {'id': t.id, 'done': v! ? DateTime.now() : null});
-                if (v) toast(context, 'Done: ${t.title}', action: 'Undo', onAction: () => db.put('tasks', {'id': t.id, 'done': null}));
-              },
-            ),
-          ),
-          Expanded(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 10),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(t.title,
-                    style: context.t.bodyStrong.copyWith(
-                        decoration: t.done ? TextDecoration.lineThrough : null, color: t.done ? context.dc.ink2 : null)),
-                if (who != null || due != null)
-                  Text.rich(
-                    TextSpan(children: [
-                      ?(who == null ? null : TextSpan(text: due == null ? who : '$who · ')),
-                      if (due != null)
-                        TextSpan(
-                          text: late ? 'Overdue, ${midSentence(fmtDayTime(due))}' : fmtDayTime(due),
-                          style: late ? TextStyle(color: context.dc.danger) : null,
-                        ),
-                    ]),
-                    style: context.t.small,
-                  ),
-              ]),
-            ),
-          ),
-          if (t.urgent && !t.done) Pill('Urgent', color: context.dc.danger),
-        ]),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => JobRow(t, who: showPatient ? patientName(context, t.patientId) : null);
 }
 
 class ConsultTile extends StatelessWidget {

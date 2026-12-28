@@ -18,6 +18,8 @@ import '../notes/note_editor.dart';
 import '../voice/record_page.dart';
 import '../voice/recording_page.dart';
 import '../work/tiles.dart';
+import '../ward/job_sheet.dart';
+import '../ward/ward_tab.dart' show addResults;
 import 'labs_view.dart';
 import 'patient_forms.dart';
 
@@ -188,8 +190,8 @@ class _Header extends StatelessWidget {
               (Icons.mic_none, 'Record', () => push(context, RecordPage(patientId: p.id))),
               (Icons.assignment_outlined, 'History', () => startHistory(context, patientId: p.id)),
               (Icons.edit_note, 'Note', () => openNote(context, patientId: p.id, kind: NoteKind.soap)),
-              (Icons.bloodtype_outlined, 'Results', () => push(context, LabEntryPage(patient: p), dialog: true)),
-              (Icons.check_box_outlined, 'Job', () => editTask(context, patientId: p.id)),
+              (Icons.bloodtype_outlined, 'Results', () => addResults(context, p)),
+              (Icons.check_box_outlined, 'Job', () => addJob(context, patient: p)),
               (Icons.forum_outlined, 'Consult', () => editConsult(context, patientId: p.id)),
             ])
               Padding(

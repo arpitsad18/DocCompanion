@@ -6,16 +6,20 @@ import 'package:home_widget/home_widget.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app.dart';
+import '../../core/session.dart';
 import '../../core/ui.dart';
+import '../../data/models.dart';
+import '../scan/scan_page.dart';
 import '../history/history_page.dart';
 import '../media/camera_page.dart';
 import '../notes/note_editor.dart';
 import '../patients/patient_forms.dart';
 import '../patients/patient_page.dart';
-import '../patients/patients_tab.dart';
 import '../schedule/event_form.dart';
 import '../vault/vault_tab.dart';
 import '../voice/record_page.dart';
+import '../ward/job_sheet.dart';
+import '../ward/ward_tab.dart';
 import '../work/cme_page.dart';
 import '../work/logbook_page.dart';
 import 'search_page.dart';
@@ -25,8 +29,10 @@ import 'toolkit_tab.dart';
 /// Four places and one button. The button is the point of the app: whatever
 /// you need to keep, it's one tap from anywhere.
 class Shell extends StatefulWidget {
-  const Shell({super.key, this.initialTab = 0});
-  final int initialTab;
+  const Shell({super.key, this.initialTab});
+
+  /// Normally the ward list if anyone is on it, otherwise Today.
+  final int? initialTab;
 
   static ShellState? maybeOf(BuildContext context) => context.findAncestorStateOfType<ShellState>();
 
@@ -35,7 +41,8 @@ class Shell extends StatefulWidget {
 }
 
 class ShellState extends State<Shell> {
-  late int _tab = widget.initialTab;
+  late final _home = widget.initialTab ?? (context.db.count("SELECT count(*) FROM patients WHERE status = 'inpatient'") > 0 ? 1 : 0);
+  late int _tab = _home;
   late final _seen = {_tab};
   final vaultSection = ValueNotifier(VaultSection.images);
   StreamSubscription<Uri?>? _clicks;
@@ -97,11 +104,11 @@ class ShellState extends State<Shell> {
 
   @override
   Widget build(BuildContext context) {
-    const tabs = [TodayTab(), PatientsTab(), null, ToolkitTab()];
+    const tabs = [TodayTab(), WardTab(), null, ToolkitTab()];
     return PopScope(
-      canPop: _tab == 0,
+      canPop: _tab == _home,
       onPopInvokedWithResult: (did, _) {
-        if (!did) go(0);
+        if (!did) go(_home);
       },
       child: Scaffold(
         body: IndexedStack(index: _tab, sizing: StackFit.expand, children: [
@@ -129,7 +136,7 @@ class _Bar extends StatelessWidget {
 
   static const _items = [
     ('Today', Icons.wb_twilight_outlined, Icons.wb_twilight),
-    ('Patients', Icons.people_outline, Icons.people),
+    ('Ward', Icons.view_agenda_outlined, Icons.view_agenda),
     ('Vault', Icons.photo_library_outlined, Icons.photo_library),
     ('Toolkit', Icons.medical_services_outlined, Icons.medical_services),
   ];
@@ -221,7 +228,12 @@ class _NewGrid extends StatelessWidget {
     final small = <(String, IconData, Future<void> Function(BuildContext))>[
       ('Note', Icons.edit_note, (c) => openNote(c)),
       ('History', Icons.assignment_outlined, (c) => startHistory(c)),
-      ('Job', Icons.add_task, (c) => editTask(c)),
+      (
+        'Job',
+        Icons.add_task,
+        (c) => addJob(c, patients: [for (final r in c.db.all("SELECT * FROM patients WHERE status = 'inpatient'")) Patient(r)])
+      ),
+      ('Scan sheet', Icons.document_scanner_outlined, (c) => startScan(c, null)),
       (
         'Patient',
         Icons.person_add_alt,
@@ -257,7 +269,7 @@ class _NewGrid extends StatelessWidget {
         ]),
       ),
       const SizedBox(height: 10),
-      for (var r = 0; r < 3; r++)
+      for (var r = 0; r * 3 < small.length; r++)
         Row(children: [
           for (final (label, icon, go) in small.skip(r * 3).take(3))
             Expanded(
@@ -274,6 +286,7 @@ class _NewGrid extends StatelessWidget {
                 ),
               ),
             ),
+          for (var i = small.length; i < (r + 1) * 3; i++) const Spacer(),
         ]),
     ]);
   }

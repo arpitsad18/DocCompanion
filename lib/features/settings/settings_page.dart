@@ -133,6 +133,17 @@ class _SettingsPageState extends State<SettingsPage> {
             block('Theme', Choice(options: const {ThemeMode.system: 'Match phone', ThemeMode.light: 'Light', ThemeMode.dark: 'Dark'}, value: s.theme, onChanged: (v) => s.theme = v)),
             block('Results and calculators', Choice(options: const {false: 'mg/dL, g/dL', true: 'mmol/L, μmol/L'}, value: s.si, onChanged: (v) => s.si = v)),
           ]),
+          const SectionTitle('Ward and handover'),
+          RowGroup(children: [
+            block(
+              'A plan is out of date after',
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Choice(options: const {12: '12 hours', 24: '24 hours', 48: '48 hours'}, value: s.staleHours, onChanged: (v) => s.staleHours = v),
+                const SizedBox(height: 8),
+                Text('The ward list and handover then ask whether it’s still right. This is a reminder, not a clinical standard.', style: context.t.small),
+              ]),
+            ),
+          ]),
           const SectionTitle('Lock and privacy'),
           RowGroup(children: [
             block(

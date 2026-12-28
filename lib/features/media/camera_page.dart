@@ -17,9 +17,12 @@ import 'vault_image.dart';
 /// The app's own camera. Using it, rather than the phone's camera app, is what
 /// keeps patient photos out of the gallery and out of cloud photo backup.
 class CameraPage extends StatefulWidget {
-  const CameraPage({super.key, this.patientId, this.category});
+  const CameraPage({super.key, this.patientId, this.category, this.single = false});
   final String? patientId;
   final Category? category;
+
+  /// Take one photo and hand back its id, for scanning.
+  final bool single;
 
   @override
   State<CameraPage> createState() => _CameraPageState();
@@ -122,12 +125,15 @@ class _CameraPageState extends State<CameraPage> with WidgetsBindingObserver {
     } finally {
       _saving--;
       if (mounted) setState(() {});
+      if (mounted && widget.single && _shots.isNotEmpty) Navigator.pop(context, _shots.last.id);
     }
   }
 
   Future<void> _import() async {
     final s = context.session;
-    final files = await ImagePicker().pickMultiImage(requestFullMetadata: false);
+    final files = widget.single
+        ? [?await ImagePicker().pickImage(source: ImageSource.gallery, requestFullMetadata: false)]
+        : await ImagePicker().pickMultiImage(requestFullMetadata: false);
     if (files.isEmpty) return;
     var failed = 0;
     for (final f in files) {
@@ -138,7 +144,7 @@ class _CameraPageState extends State<CameraPage> with WidgetsBindingObserver {
         failed++;
       }
     }
-    if (!mounted) return;
+    if (!mounted || widget.single && failed == 0) return;
     if (failed > 0) toast(context, '$failed of ${files.length} couldn’t be read');
     await showDialog<void>(
       context: context,

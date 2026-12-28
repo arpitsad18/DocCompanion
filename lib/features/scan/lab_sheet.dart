@@ -254,6 +254,8 @@ LabRow? _row(List<Word> name, List<Word> rest, List<Word> below, LabTest t, Layo
       unit = '';
     }
   }
+  // Printed as urea nitrogen, mg/dL has only one meaning.
+  if (unit == 'mg/dL' && t.key == 'urea' && RegExp('nitrogen|bun', caseSensitive: false).hasMatch(name.map((w) => w.text).join(' '))) unit = 'mg/dL BUN';
   final k = unit == null ? null : (t.unit.isEmpty ? 1.0 : toStored(t, unit));
   if (unit != null && k == null) doubts.add(Doubt.oddUnit);
 

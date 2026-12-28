@@ -11,7 +11,7 @@ enum Part {
   meds('dh.meds', 'Medicines', r'(?:drug\s*history|(?:current\s*|regular\s*)?(?:medications?|medicines|meds|drugs)|treatment\s*history|d\.?\s?h\.?|d\.?hx\.?)'),
   social('sh.other', 'Social history', r'(?:(?:personal\s*(?:and|&)\s*)?social\s*(?:history|circumstances)|personal\s*history|social|s\.?\s?h\.?)'),
   family('fh.fh', 'Family history', r'(?:family\s*history|family|f\.?\s?h\.?)'),
-  obs('vitals.text', 'Observations', r'(?:observations?|vitals?(?:\s*signs)?|vital\s*signs|obs|on\s*examination|examination|o/e)');
+  obs('exam.general', 'Observations', r'(?:observations?|vitals?(?:\s*signs)?|vital\s*signs|obs|on\s*examination|examination|o/e)');
 
   const Part(this.key, this.label, this._heading);
 
