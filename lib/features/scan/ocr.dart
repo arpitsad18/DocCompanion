@@ -146,8 +146,10 @@ class Ocr {
     }
     // Upside down: read a few long runs both ways and believe the surer one.
     final probe = ([...boxes]..sort((a, b) => b.w.compareTo(a.w))).take(5).toList();
-    double sure(bool flip) => probe.fold(0.0, (s, b) => s + (_readLine(page, b, flip: flip)?.mean ?? 0));
-    if (probe.isNotEmpty && sure(true) > sure(false)) {
+    var seen = {for (final b in probe) b: _readLine(page, b)};
+    final up = probe.fold(0.0, (s, b) => s + (seen[b]?.mean ?? 0)), down = probe.fold(0.0, (s, b) => s + (_readLine(page, b, flip: true)?.mean ?? 0));
+    if (probe.isNotEmpty && down > up) {
+      seen = const {};
       page = page.turned(2);
       turned += 2;
       boxes = [for (final b in boxes) Box(page.width - b.cx, page.height - b.cy, b.w, b.h, b.angle)];
@@ -156,7 +158,8 @@ class Ocr {
 
     final runs = <Run>[], glyphs = <List<_Glyph>>[];
     for (final (i, b) in boxes.indexed) {
-      final line = _readLine(page, b);
+      // The long runs were read already, to see which way up the page is.
+      final line = seen.containsKey(b) ? seen[b] : _readLine(page, b);
       if (line != null) _split(page, b, line, runs, glyphs);
       onProgress?.call(.35 + .65 * (i + 1) / boxes.length);
     }
