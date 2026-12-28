@@ -37,7 +37,7 @@ const _names = <String, List<String>>{
   'crp': ['crp', 'c-reactive protein', 'c reactive protein'],
   'esr': ['esr', 'erythrocyte sedimentation rate'],
   'pct': ['procalcitonin'],
-  'trop': ['troponin t', 'hs troponin t', 'hs-troponin t', 'high sensitivity troponin t', 'troponin t, hs', 'hs-tnt'],
+  'trop': ['troponin t', 'troponin t hs', 'hs troponin t', 'hs-troponin t', 'high sensitivity troponin t', 'troponin t, hs', 'hs-tnt'],
   'bnp': ['nt-probnp', 'nt probnp', 'nt-pro bnp'],
   'lact': ['lactate', 'serum lactate', 'plasma lactate'],
   'ph': ['ph'],

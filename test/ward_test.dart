@@ -221,6 +221,44 @@ void main() {
       }
     });
 
+    test('reads its own words for every test the app keeps', () {
+      for (final si in [false, true]) {
+        for (final t in labByKey.values) {
+          for (final m in [1.0, 1.7, .6]) {
+            double r(double v) => double.parse(v.toStringAsFixed(t.dp));
+            final a = r(t.low + (t.high - t.low) * .3), b = r(t.high * m);
+            if (a == b) continue;
+            final x = ward(labs: [lab('b', t.key, b, at(15)), lab('a', t.key, a, at(6))]);
+            final d = draftLines(x, now: now, limit: limit, si: si), line = d.where((l) => l.id.startsWith('lab:')).single.text;
+            expect(labClaims(line).lastOrNull?.test.key, t.key, reason: line);
+            expect(check(d, x, now: now, limit: limit, si: si).where((f) => f.key.startsWith('lab:')).map((f) => f.title), isEmpty, reason: line);
+          }
+        }
+      }
+    });
+
+    test('says which typed lines it couldn’t check', () {
+      List<String> unread(String t) {
+        final l = [...draft(), Line(id: 'own:1', section: Sect.aware, text: t)], read = <String>{};
+        check(l, w(), now: now, limit: limit, read: read);
+        return [for (final x in notChecked(l, read)) x.text];
+      }
+
+      expect(unread('Daughter visiting at eight'), ['Daughter visiting at eight']);
+      expect(unread('Potassium much the same'), ['Potassium much the same'], reason: 'named, but no number to compare');
+      expect(unread('Allergic to penicillin'), isEmpty);
+    });
+
+    test('names with accents, ticks and ages in brackets', () {
+      final o = Patient({...patient(), 'id': 'p2', 'name': 'Luis Contrivé', 'mrn': 'TEST-2002', 'bed': '14'});
+      List<Finding> typed(Sect at, String t) => run([...draft(), Line(id: 'own:1', section: at, text: t)], w(), others: [o]);
+      expect(typed(Sect.aware, 'Contrivé needs a bed').first.issue, Issue.identity);
+      expect(typed(Sect.aware, 'Asha Dummett (71), pneumonia').first.key, 'age');
+      final j = jobs.firstWhere((t) => t.doneAt == null);
+      expect(typed(Sect.todo, '[x] ${j.title}').where((f) => f.key == 'job:${j.id}').single.issue, Issue.contradiction);
+      expect(typed(Sect.todo, '[ ] ${j.title}'), isEmpty);
+    });
+
     test('says when the chart has moved on', () {
       final before = edit('task:t1', 'Repeat potassium at six, Lena');
       final after = ward(jobs: [job('t1', 'Repeat potassium', due: at(20), test: 'k', ack: at(9)), jobs[1]], labs: labs, consults: [consult]);

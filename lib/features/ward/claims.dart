@@ -21,10 +21,13 @@ final _num = RegExp(r'^[~≈]?(\d+(?:\.\d+)?)(.*)$');
 const _arrow = {'→', '->', '-->', '=>', 'to', 'then', '>'};
 const _link = {
   'is', 'was', 'of', 'now', 'up', 'down', 'to', '=', ':', 'today', 'still', 'has', 'gone', 'risen', 'fallen', 'come', 'came', 'back', 'level', 'count', //
-  'latest', 'last', 'result', 'this', 'morning', 'evening', 'tonight', 'rose', 'fell', 'stable', 'steady', 'improving', 'worsening', 'better', 'worse', 'dropped', 'climbed', 'currently', 'from', 'only', 'about', 'around', 'and', 'being', 'low', 'high', 'raised', 'normal', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'on',
+  'latest', 'last', 'result', 'this', 'morning', 'evening', 'tonight', 'rose', 'fell', 'stable', 'steady', 'improving', 'worsening', 'better', 'worse', 'dropped', 'climbed', 'currently', 'from', 'only', 'about', 'around', 'and', 'being', 'low', 'high', 'raised', 'normal', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'on', 'at', 'as', 'reads', 'reading', 'reported', 'measured', 'comes',
 };
 const _past = {'was', 'from', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'previously', 'had'};
 const _maybe = {'if', 'above', 'over', 'below', 'under', 'target', 'aim', 'until', 'when', 'unless', 'keep', 'once', 'less', 'more', 'than', '<', '>', '≥', '≤', 'should', 'exceeds', 'drops', 'falls', 'rises'};
+
+/// "2.0 (H)" is a high INR, not two hours.
+const _marks = {'H', 'HH', 'L', 'LL'};
 
 /// Finds "K+ 5.9", "creatinine 2.1 → 2.6 mg/dL", "Hb was 9.1 yesterday".
 /// Targets, conditions, doses and times are not results and are passed over.
@@ -78,7 +81,7 @@ List<LabClaim> labClaims(String text) {
           } else if (u != null) {
             unit = u;
             used = 2;
-          } else if (RegExp(r'^(mmol|mg|g|ml|mls|units?|u|am|pm|h|hrs?|hours?|days?|min|mins|weeks?|x|times|bags?|doses?|-|–|/)$', caseSensitive: false).hasMatch(next)) {
+          } else if (!_marks.contains(next) && RegExp(r'^(mmol|mg|g|ml|mls|units?|u|am|pm|h|hrs?|hours?|days?|min|mins|weeks?|x|times|bags?|doses?|-|–|/)$', caseSensitive: false).hasMatch(next)) {
             break; // a dose, a time or a range
           }
         }
@@ -103,6 +106,17 @@ List<LabClaim> labClaims(String text) {
     }
   }
   return out;
+}
+
+/// Whether a test is named at all, even where no result could be made out.
+bool namesTest(String text, String key) {
+  final w = text.replaceAll(RegExp(r'[()\[\],:=.;]'), ' ').split(RegExp(r'\s+')).where((s) => s.isNotEmpty).toList();
+  for (var i = 0; i < w.length; i++) {
+    for (var n = 3; n >= 1; n--) {
+      if (i + n <= w.length && labWord(w.sublist(i, i + n).join(' '))?.key == key) return true;
+    }
+  }
+  return false;
 }
 
 /// Whether a stored value would be written as this claim, in the unit it gives

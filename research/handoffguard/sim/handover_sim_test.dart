@@ -1,7 +1,7 @@
 // Simulated handovers with known mistakes, to see what each design would let
 // through. Everybody here is invented.
 //
-//   SPLIT=dev|held|fresh OUT=file.json flutter test research/handoffguard/sim/handover_sim_test.dart
+//   SPLIT=dev|held|fresh|last OUT=file.json flutter test research/handoffguard/sim/handover_sim_test.dart
 //
 // This measures software: whether a discrepancy is prevented, shown or neither.
 // It says nothing about what a tired person would notice, do or ignore.
@@ -118,6 +118,34 @@ final splits = {
       'fact': [(v) => 'Needs a hearing aid battery', (v) => 'Partner is staying overnight'],
     },
   ),
+  // Written after `fresh` had been run and its faults fixed. The last one: whatever it shows is what is reported.
+  'last': Split(
+    first: ['Kenji', 'Zara', 'Mattias', 'Lakshmi', 'Dermot', 'Aoife', 'Viktor', 'Nadia'],
+    last: ['Quasimodi', 'Artificio', 'Nichtecht', 'Falsåsen', 'Kalpnik', 'Fabrikat', 'Mirage', 'Noexiste'],
+    dx: [('Acute appendicitis', 'appendicitis'), ('Sickle cell crisis', 'sickle crisis'), ('Infective endocarditis', 'IE'), ('Acute asthma', 'asthma attack'), ('Hypertensive emergency', 'very high BP'), ('Diverticulitis with perforation', 'perforated diverticulum')],
+    allergies: ['Cefuroxime (anaphylaxis)', 'Morphine', 'Plasters'],
+    jobs: ['Consent for theatre', 'Repeat ECG', 'Order CT abdomen', 'Prescribe fluids', 'Family meeting', 'Peak flow chart'],
+    specialties: ['Urology', 'Microbiology', 'Cardiology'],
+    owners: ['Noor', 'Emil'],
+    plans: ['Theatre first thing', 'Morphine as charted', 'Six weeks of IV antibiotics', 'Nebulisers every four hours', 'Bring the blood pressure down slowly'],
+    labs: ['wbc', 'hco3', 'cl', 'lymph', 'ferr', 'ast'],
+    say: {
+      'severity': [(v) => 'I’m calling them ${v['s']!.toLowerCase()}', (v) => '${v['s']}, looks the same as this morning'],
+      'who': [(v) => '${v['age']}yo ${v['sex']}. ${v['dx']}', (v) => 'Pt is ${v['age']}, came in with ${v['dx']}'],
+      'allergy': [(v) => 'Allergy to ${v['a']} on the band', (v) => 'Red band: ${v['a']}'],
+      'noallergy': [(_) => 'No drug allergies we know of', (_) => 'Allergies: none'],
+      'plan': [(v) => 'Carry on: ${v['p']!.toLowerCase()}', (v) => 'The consultant wants: ${v['p']!.toLowerCase()}'],
+      'lab': [(v) => '${v['t']} sitting at ${v['v']}', (v) => '${v['v']} ${v['u']} is the newest ${v['t']!.toLowerCase()} (${v['old']} last time)', (v) => '${v['t']} went ${v['old']} to ${v['v']} ${v['u']}'],
+      'todo': [(v) => 'Could you ${v['j']!.toLowerCase()}${v['at']}?', (v) => 'Left for tonight: ${v['j']!.toLowerCase()}${v['at']}'],
+      'unknown': [(v) => 'Did anyone ${v['j']!.toLowerCase()}? I couldn’t find out', (v) => '${v['j']}, status unclear'],
+      'sent': [(v) => '${v['j']} is in progress, nothing back so far', (v) => 'Waiting on ${v['j']!.toLowerCase()}'],
+      'notdone': [(v) => 'I never managed to ${v['j']!.toLowerCase()}', (v) => '${v['j']} still hasn’t happened'],
+      'falsedone': [(v) => '${v['j']} ticked off', (v) => 'Already took care of ${v['j']!.toLowerCase()}'],
+      'consult': [(v) => '${v['c']} will ring when they can', (v) => 'No reply from ${v['c']!.toLowerCase()}'],
+      'other': [(v) => '${v['last']}’s relatives want an update', (v) => 'Mixed up the forms with ${v['mrn']}, sorted now'],
+      'fact': [(v) => 'Bed is by the door', (v) => 'Prefers to be called by first name'],
+    },
+  ),
 };
 
 const kinds = ['omit-allergy', 'omit-urgent-job', 'omit-severity', 'omit-consult', 'omit-result', 'stale-result', 'stale-plan', 'wrong-value', 'wrong-unit', 'false-done', 'wrong-allergy', 'wrong-severity', 'invented-result', 'other-patient', 'wrong-age'];
@@ -126,8 +154,11 @@ const kinds = ['omit-allergy', 'omit-urgent-job', 'omit-severity', 'omit-consult
 const minor = {'omit-consult', 'wrong-age', 'stale-plan'};
 
 class Mistake {
-  Mistake(this.kind, this.target, this.found);
+  Mistake(this.kind, this.target, this.found, {this.line});
   final String kind, target;
+
+  /// The line that is wrong, where there is one.
+  String? line;
   final bool Function(Finding) found;
 }
 
@@ -224,6 +255,7 @@ Case make(Random r, Split s, int n, int errors) {
     // One mistake to a line, so each can be told apart.
     final where = switch (kind) { 'omit-allergy' || 'wrong-allergy' => 'allergy', 'omit-severity' || 'wrong-severity' => 'severity', 'omit-urgent-job' => 't0', 'false-done' => 't1', 'omit-consult' => 'consult', 'omit-result' || 'stale-result' || 'wrong-value' || 'wrong-unit' => 'lab', 'wrong-age' => 'who', 'stale-plan' => 'plan', _ => kind };
     if (!used.add(where)) continue;
+    final before = mistakes.length;
     bool lab0(Finding x) => x.refs.any((r) => r.startsWith('labs:l$k0-')) || x.add?.id == 'lab:$k0';
     switch (kind) {
       case 'omit-allergy':
@@ -263,7 +295,7 @@ Case make(Random r, Split s, int n, int errors) {
         swap('lab$k0', 'lab', lab(k0, now: slip));
         mistakes.add(Mistake(kind, k0, (x) => lab0(x) && x.issue != Issue.omission));
       case 'wrong-unit':
-        final u = const {'k': 'mg/dL', 'na': 'mg/dL', 'cr': 'umol/L', 'hb': 'g/L', 'crp': 'g/L', 'wbc': 'g/dL', 'mg': 'mmol/L', 'alt': 'g/L', 'plt': 'g/dL', 'bili': 'umol/L', 'glu': 'mmol/L', 'lact': 'mg/dL', 'ca': 'mEq/L', 'po4': 'g/L', 'alp': 'mmol/L', 'inr': 'mg/dL', 'urea': 'mmol/L', 'alb': 'g/L'}[k0]!;
+        final u = const {'k': 'mg/dL', 'na': 'mg/dL', 'cr': 'umol/L', 'hb': 'g/L', 'crp': 'g/L', 'wbc': 'g/dL', 'mg': 'mmol/L', 'alt': 'g/L', 'plt': 'g/dL', 'bili': 'umol/L', 'glu': 'mmol/L', 'lact': 'mg/dL', 'ca': 'mEq/L', 'po4': 'g/L', 'alp': 'mmol/L', 'inr': 'mg/dL', 'urea': 'mmol/L', 'alb': 'g/L', 'hco3': 'mg/dL', 'cl': 'g/L', 'lymph': 'g/dL', 'ferr': 'mmol/L', 'ast': 'g/L'}[k0]!;
         lines[lines.indexWhere((l) => l.id == 'own:lab$k0')] = Line(id: 'own:lab$k0', section: Sect.done, text: one(s.say['lab']!.where((f) => f({'t': '', 'v': '', 'old': '', 'u': 'UNIT'}).contains('UNIT')).toList())(lab(k0, unit: u)));
         mistakes.add(Mistake(kind, k0, (x) => lab0(x) && x.issue != Issue.omission));
       case 'invented-result':
@@ -282,6 +314,7 @@ Case make(Random r, Split s, int n, int errors) {
         p['plan_at'] = ms(back(40));
         mistakes.add(Mistake(kind, 'plan', (x) => x.key == 'plan-age'));
     }
+    if (mistakes.length > before) mistakes.last.line = 'own:${where == 'lab' ? 'lab$k0' : kind == 'invented-result' ? 'invented' : kind == 'other-patient' ? 'other' : where}';
   }
   return Case(WardPatient(Patient(p), jobs, [consult], latest(labs, p['sex'] as String), labs, null), lines, mistakes, others);
 }
@@ -308,9 +341,11 @@ void main() {
         spent.stop();
         // Full design: the draft is there, and typed lines sit on top of it.
         final draft = draftLines(c.w, now: now, limit: limit), full = [...draft, ...c.lines];
+        final read = <String>{};
         spent.start();
-        final both = check(full, c.w, now: now, limit: limit, others: c.others, people: {...s.owners});
+        final both = check(full, c.w, now: now, limit: limit, others: c.others, people: {...s.owners}, read: read);
         spent.stop();
+        final unread = {for (final l in notChecked(full, read)) l.id};
         List<Finding> stray(List<Finding> f) => [for (final x in f) if (!c.mistakes.any((m) => m.found(x))) x];
         for (final x in stray(typed)) {
           falsely.update('typed ${x.issue.name} ${x.key.split(':').first}', (v) => v + 1, ifAbsent: () => 1);
@@ -326,14 +361,14 @@ void main() {
           'case': i, 'errors': errors, 'lines': [for (final l in c.lines) l.text],
           'mistakes': [
             for (final m in c.mistakes)
-              {'kind': m.kind, 'target': m.target, 'critical': !minor.contains(m.kind), 'checklist': checklistFlags(c.lines) && m.kind.startsWith('omit') && !c.lines.any((l) => l.section == (m.kind == 'omit-severity' ? Sect.illness : Sect.todo)), 'worklist': preventedByDraft(m.kind), 'checker': typed.any(m.found), 'full': preventedByDraft(m.kind) || both.any(m.found)}
+              {'kind': m.kind, 'target': m.target, 'critical': !minor.contains(m.kind), 'checklist': checklistFlags(c.lines) && m.kind.startsWith('omit') && !c.lines.any((l) => l.section == (m.kind == 'omit-severity' ? Sect.illness : Sect.todo)), 'worklist': preventedByDraft(m.kind), 'checker': typed.any(m.found), 'full': preventedByDraft(m.kind) || both.any(m.found), 'fullOrMarked': preventedByDraft(m.kind) || both.any(m.found) || unread.contains(m.line)}
           ],
-          'findings': {'checker': typed.length, 'full': both.length}, 'false': {'checker': stray(typed).length, 'full': stray(both).length, 'checkerCritical': stray(typed).where((x) => x.critical).length},
+          'findings': {'checker': typed.length, 'full': both.length}, 'notChecked': unread.length, 'false': {'checker': stray(typed).length, 'full': stray(both).length, 'checkerCritical': stray(typed).where((x) => x.critical).length},
         });
       }
     }
 
-    final arms = ['checklist', 'worklist', 'checker', 'full'];
+    final arms = ['checklist', 'worklist', 'checker', 'full', 'fullOrMarked'];
     final all = [for (final r in rows) for (final m in r['mistakes'] as List) m as Map];
     Map<String, Object> tally(Iterable<Map> l) => {'n': l.length, for (final a in arms) a: l.where((m) => m[a] == true).length};
     final clean = rows.where((r) => r['errors'] == 0).toList();
@@ -345,6 +380,7 @@ void main() {
       'cleanHandoversWithAnyFalseAlert': {for (final a in ['checker', 'full']) a: '${clean.where((r) => ((r['false'] as Map)[a] as int) > 0).length}/${clean.length}'},
       'falseByRule': falsely,
       'findingsPerHandover': {for (final a in ['checker', 'full']) a: (rows.fold<int>(0, (v, r) => v + ((r['findings'] as Map)[a] as int)) / rows.length).toStringAsFixed(2)},
+      'notCheckedPerHandover': (rows.fold<int>(0, (v, r) => v + (r['notChecked'] as int)) / rows.length).toStringAsFixed(2),
       'msPerCheck': (spent.elapsedMicroseconds / 1000 / rows.length / 2).toStringAsFixed(2),
     };
     stdout.writeln(const JsonEncoder.withIndent(' ').convert(out));
