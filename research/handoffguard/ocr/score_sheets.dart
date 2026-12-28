@@ -1,3 +1,4 @@
+// ignore_for_file: avoid_print
 // Scores the app's parsers against what the generator printed.
 //
 //   dart run research/handoffguard/ocr/score_sheets.dart SHEETS/dev READ/dev [OUT.json] [-v]

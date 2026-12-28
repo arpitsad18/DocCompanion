@@ -7,6 +7,7 @@ import 'package:doc_companion/core/session.dart';
 import 'package:doc_companion/core/theme.dart';
 import 'package:doc_companion/data/models.dart';
 import 'package:doc_companion/features/home/shell.dart';
+import 'package:doc_companion/features/home/toolkit_tab.dart';
 import 'package:doc_companion/features/scan/scan_page.dart';
 import 'package:doc_companion/features/settings/sample_data.dart';
 import 'package:doc_companion/features/scan/reader.dart';
@@ -213,6 +214,37 @@ void main() {
     expect(s.db.byId('tasks', 'demo-t4')!['owner'], 'Ada Example'); // no patient, so not part of it
     expect(jsonEncode([s.db.all('SELECT * FROM patients'), s.db.all('SELECT * FROM labs')]), chart);
     await t.pump(const Duration(seconds: 8));
+  });
+
+  testWidgets('every way into a handover opens the same checked draft', (t) async {
+    final s = await boot(t);
+    final ways = <String, Future<void> Function()>{
+      'ward': () => t.say('Hand over'),
+      'today': () async {
+        t.state<ShellState>(find.byType(Shell)).go(0);
+        await t.settle();
+        await t.say('Handover');
+      },
+      'toolkit': () async {
+        t.state<ShellState>(find.byType(Shell)).go(3);
+        await t.settle();
+        await t.hit(find.descendant(of: find.byType(ToolkitTab), matching: find.text('Handover')));
+      },
+    };
+    for (final MapEntry(key: name, value: go) in ways.entries) {
+      await go();
+      expect(find.byType(HandoverPage), findsOneWidget, reason: name);
+      if (name == 'ward') {
+        await t.say('Add a line');
+        await t.enterText(find.byType(TextField).last, 'If drowsy, call the registrar');
+        await t.say('Save');
+      }
+      await t.find_(find.text('Not checked against the chart'));
+      expect(find.text('Not checked against the chart'), findsOneWidget, reason: name);
+      nav(t).popUntil((r) => r.isFirst);
+      await t.settle();
+    }
+    expect(s.db.count('SELECT count(*) FROM handovers'), 1);
   });
 
   testWidgets('someone else’s sheet can’t be saved; the right one can, once', (t) async {
