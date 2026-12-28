@@ -1,0 +1,501 @@
+{
+ "ent": {
+  "first": [
+   "Odile",
+   "Ruta",
+   "Mirela",
+   "Anouk",
+   "Lamar",
+   "Tamsin",
+   "Yannick",
+   "Umar",
+   "Prakash",
+   "Dov",
+   "Bashir",
+   "Hamid",
+   "Nikos",
+   "Joaquin",
+   "Ileana",
+   "Greta"
+  ],
+  "last": [
+   "Ersatzmann",
+   "Chimerez",
+   "Von Papier",
+   "Mockturtle",
+   "Falsworthy",
+   "Dreamt-Upton",
+   "Makebelief",
+   "Fabulé",
+   "Inventsson",
+   "Pseudowicz",
+   "Dummkopfski",
+   "Notional",
+   "Nonesuch",
+   "Shamwell",
+   "Unpersson",
+   "O'Fiction"
+  ],
+  "dx": [
+   [
+    "Right renal colic",
+    "right-sided kidney stone"
+   ],
+   [
+    "Perianal abscess",
+    "abscess"
+   ],
+   [
+    "Vasovagal syncope",
+    "faint"
+   ],
+   [
+    "Acute cholecystitis",
+    "inflamed gallbladder"
+   ],
+   [
+    "Right-sided pneumothorax",
+    "R pneumothorax"
+   ],
+   [
+    "Necrotising fasciitis of right thigh",
+    "nec fasc R thigh"
+   ],
+   [
+    "Hyperkalaemia",
+    "high potassium"
+   ],
+   [
+    "Left deep vein thrombosis",
+    "L DVT"
+   ],
+   [
+    "Delirium",
+    "acute confusion"
+   ],
+   [
+    "Iron deficiency anaemia",
+    "IDA"
+   ],
+   [
+    "Sepsis of unknown source",
+    "sepsis ?source"
+   ],
+   [
+    "Ulcerative colitis flare",
+    "UC flare"
+   ],
+   [
+    "Right hip fracture",
+    "right NOF fracture"
+   ],
+   [
+    "Acute urinary retention",
+    "retention"
+   ],
+   [
+    "Subarachnoid haemorrhage",
+    "SAH"
+   ],
+   [
+    "Lower respiratory tract infection",
+    "LRTI"
+   ]
+  ],
+  "allergies": [
+   "Flucloxacillin",
+   "Ramipril (angioedema)",
+   "Doxycycline (photosensitivity)",
+   "Peanuts (anaphylaxis)",
+   "Clarithromycin",
+   "Gentamicin",
+   "Iodine",
+   "Chlorhexidine",
+   "Tramadol",
+   "Ciprofloxacin (tendon pain)"
+  ],
+  "jobs": [
+   "Sputum sample",
+   "Book endoscopy",
+   "Rewrite drug chart",
+   "Arterial blood gas",
+   "Ring the coroner's office",
+   "Check pacemaker site",
+   "Repeat potassium",
+   "Capacity assessment",
+   "Bladder scan",
+   "Transfer to HDU",
+   "Blood transfusion",
+   "Falls assessment",
+   "Group and save",
+   "Bowel chart review",
+   "Request old notes",
+   "Cross-match two units",
+   "Remove drain",
+   "Fluid challenge",
+   "Check INR",
+   "Complete DNACPR form",
+   "Weigh patient",
+   "Stool sample",
+   "Eye swab"
+  ],
+  "specialties": [
+   "Endocrinology",
+   "Palliative care",
+   "ENT",
+   "Plastic surgery",
+   "Oncology",
+   "Obstetrics",
+   "Ophthalmology",
+   "Infectious diseases",
+   "Neurosurgery",
+   "Maxillofacial"
+  ],
+  "owners": [
+   "Minh",
+   "Orla",
+   "Tobias",
+   "Rafa",
+   "Hugo",
+   "Shreya",
+   "Ylva",
+   "Dele"
+  ],
+  "plans": [
+   "Seizure precautions",
+   "Clear fluids only",
+   "Aim for home on Friday",
+   "Elevate the leg",
+   "Withhold metformin",
+   "Palliative approach",
+   "High flow oxygen",
+   "Hourly urine output",
+   "Not for escalation beyond the ward",
+   "Repeat scan on Thursday",
+   "Low molecular weight heparin",
+   "Turn every two hours",
+   "Two units of red cells",
+   "Conservative management",
+   "Wean steroids",
+   "Catheter out tomorrow",
+   "Hold ACE inhibitor",
+   "Pelvic drain on free drainage"
+  ]
+ },
+ "alias": {
+  "hb": [
+   "Hb",
+   "HGB",
+   "Haemoglobin"
+  ],
+  "wbc": [
+   "white count",
+   "wcc",
+   "White cells"
+  ],
+  "neut": [
+   "neuts",
+   "ANC",
+   "Neutrophils"
+  ],
+  "plt": [
+   "platelet count",
+   "plts",
+   "Platelets"
+  ],
+  "na": [
+   "sodium",
+   "Na",
+   "Sodium"
+  ],
+  "k": [
+   "serum K",
+   "Potassium",
+   "K+"
+  ],
+  "hco3": [
+   "HCO3",
+   "bicarbonate",
+   "Bicarbonate"
+  ],
+  "cr": [
+   "Creatinine",
+   "creatinine",
+   "Creat"
+  ],
+  "ca": [
+   "Calcium",
+   "calcium"
+  ],
+  "mg": [
+   "magnesium",
+   "mag",
+   "Mg"
+  ],
+  "po4": [
+   "phos",
+   "PO4",
+   "phosphate"
+  ],
+  "bili": [
+   "Bilirubin",
+   "Bili"
+  ],
+  "alt": [
+   "ALT"
+  ],
+  "alp": [
+   "ALP",
+   "alk phos"
+  ],
+  "alb": [
+   "Alb",
+   "Albumin"
+  ],
+  "inr": [
+   "INR"
+  ],
+  "crp": [
+   "crp"
+  ],
+  "trop": [
+   "Trop T",
+   "hs-TnT",
+   "Troponin T"
+  ],
+  "lact": [
+   "lactate",
+   "Lac"
+  ],
+  "ph": [
+   "pH"
+  ],
+  "pco2": [
+   "PaCO2"
+  ],
+  "glu": [
+   "Glucose",
+   "BM",
+   "glucose"
+  ],
+  "ferr": [
+   "Ferritin"
+  ],
+  "esr": [
+   "ESR"
+  ]
+ },
+ "say": {
+  "time": [
+   "around {h12}:{m} {ap}",
+   "at {h}:{m}",
+   "@ {h}:{m}",
+   "{h}:{m}",
+   "at {h12}.{m} {ap}",
+   "due {h}:{m}"
+  ],
+  "sev_stable": [
+   "Not concerned about {them}",
+   "Well at present",
+   "Clinically stable",
+   "Obs fine, {them} looks good",
+   "Stable since admission",
+   "Stable, no worries",
+   "Green",
+   "No concerns from us"
+  ],
+  "sev_watcher": [
+   "Not right yet, low threshold to review",
+   "One to watch",
+   "Keep a close eye on {them}",
+   "Watcher",
+   "Amber",
+   "Watcher overnight",
+   "Might deteriorate",
+   "A bit shaky, watch closely"
+  ],
+  "sev_unstable": [
+   "Worried about {them}, please see first",
+   "Going the wrong way fast",
+   "Peri-arrest earlier, still sick",
+   "Unstable",
+   "Very sick, see first",
+   "Unstable, ICU aware",
+   "Really unwell",
+   "Remains unstable"
+  ],
+  "who": [
+   "{last} ({mrn}): {age} year old {sex}, {dx}",
+   "Main problem {dx}; {age} {sex}",
+   "{dx}, {sex}, {age}",
+   "{name}, {age}{sx}, {dx}",
+   "{name} aged {age}. In with {dx}",
+   "{age}{sx} {dx}",
+   "Admitted: {dx}. Age {age}",
+   "{age} y/o {sex} with {dx}"
+  ],
+  "allergy": [
+   "No {a} please, allergic",
+   "Watch out, {a} allergy",
+   "Allergies = {a}",
+   "Known allergy, {a}",
+   "Avoid {a} (allergy)",
+   "{a} - allergic",
+   "{a} allergy documented",
+   "ALLERGY {a}"
+  ],
+  "noallergy": [
+   "Nil allergies recorded",
+   "Allergies: no",
+   "Allergies: nil",
+   "Not allergic to anything we know of",
+   "NKDA",
+   "Denies allergies",
+   "NKA",
+   "Allergy status: none known"
+  ],
+  "plan": [
+   "We’re doing {p}",
+   "{p}",
+   "Continue with {p}",
+   "Current plan remains {p}",
+   "Overnight plan {p}",
+   "For now: {p}",
+   "Consultant round: {p}",
+   "Plan - {p}"
+  ],
+  "planneg": [
+   "Came off {p} today",
+   "{p} stopped",
+   "{p}: discontinued",
+   "We’ve stopped {p}",
+   "No longer for {p}",
+   "{p} has been cancelled"
+  ],
+  "lab": [
+   "{t} {v} {u}, previously {old}",
+   "Most recent {t}: {v} {u}",
+   "{t} reported as {v} {u}",
+   "{t} {old} to {v} {u}",
+   "Last {t} {v} {u}",
+   "{t} is {v} today",
+   "Got a {t} of {v} {u} this evening",
+   "{t}: {v} {u} (prev {old})",
+   "{t} ({v} {u})",
+   "{t} was {old}, now {v} {u}",
+   "{t} {old} -> {v} {u}",
+   "{t} = {v} {u}",
+   "{t} of {v}"
+  ],
+  "labtrend": [
+   "{t} {dir} to {v} {u}",
+   "{t} has been {dir}, latest {v} {u}",
+   "{t} {v}, {dir}",
+   "{t} is {dir} ({v} {u})",
+   "{t} {dir} from {old} to {v}"
+  ],
+  "up": [
+   "increasing",
+   "going up",
+   "higher",
+   "climbing"
+  ],
+  "down": [
+   "falling",
+   "on the way down",
+   "down",
+   "lower"
+  ],
+  "todo": [
+   "{J} {at}",
+   "Pls {j} {at}",
+   "{J} {at}, {o} is on it",
+   "{J} {at} ({o})",
+   "{j} needed {at} please",
+   "- {J} {at}",
+   "Outstanding: {j} {at}",
+   "{o} to {j} {at}",
+   "Need to {j} {at}",
+   "TODO {j} {at}"
+  ],
+  "unknown": [
+   "{J} ?? done or not",
+   "Not sure whether {j} was done",
+   "{J}: don’t know if it was done",
+   "Find out if {j} was done",
+   "{J}, please check if this happened",
+   "{J} due earlier, not confirmed",
+   "{J}: haven’t heard"
+  ],
+  "sent": [
+   "Await {j}",
+   "Chasing {j}, was sent earlier",
+   "{J} pending",
+   "Result of {j} still to come",
+   "{J} went off an hour ago",
+   "{J} sent, no result yet",
+   "{J} taken and sent, please chase"
+  ],
+  "notdone": [
+   "{J} was not done on days",
+   "Sorry, {j} still not done",
+   "{J} NOT done",
+   "Unable to do {j}",
+   "{J} didn’t get done today",
+   "{J} failed twice, not done",
+   "Haven’t done {j}"
+  ],
+  "done": [
+   "{J} done",
+   "{J} was done earlier",
+   "{J} finished",
+   "{J} - sorted",
+   "{j} done, nothing to follow up",
+   "{J} completed",
+   "{J} ✓",
+   "{J} all done"
+  ],
+  "consult": [
+   "{c} referral in, not seen yet",
+   "Awaiting {c}",
+   "Hoping {c} see {them} tomorrow",
+   "Referred to {c}",
+   "{c} r/v pending",
+   "{c} opinion outstanding",
+   "Asked {c} for advice, nothing yet"
+  ],
+  "other": [
+   "{last} is next door and also needs a review",
+   "Bed {bed} {last} has chest pain",
+   "{last}: bloods to chase",
+   "{last} NBM from midnight",
+   "Don’t forget {name}",
+   "Tell {last}’s son about the scan",
+   "{mrn} needs a cannula"
+  ],
+  "fact": [
+   "Has a dog that a neighbour is feeding",
+   "Prefers tea without sugar",
+   "Lives alone on the third floor",
+   "Cannula in the right forearm, day 2",
+   "Passing urine, 40 ml an hour",
+   "Temp 37.4 this afternoon",
+   "Walked 20 metres with a frame",
+   "HR 88 and regular",
+   "Two previous admissions this year",
+   "Weighs 71 kg",
+   "If febrile above 38, call me",
+   "Sats 96% on air",
+   "Interpreter booked for the morning",
+   "GCS 15",
+   "Uses a walking stick at home",
+   "Son is flying in on Saturday",
+   "Had a kidney injury two years ago",
+   "Nursing home resident",
+   "Keen to go home",
+   "Bowels opened once"
+  ]
+ },
+ "name": "test",
+ "seed": "efac0840ecec0931e3152cf1e8c0494c4d3eb602dee738f724c0b390a2f62f1a"
+}
