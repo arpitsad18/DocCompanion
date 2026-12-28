@@ -64,7 +64,7 @@ class LabSheet {
 /// Below this the least certain character makes a number unusable.
 const sureEnough = .9;
 
-final _range = RegExp(r'[(\[]?\s*(\d+(?:[.,]\d+)?)\s*[-–—~]\s*(\d+(?:[.,]\d+)?)\s*[)\]]?');
+final _range = RegExp(r'[(\[]?\s*(\d+(?:[.,]\d+)?)\s*(?:[-–—~]|to)\s*(\d+(?:[.,]\d+)?)\s*[)\]]?');
 final _oneSided = RegExp(r'[(\[]\s*[<>≤≥]\s*\d+(?:[.,]\d+)?\s*[)\]]');
 final _number = RegExp(r'^[<>≤≥]?\d+(?:[.,]\d+)?$');
 final _flag = RegExp(r'^[*(]*(HH|LL|H|L|High|Low|HIGH|LOW)[*)]*$');
@@ -175,8 +175,9 @@ LabRow? _other(List<Word> w, Layout l) {
   final rest = w.skip(n).toList();
   final text = rest.map((x) => x.text).join(' ');
   final number = rest.where((x) => _number.hasMatch(x.text)).firstOrNull;
-  if (number == null || !(_range.hasMatch(text) || rest.any((x) => foldUnit(x.text) != null))) return null;
-  return LabRow(name: [for (final x in w.take(n)) x.text].join(' '), box: Box.around(w.map((x) => x.box)), raw: number.text);
+  // "White cell count Haemolysed 10^9/L" has no number, and still needs to be seen.
+  if (!(_range.hasMatch(text) || rest.any((x) => foldUnit(x.text) != null || (number != null && RegExp(r'^\(.+\)$').hasMatch(x.text))))) return null;
+  return LabRow(name: [for (final x in w.take(n)) x.text].join(' '), box: Box.around(w.map((x) => x.box)), raw: number?.text ?? '');
 }
 
 /// A narrow "1.9" can come back as "19" with nothing to say anything was lost,
@@ -227,6 +228,8 @@ LabRow? _row(List<Word> name, List<Word> rest, List<Word> below, LabTest t, Layo
   final left = [for (final w in rest) if (!used.contains(w)) w];
   for (final (i, w) in left.indexed) {
     var s = w.text;
+    // "Calcium (mmol/L)   2.20"
+    if (RegExp(r'^\((.+)\)$').firstMatch(s) case final m? when foldUnit(m[1]!) != null) s = m[1]!;
     final stuck = RegExp(r'^([<>≤≥]?\d+(?:[.,]\d+)?)([A-Za-zµμ%].*)$').firstMatch(s);
     if (stuck != null && foldUnit(stuck[2]!) != null) {
       numbers.add(Word(w.run, stuck[1]!, w.box, w.x0, w.x1, w.y));
@@ -267,7 +270,7 @@ LabRow? _row(List<Word> name, List<Word> rest, List<Word> below, LabTest t, Layo
     }
     if (_noPoint(w.text, t, unit, rest, below)) doubts.add(Doubt.decimal);
     if (w.run.confidence < sureEnough || !w.run.agrees) doubts.add(Doubt.faint);
-    if ((w.run.alike ?? 1) < printLimit) doubts.add(Doubt.pen);
+    if ((w.run.alike ?? 0) < printLimit) doubts.add(Doubt.pen); // nothing to compare with proves nothing
   }
   // Words where a number should be, or beside it, usually say why not to trust it.
   if (words.isNotEmpty) doubts.add(Doubt.noValue);

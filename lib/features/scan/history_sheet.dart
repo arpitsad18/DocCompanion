@@ -47,13 +47,15 @@ HistorySheet readHistorySheet(PageText page) {
   final l = Layout(page), head = readHead(l);
   final open = <(Part, Word, List<Word>)>[], loose = <String>[];
   var known = true;
+  double? margin; // where the first heading starts
   double? column; // where headings start, on a sheet that prints them beside their text
   for (final line in l.lines) {
     if (_heading(line, l.height) case (final p, final n)?) {
+      margin ??= line.words.first.x0;
       if (n < line.words.length) column ??= line.words.first.x0;
       known = true;
       open.add((p, line.words.first, line.words.sublist(n)));
-    } else if (open.isNotEmpty && _unknownHeading(line, column, l.height)) {
+    } else if (open.isNotEmpty && _unknownHeading(line, column, margin, l.height)) {
       // What follows belongs to a part the app has no place for. It must not run on into the one above.
       known = false;
       loose.add(line.text);
@@ -84,8 +86,10 @@ const _sure = .8;
 
 String tidy(Iterable<String> words) => words.join(' ').replaceAll(RegExp(r'\bSp02\b'), 'SpO2').replaceAllMapped(RegExp(r'\s+([,.;:)])'), (m) => m[1]!).trim();
 
-bool _unknownHeading(Line line, double? column, double h) {
+bool _unknownHeading(Line line, double? column, double? margin, double h) {
   final w = line.words;
+  // "OCCUPATION: Bus driver", starting where the other headings do.
+  if (margin != null && (w.first.x0 - margin).abs() < h * .8 && RegExp(r'^[A-Za-z][A-Za-z/&-]*(?: [A-Za-z/&-]+){0,3} ?:').hasMatch(line.text)) return true;
   final short = w.length <= 5 && !RegExp(r'[.,;]$').hasMatch(line.text);
   if (short && RegExp(r'(?:\bhistory|\bhx|:)$', caseSensitive: false).hasMatch(line.text)) return true;
   if (short && RegExp(r'^(?:impression|assessment|(?:provisional |working |differential )?diagnosis|investigations?|management|plan|systems? review|review of systems|procedures?|immuni[sz]ations?)$', caseSensitive: false).hasMatch(line.text)) return true;
@@ -103,7 +107,7 @@ bool _unknownHeading(Line line, double? column, double h) {
     final colon = s.endsWith(':');
     // A heading is alone on its line, ends in a colon, or has a gap after it.
     if (!(colon || n == w.length || w[n].x0 - w[n - 1].x1 > h * .75)) continue;
-    final bare = s.replaceAll(RegExp(r'[\s:.–-]+$'), '');
+    final bare = s.replaceAll(RegExp(r'[\s:.–-]+$'), '').replaceFirst(RegExp(r'^0(?=[A-Za-z])'), 'O');
     for (final p in Part.values) {
       if (RegExp('^${p._heading}\$', caseSensitive: false).hasMatch(bare)) return (p, n);
     }

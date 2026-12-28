@@ -72,20 +72,20 @@
   },
   "result: plain": {
    "clean": {
-    "right": 195,
-    "held": 16
+    "right": 188,
+    "held": 23
    },
    "all": {
-    "right": 554,
-    "held": 83
+    "right": 541,
+    "held": 96
    },
    "photo": {
     "right": 203,
     "held": 14
    },
    "poor": {
-    "right": 156,
-    "held": 53
+    "right": 150,
+    "held": 59
    }
   },
   "result: lessthan": {
@@ -756,13 +756,13 @@
     "result: struck\theld\tBicarbonate 18 mmol/L →  mmol/L noValue",
     "result: unsupported\tlisted\tTotal protein 68 g/L",
     "result: plain\tright\tNeutrophils 2.5 x10^9/L → 2.5 10^9/L",
-    "result: lessthan\theld\tNa <132 mmol/L → <132 mmol/L bound",
+    "result: lessthan\theld\tNa <132 mmol/L → <132 mmol/L bound+pen",
     "result: plain\tright\tALT (SGPT) 117 U/L → 117 U/L",
     "result: unsupported\tlisted\tGlobulin 28 g/L",
     "result: plain\tright\tGlucose 126 mg/dL → 126 mg/dL",
     "result: plain\tright\tLymphocytes 1.2 x10^9/L → 1.2 10^9/L",
     "result: plain\theld\tC-reactive protein 127 mg/L → 127 mg/L decimal",
-    "result: plain\tright\tMCV 90 fL → 90 fL"
+    "result: plain\theld\tMCV 90 fL → 90 fL pen"
    ]
   },
   {
@@ -787,9 +787,9 @@
     "result: hand\theld\tALT (SGPT) 119 U/L → 179  7.56 U/L twoNumbers",
     "result: comment\theld\tSerum sodium Insufficient mmol/L →  mmol/L noValue",
     "result: plain\tright\tPlatelets 470 x10^9/L → 470 10^9/L",
-    "result: plain\theld\tHaemoglobin 90 g/L → 90 - noValue+noUnit",
+    "result: plain\theld\tHaemoglobin 90 g/L → 90 - pen+noValue+noUnit",
     "result: plain\tright\tAlkaline phosphatase 72 U/L → 72 U/L",
-    "result: plain\theld\tCRP 139 mg/L → 139 mg/L decimal"
+    "result: plain\theld\tCRP 139 mg/L → 139 mg/L decimal+pen"
    ]
   },
   {
@@ -1328,11 +1328,11 @@
     "collected\tright\t2026-10-24T21:05 → 2026-10-24T21:05",
     "result: plain\tright\tBilirubin 15 umol/L → 15 umol/L",
     "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
-    "result: plain\tright\tPlatelet count 272 10^9/L → 272 10^9/L",
+    "result: plain\theld\tPlatelet count 272 10^9/L → 272 10^9/L pen",
     "result: unsupported\tlisted\tAmylase 61 U/L",
     "result: plain\tright\tLymphocytes 2.1 x10^9/L → 2.1 10^9/L",
     "result: plain\tright\tChloride 112 mmol/L → 112 mmol/L",
-    "result: lessthan\theld\tTotal calcium <2.48 mmol/L → <2.48 mmol/L bound",
+    "result: lessthan\theld\tTotal calcium <2.48 mmol/L → <2.48 mmol/L bound+pen",
     "result: plain\theld\tC-reactive protein 52 mg/L → 52 mg/L decimal",
     "result: plain\theld\tRandom glucose 137 mg/dL → 137 mg/dL pen",
     "result: plain\theld\tSerum potassium 3.0 mmol/L → 3.0 mmol/L pen",
@@ -1357,7 +1357,7 @@
     "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
     "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
     "result: plain\tright\tAlkaline phosphatase 96 U/L → 96 U/L",
-    "result: plain\tright\tTotal bilirubin 32 µmol/L → 32 umol/L",
+    "result: plain\theld\tTotal bilirubin 32 µmol/L → 32 umol/L pen",
     "result: nounit\theld\tK 3.0  → 3.0 - pen+noUnit",
     "result: plain\tright\tHemoglobin 12.2 g/dL → 12.2 g/dL",
     "result: plain\theld\tC-reactive protein 107 mg/L → 107 mg/L decimal",
@@ -1380,7 +1380,7 @@
     "result: unsupported\tlisted\tGlobulin 28 g/L",
     "result: plain\theld\tAlbumin 3.9 g/dL → 3.9 g/dL pen",
     "result: plain\tright\tAlkaline phosphatase 42 U/L → 42 U/L",
-    "result: plain\tright\tCreatinine 1.87 mg/dL → 1.87 mg/dL",
+    "result: plain\theld\tCreatinine 1.87 mg/dL → 1.87 mg/dL pen",
     "result: comment\theld\tMCV Clotted fL →  fL noValue",
     "result: plain\theld\tNeutrophils 10.9 x10^9/L → 10.9 10^9/L pen",
     "result: plain\tright\tLymphocytes 0.9 x10^9/L → 0.9 10^9/L",
@@ -1486,7 +1486,7 @@
     "result: plain\tright\tPotassium 4.4 mmol/L → 4.4 mmol/L",
     "result: unsupported\tlisted\tAmylase 61 U/L",
     "result: plain\tright\tMagnesium 0.72 mmol/L → 0.72 mmol/L",
-    "result: nounit\theld\tSerum creatinine 2.40  → 2.40 - noUnit",
+    "result: nounit\theld\tSerum creatinine 2.40  → 2.40 - pen+noUnit",
     "result: hand\theld\tALT 91 U/L → 91 U/L pen"
    ]
   },
@@ -1534,11 +1534,11 @@
     "result: plain\tright\tTotal calcium 2.17 mmol/L → 2.17 mmol/L",
     "result: nounit\theld\tAlbumin 2.7  → 2.7 - noUnit",
     "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
-    "result: plain\tright\tMCV 84 fL → 84 fL",
+    "result: plain\theld\tMCV 84 fL → 84 fL pen",
     "result: unsupported\tlisted\tAmylase 61 U/L",
     "result: plain\tright\tLactate 0.7 mmol/L → 0.7 mmol/L",
     "result: plain\tright\tRandom glucose 9.0 mmol/L → 9.0 mmol/L",
-    "result: plain\tright\tK 3.6 mmol/L → 3.6 mmol/L"
+    "result: plain\theld\tK 3.6 mmol/L → 3.6 mmol/L pen"
    ]
   },
   {
@@ -1556,7 +1556,7 @@
     "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
     "result: plain\tright\tAlbumin 45 g/L → 45 g/L",
     "result: plain\tright\tMagnesium 1.08 mmol/L → 1.08 mmol/L",
-    "result: plain\tright\tNeutrophils 3.7 10^9/L → 3.7 10^9/L",
+    "result: plain\theld\tNeutrophils 3.7 10^9/L → 3.7 10^9/L pen",
     "result: plain\tright\tBilirubin 0.4 mg/dL → 0.4 mg/dL",
     "result: plain\tright\tSerum creatinine 188 µmol/L → 188 umol/L",
     "result: plain\tright\tALT 11 U/L → 11 U/L",
@@ -1652,7 +1652,7 @@
     "collected\tright\t2026-12-14T01:45 → 2026-12-14T01:45",
     "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
     "result: struck\theld\tC-reactive protein 21 mg/L → 21  27 mg/L twoNumbers+pen",
-    "result: plain\tright\tWhite cell count 15.3 10^9/L → 15.3 10^9/L",
+    "result: plain\theld\tWhite cell count 15.3 10^9/L → 15.3 10^9/L pen",
     "result: plain\tright\tMagnesium 0.70 mmol/L → 0.70 mmol/L",
     "result: comment\theld\tHemoglobin Clotted g/L →  g/L noValue",
     "result: plain\theld\tBilirubin 3.4 mg/dL → 3.4 mg/dL pen",
@@ -1673,13 +1673,13 @@
     "record number\tright\tTEST-5497 → TEST-5497",
     "date of birth\tright\t1955-01-18 → 1955-01-18",
     "collected\tright\t2026-11-17T00:35 → 2026-11-17T00:35",
-    "result: plain\tright\tAlbumin 33 g/L → 33 g/L",
+    "result: plain\theld\tAlbumin 33 g/L → 33 g/L pen",
     "result: plain\tright\tPlatelets 210 x10^9/L → 210 10^9/L",
     "result: unsupported\tlisted\tTotal protein 68 g/L",
     "result: plain\tright\tHemoglobin 120 g/L → 120 g/L",
     "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
     "result: plain\tright\tCalcium 2.63 mmol/L → 2.63 mmol/L",
-    "result: plain\tright\tChloride 99 mmol/L → 99 mmol/L",
+    "result: plain\theld\tChloride 99 mmol/L → 99 mmol/L pen",
     "result: plain\tright\tAlkaline phosphatase 53 U/L → 53 U/L",
     "result: plain\tright\tMagnesium 0.81 mmol/L → 0.81 mmol/L",
     "result: plain\tright\tK 5.1 mmol/L → 5.1 mmol/L",
@@ -1707,7 +1707,7 @@
     "result: struck\theld\tPlatelet count 214 x10^9/L → 214  278 10^9/L twoNumbers+pen",
     "result: plain\tright\tALT (SGPT) 65 U/L → 65 U/L",
     "result: comment\theld\tBicarbonate Clotted mmol/L →  mmol/L noValue",
-    "result: plain\tright\tSerum potassium 3.3 mmol/L → 3.3 mmol/L",
+    "result: plain\theld\tSerum potassium 3.3 mmol/L → 3.3 mmol/L pen",
     "result: plain\tright\tMagnesium 0.90 mmol/L → 0.90 mmol/L",
     "result: unsupported\tlisted\tAmylase 61 U/L",
     "result: plain\tright\tSerum creatinine 28 µmol/L → 28 umol/L",
@@ -1751,7 +1751,7 @@
     "date of birth\tright\t1948-02-08 → 1948-02-08",
     "collected\tright\t2026-10-03T13:20 → 2026-10-03T13:20",
     "result: plain\tright\tLymphocytes 2.7 x10^9/L → 2.7 10^9/L",
-    "result: plain\theld\tC-reactive protein 93 mg/L → 93 mg/L decimal",
+    "result: plain\theld\tC-reactive protein 93 mg/L → 93 mg/L decimal+pen",
     "result: plain\tright\tNeutrophils 9.6 10^9/L → 9.6 10^9/L",
     "result: plain\tright\tALT 65 U/L → 65 U/L",
     "result: unsupported\tlisted\tTotal protein 68 g/L",
@@ -1945,7 +1945,7 @@
     "record number\tright\tTEST-7564 → TEST-7564",
     "date of birth\tright\t1974-12-10 → 1974-12-10",
     "collected\tright\t2026-12-26T06:45 → 2026-12-26T06:45",
-    "result: plain\tright\tMCV 93 fL → 93 fL",
+    "result: plain\theld\tMCV 93 fL → 93 fL pen",
     "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
     "result: plain\theld\tNeutrophils 12.1 10^9/L → 12.1 - noValue+noUnit",
     "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
@@ -1979,7 +1979,7 @@
     "result: unsupported\tlisted\tAmylase 61 U/L",
     "result: hand\theld\tChloride 105 mmol/L → 105 mmol/L faint+pen",
     "result: plain\tright\tLactate 1.3 mmol/L → 1.3 mmol/L",
-    "result: lessthan\theld\tNeutrophils <5.8 10^9/L → <5.8 10^9/L bound",
+    "result: lessthan\theld\tNeutrophils <5.8 10^9/L → <5.8 10^9/L bound+pen",
     "result: plain\tright\tPotassium 4.5 mmol/L → 4.5 mmol/L",
     "result: struck\theld\tSerum creatinine 146 µmol/L →  umol/L noValue",
     "result: plain\tright\tLymphocytes 1.4 x10^9/L → 1.4 10^9/L",
@@ -2025,7 +2025,7 @@
     "result: plain\theld\tPlatelets 255 x10^9/L → 255 - noValue+noUnit",
     "result: plain\theld\tCRP 0 mg/L → 0 mg/L decimal",
     "result: unsupported\tlisted\tTotal protein 68 g/L",
-    "result: plain\tright\tRandom glucose 4.8 mmol/L → 4.8 mmol/L",
+    "result: plain\theld\tRandom glucose 4.8 mmol/L → 4.8 mmol/L pen",
     "result: plain\tright\tMagnesium 0.75 mmol/L → 0.75 mmol/L",
     "result: plain\tright\tALT (SGPT) 33 U/L → 33 U/L",
     "result: plain\theld\tChloride 94 mmol/L → 94 mmol/L pen",

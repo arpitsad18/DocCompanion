@@ -165,7 +165,9 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
       out.add(Finding(Issue.contradiction, 'lab:${c.test.key}:${c.value}', '${lab.test.name} doesn’t match any result', evidence: ['Here: $show', latestText], refs: ['labs:${lab.last.id}'], line: l.id, critical: true, add: _swap(l, fresh)));
     }
   }
-  read?.addAll(claims.map((x) => x.$1.id));
+  // "33 is the newest bicarbonate (26 last time)": reading the 26 isn't reading the line.
+  int numbers(String s) => RegExp(r'(?<![\w.:/^])\d+(?:\.\d+)?(?![\w:/^]|\.\d)').allMatches(s).length;
+  read?.addAll([for (final l in lines) if (claims.where((x) => x.$1 == l).length case final n when n > 0 && (!l.own && !l.edited || n >= numbers(l.text))) l.id]);
   final quoted = {for (final (_, c) in claims) c.test.key};
   for (final lab in w.labs) {
     if (quoted.contains(lab.test.key) || has.contains('lab:${lab.test.key}')) continue;
@@ -185,7 +187,9 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   for (final t in all) {
     final about = _jobLines(t, lines);
     spoken.addAll(about.map((l) => l.id));
-    read?.addAll(about.map((l) => l.id));
+    // "Peak flow chart ticked off" names the job, but what it says about it was guessed. That isn't checking it.
+    bool plain(Line l) => !l.own || _status(l, stated: true) != null || _onlyTitle(l, t);
+    read?.addAll(about.where(plain).map((l) => l.id));
     // Of several lines on one job, the one that says it's done is the one to check.
     final l = about.where((l) => _status(l) == JobState.done).firstOrNull ?? about.firstOrNull;
     final s = jobState(t, now), ref = ['tasks:${t.id}'], chart = 'Chart: ${jobText(t, now)}';
@@ -203,7 +207,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
       out.add(Finding(Issue.contradiction, 'job:${t.id}', '“${t.title}” is called done here, but the chart doesn’t say so', evidence: [chart], refs: ref, critical: true, line: l.id, add: fresh['task:${t.id}']));
     } else if (w.answer(t) case final r?) {
       out.add(Finding(Issue.outdated, 'answer:${t.id}', 'A result has come in for “${t.title}”', evidence: ['${labByKey[r.test]!.name} ${showLab(labByKey[r.test]!, r.value, si)}, taken ${clock(r.taken, now)}', chart], refs: [...ref, 'labs:${r.id}'], line: l.id));
-    } else if (s == JobState.unknown && !about.any((l) => RegExp(r'no word|not known|unknown|unsure|not sure|don.t know|can.?t (?:tell|say)|nobody|either way|\?').hasMatch(l.text.toLowerCase()))) {
+    } else if (s == JobState.unknown && plain(l) && !about.any((l) => RegExp(r'no word|not known|unknown|unsure|not sure|don.t know|can.?t (?:tell|say)|nobody|either way|\?').hasMatch(l.text.toLowerCase()))) {
       out.add(Finding(Issue.outdated, 'word:${t.id}', '“${t.title}” is past its time and nobody has said whether it was done', evidence: [chart], refs: ref, critical: t.urgent, line: l.id, add: fresh['task:${t.id}']));
     }
   }
@@ -313,6 +317,14 @@ List<Line> _jobLines(Task t, List<Line> lines) {
   }
   found.sort((a, b) => a.$1 != b.$1 ? b.$1.compareTo(a.$1) : a.$2 - b.$2);
   return [for (final (_, _, l) in found) l];
+}
+
+/// Nothing in the line but the job, when it's due and the usual small words.
+bool _onlyTitle(Line l, Task t) {
+  final title = jobWords(t.title);
+  final rest = jobWords(l.text.replaceAll(RegExp(r'\b(?:at |by |due )?\d{1,2}[:.]\d{2}\b'), ' '));
+  const usual = {'urgent', 'todo', 'do', 'need', 'someone', 'still', 'chase', 'tonight', 'today', 'tomorrow', 'now', 'before', 'after', 'could', 'you', 'can', 'must', 'remember', 'outstanding', 'left', 'repeat', 'check', 'later', 'overnight', 'morning', 'evening'};
+  return rest.every((w) => title.contains(w) || usual.contains(w) || RegExp(r'^\d+$').hasMatch(w));
 }
 
 /// What a line claims about a job. With [stated], only what its words say, not what its place suggests.

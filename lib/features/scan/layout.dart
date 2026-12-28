@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import '../../data/lab_names.dart';
 import 'ocr.dart';
 
 /// A run with its place in the page once the tilt of the photo is taken out.
@@ -93,7 +94,25 @@ class Layout {
     }
     if (at >= n) return;
     final rest = s.substring(at), end = RegExp(r'(?<=[A-Za-z)]{2})\.{2}$').firstMatch(rest)?.start ?? rest.length;
-    yield (rest.substring(0, end), at / n, (at + end) / n);
+    var from = 0;
+    for (final cut in [..._joins(rest.substring(0, end)), end]) {
+      yield (rest.substring(from, cut), (at + from) / n, (at + cut) / n);
+      from = cut;
+    }
+  }
+
+  /// Where print set close together was read as one word: "ALP124",
+  /// "mmol/L(2.1-2.6)", "TEST-9685DOB:". Only at joins that mean one thing.
+  /// "CA125" and "B12" are names, and stay whole.
+  static List<int> _joins(String s) {
+    final out = <int>{};
+    if (RegExp(r'^([A-Za-z]{3,})\d').firstMatch(s) case final m? when labByName.containsKey(foldName(m[1]!)) || RegExp(r'^(?:collected|taken|drawn|born|seen)$', caseSensitive: false).hasMatch(m[1]!)) {
+      out.add(m[1]!.length);
+    }
+    if (RegExp(r'[A-Za-z%\d](?=\(\d)').firstMatch(s) case final m?) out.add(m.end);
+    if (RegExp(r'\d\)(?=[HL]{1,2}$)').firstMatch(s) case final m?) out.add(m.end);
+    if (RegExp(r'\d(?=D\.?[O0]\.?B\.?:?$)').firstMatch(s) case final m?) out.add(m.end);
+    return out.toList()..sort();
   }
 }
 
@@ -120,6 +139,7 @@ bool? dayFirst(String page) {
 /// The first date in [s]. Two-digit years are not read: 03/04/05 has no safe meaning.
 PrintedDate? readDate(String s, {bool? dayFirst}) {
   s = s.replaceAll(RegExp(r'(?<![\d])0(?=ct)', caseSensitive: false), 'O'); // 14-0ct-1938
+  s = s.replaceAllMapped(RegExp(r'(\d{4}|[-./]\d{2})(?=\d{2}:\d{2})'), (m) => '${m[1]} '); // 12.11.202602:10
   DateTime? real(int y, int m, int d) {
     final x = DateTime(y, m, d);
     return m >= 1 && m <= 12 && x.month == m && x.day == d && y >= 1890 && y <= 2200 ? x : null;
@@ -170,7 +190,7 @@ final _labels = <String, RegExp>{
   'reported': RegExp(r'^(?:date\s*)?(?:reported|printed|authorised|received|issued)(?:\s*(?:on|at|date|time))*(?:\s*:)?\s*', caseSensitive: false),
   'mrn': RegExp(r'^(?:(?:hospital|hosp|record|patient|medical\s*record|registration|reg|unit|lab)\.?\s*(?:no|number|id)\b\.?|m\.?r\.?n\.?\b|u\.?h\.?i\.?d\.?\b|id\s*(?:no|number)?\b\.?)(?:\s*:)?\s*', caseSensitive: false),
   'sex': RegExp(r'^(?:sex|gender)\b(?:\s*:)?\s*', caseSensitive: false),
-  'name': RegExp(r'^(?:patient\s*name|name\s*of\s*patient|full\s*name|patient|name)\b(?:\s*:)?\s*', caseSensitive: false),
+  'name': RegExp(r'^(?:patient\s*name|name\s*of\s*patient|full\s*name|patient|pt|name)\b\.?(?:\s*:)?\s*', caseSensitive: false),
   // On a history sheet a bare "Date" is when it was written.
   'date': RegExp(r'^(?:date)\b(?:\s*:)?\s*', caseSensitive: false),
 };
@@ -279,8 +299,9 @@ const penLimit = .12;
 
 /// Letters less like the rest of the page than this weren't printed with it.
 /// On the development sheets handwritten numbers scored up to .68, and nine in
-/// ten printed ones over .8. Set to lose some print rather than pass a pen.
-const printLimit = .72;
+/// ten printed ones over .8. A pen reached .75 on the third set, so it was moved
+/// up from .72. Set to lose some print rather than pass a pen.
+const printLimit = .8;
 
 /// Whether a stretch of prose is in someone's hand, judged on its middle word:
 /// one odd word can be a poor crop.

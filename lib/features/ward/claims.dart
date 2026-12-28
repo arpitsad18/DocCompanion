@@ -21,7 +21,7 @@ final _num = RegExp(r'^[~≈]?(\d+(?:\.\d+)?)(.*)$');
 const _arrow = {'→', '->', '-->', '=>', 'to', 'then', '>'};
 const _link = {
   'is', 'was', 'of', 'now', 'up', 'down', 'to', '=', ':', 'today', 'still', 'has', 'gone', 'risen', 'fallen', 'come', 'came', 'back', 'level', 'count', //
-  'latest', 'last', 'result', 'this', 'morning', 'evening', 'tonight', 'rose', 'fell', 'stable', 'steady', 'improving', 'worsening', 'better', 'worse', 'dropped', 'climbed', 'currently', 'from', 'only', 'about', 'around', 'and', 'being', 'low', 'high', 'raised', 'normal', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'on', 'at', 'as', 'reads', 'reading', 'reported', 'measured', 'comes',
+  'latest', 'last', 'result', 'this', 'morning', 'evening', 'tonight', 'rose', 'fell', 'stable', 'steady', 'improving', 'worsening', 'better', 'worse', 'dropped', 'climbed', 'currently', 'from', 'only', 'about', 'around', 'and', 'being', 'low', 'high', 'raised', 'normal', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'on', 'at', 'as', 'reads', 'reading', 'reported', 'measured', 'comes', 'went', 'sitting',
 };
 const _past = {'was', 'from', 'yesterday', 'initially', 'earlier', 'peaked', 'admission', 'previously', 'had'};
 const _maybe = {'if', 'above', 'over', 'below', 'under', 'target', 'aim', 'until', 'when', 'unless', 'keep', 'once', 'less', 'more', 'than', '<', '>', '≥', '≤', 'should', 'exceeds', 'drops', 'falls', 'rises'};
@@ -95,7 +95,7 @@ List<LabClaim> labClaims(String text) {
       }
       if (chain.isEmpty) continue;
       final later = w.sublist(k, k + 2 > w.length ? w.length : k + 2).map((s) => s.toLowerCase());
-      past |= later.any((s) => const {'yesterday', 'initially', 'earlier', 'admission', 'previously'}.contains(s));
+      past |= later.any((s) => const {'yesterday', 'initially', 'earlier', 'admission', 'previously'}.contains(s)) || (later.length == 2 && later.first == 'last' && later.last == 'time');
       final from = i - n;
       for (final (j, c) in chain.indexed) {
         // One unit at the end of a chain covers the whole chain.
