@@ -16,6 +16,7 @@ enum Doubt {
   oddUnit('That unit doesn’t fit this test'),
   range('Doesn’t fit the printed range. Check the decimal point'),
   rangeUnit('The printed range doesn’t fit that unit'),
+  decimal('A decimal point may be missing'),
   flag('The printed H or L doesn’t agree'),
   specimen('This sheet may not be a blood test'),
   twice('Printed more than once');
@@ -84,19 +85,19 @@ LabSheet readLabSheet(PageText page) {
       }
     }
     if (starts.isEmpty) {
-      if (_other(w, l) case final o?) others.add(o);
+      others.addAll(_others(w, l));
       continue;
     }
     // Something before the first known name: two panels side by side, the left one unknown.
     if (starts.first.$1 > 0) {
-      if (_other(w.sublist(0, starts.first.$1), l) case final o?) others.add(o);
+      others.addAll(_others(w.sublist(0, starts.first.$1), l));
     }
     for (final (k, (i, len, t)) in starts.indexed) {
       var rest = w.sublist(i + len, k + 1 < starts.length ? starts[k + 1].$1 : w.length);
       // A different, unknown test further along the same line isn't part of this row.
       final cut = _secondPanel(rest, l);
       if (cut != null) {
-        if (_other(rest.sublist(cut), l) case final o?) others.add(o);
+        others.addAll(_others(rest.sublist(cut), l));
         rest = rest.sublist(0, cut);
       }
       final right = k + 1 < starts.length ? w[starts[k + 1].$1].x0 : (cut != null ? w[i + len + cut].x0 : double.infinity);
@@ -142,12 +143,24 @@ bool _wordy(String s) => RegExp(r'^[(]?[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ/()-]+').hasMatc
 
 /// Where, after a complete result, another name begins.
 int? _secondPanel(List<Word> w, Layout l) {
-  var number = false;
+  var number = false, unit = false;
   for (final (i, x) in w.indexed) {
     if (_number.hasMatch(x.text)) number = true;
-    if (number && i > 0 && _wordy(x.text) && x.x0 - w[i - 1].x1 > l.height * 1.5 && w.skip(i + 1).any((y) => _number.hasMatch(y.text))) return i;
+    if (foldUnit(x.text) != null) unit = true;
+    if (!number || i == 0 || !_wordy(x.text)) continue;
+    final gap = x.x0 - w[i - 1].x1 > l.height * 1.5;
+    if (gap && w.skip(i + 1).any((y) => _number.hasMatch(y.text))) return i;
+    // Columns can nearly touch, so a finished result followed by a whole other one counts too.
+    if (unit && (_flag.hasMatch(w[i - 1].text) || foldUnit(w[i - 1].text) != null) && _other(w.sublist(i), l) != null) return i;
   }
   return null;
+}
+
+/// As [_other], for a line that may hold two of them.
+List<LabRow> _others(List<Word> w, Layout l) {
+  final cut = _secondPanel(w, l);
+  if (cut == null) return [?_other(w, l)];
+  return [?_other(w.sublist(0, cut), l), ..._others(w.sublist(cut), l)];
 }
 
 /// A line that reads like a result for a test the app doesn't keep.
@@ -156,12 +169,24 @@ LabRow? _other(List<Word> w, Layout l) {
   while (n < w.length && (_wordy(w[n].text) || (n > 0 && RegExp(r'^[()%\w/-]+$').hasMatch(w[n].text) && !_number.hasMatch(w[n].text) && foldUnit(w[n].text) == null && !_flag.hasMatch(w[n].text)))) {
     n++;
   }
+  // "WB.." and "C." are names the reader lost part of. They're listed too, so nobody thinks the row wasn't there.
+  if (n == 0 && w.length > 1 && RegExp(r'^[A-Za-z]').hasMatch(w[0].text) && _number.hasMatch(w[1].text)) n = 1;
   if (n == 0 || n > 6) return null;
   final rest = w.skip(n).toList();
   final text = rest.map((x) => x.text).join(' ');
   final number = rest.where((x) => _number.hasMatch(x.text)).firstOrNull;
   if (number == null || !(_range.hasMatch(text) || rest.any((x) => foldUnit(x.text) != null))) return null;
   return LabRow(name: [for (final x in w.take(n)) x.text].join(' '), box: Box.around(w.map((x) => x.box)), raw: number.text);
+}
+
+/// A narrow "1.9" can come back as "19" with nothing to say anything was lost,
+/// so a whole number is only believed where whole numbers are usual.
+bool _noPoint(String s, LabTest t, String? unit, List<Word> rest, List<Word> below) {
+  if (RegExp(r'[.,]').hasMatch(s)) return false;
+  if (RegExp(r'^[<>≤≥]?0\d').hasMatch(s)) return true;
+  // The range is printed as finely as the result.
+  if (_range.allMatches([...rest, ...below].map((w) => w.text).join(' ')).any((m) => RegExp(r'[.,]').hasMatch(m[0]!))) return true;
+  return t.dp > 0 && unit == t.unit;
 }
 
 /// Tests that really do reach many times their upper limit.
@@ -240,6 +265,7 @@ LabRow? _row(List<Word> name, List<Word> rest, List<Word> below, LabTest t, Layo
     } else {
       value = _num(w.text);
     }
+    if (_noPoint(w.text, t, unit, rest, below)) doubts.add(Doubt.decimal);
     if (w.run.confidence < sureEnough || !w.run.agrees) doubts.add(Doubt.faint);
     if ((w.run.alike ?? 1) < printLimit) doubts.add(Doubt.pen);
   }

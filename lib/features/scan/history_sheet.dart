@@ -6,11 +6,11 @@ import 'ocr.dart';
 enum Part {
   story('hpc.story', 'Story', r'(?:history\s*of\s*(?:the\s*)?present(?:ing)?\s*(?:complaint|illness)|present(?:ing)?\s*history|h\.?\s?p\.?\s?[ci]\.?|h/o\s*presenting\s*illness|history|story)'),
   complaint('pc.own', 'Presenting complaint', r'(?:present(?:ing|ed)?\s*(?:complaints?|with)|chief\s*complaints?|reason\s*for\s*admission|p\.?\s?c\.?|c/o|complaints?)'),
-  pmh('pmh.pmh', 'Past medical history', r'(?:past\s*(?:medical|surgical|medical\s*(?:and|&)\s*surgical)?\s*history|medical\s*history|previous\s*(?:medical\s*)?history|background|p\.?\s?m\.?\s?h\.?|past\s*history)'),
+  pmh('pmh.pmh', 'Past medical history', r'(?:past\s*(?:medical|surgical|medical\s*(?:and|&)\s*surgical)?\s*history|medical\s*history|previous\s*(?:medical\s*)?history|background|p\.?\s?m\.?\s?h\.?|past\s*history|past\s*(?:medical\s*)?hx)'),
   allergies('dh.allergies', 'Allergies', r'(?:(?:known\s*|drug\s*)?allerg(?:ies|y|ic\s*to)(?:\s*history)?|adverse\s*reactions)'),
   meds('dh.meds', 'Medicines', r'(?:drug\s*history|(?:current\s*|regular\s*)?(?:medications?|medicines|meds|drugs)|treatment\s*history|d\.?\s?h\.?|d\.?hx\.?)'),
-  social('sh.other', 'Social history', r'(?:(?:personal\s*(?:and|&)\s*)?social\s*(?:history|circumstances)|personal\s*history|social|s\.?\s?h\.?)'),
-  family('fh.fh', 'Family history', r'(?:family\s*history|family|f\.?\s?h\.?)'),
+  social('sh.other', 'Social history', r'(?:(?:personal\s*(?:and|&)\s*)?social\s*(?:history|circumstances)|(?:personal|social)\s*(?:history|hx)|social|s\.?\s?h\.?)'),
+  family('fh.fh', 'Family history', r'(?:family\s*(?:history|hx)|family|f\.?\s?h\.?)'),
   obs('exam.general', 'Observations', r'(?:observations?|vitals?(?:\s*signs)?|vital\s*signs|obs|on\s*examination|examination|o/e)');
 
   const Part(this.key, this.label, this._heading);
@@ -46,10 +46,18 @@ class HistorySheet {
 HistorySheet readHistorySheet(PageText page) {
   final l = Layout(page), head = readHead(l);
   final open = <(Part, Word, List<Word>)>[], loose = <String>[];
+  var known = true;
+  double? column; // where headings start, on a sheet that prints them beside their text
   for (final line in l.lines) {
     if (_heading(line, l.height) case (final p, final n)?) {
+      if (n < line.words.length) column ??= line.words.first.x0;
+      known = true;
       open.add((p, line.words.first, line.words.sublist(n)));
-    } else if (open.isNotEmpty) {
+    } else if (open.isNotEmpty && _unknownHeading(line, column, l.height)) {
+      // What follows belongs to a part the app has no place for. It must not run on into the one above.
+      known = false;
+      loose.add(line.text);
+    } else if (open.isNotEmpty && known) {
       open.last.$3.addAll(line.words);
     } else {
       loose.add(line.text);
@@ -74,7 +82,19 @@ HistorySheet readHistorySheet(PageText page) {
 /// name doesn't, so one doubtful word still holds the whole part back.
 const _sure = .8;
 
-String tidy(Iterable<String> words) => words.join(' ').replaceAllMapped(RegExp(r'\s+([,.;:)])'), (m) => m[1]!).trim();
+String tidy(Iterable<String> words) => words.join(' ').replaceAll(RegExp(r'\bSp02\b'), 'SpO2').replaceAllMapped(RegExp(r'\s+([,.;:)])'), (m) => m[1]!).trim();
+
+bool _unknownHeading(Line line, double? column, double h) {
+  final w = line.words;
+  final short = w.length <= 5 && !RegExp(r'[.,;]$').hasMatch(line.text);
+  if (short && RegExp(r'(?:\bhistory|\bhx|:)$', caseSensitive: false).hasMatch(line.text)) return true;
+  if (short && RegExp(r'^(?:impression|assessment|(?:provisional |working |differential )?diagnosis|investigations?|management|plan|systems? review|review of systems|procedures?|immuni[sz]ations?)$', caseSensitive: false).hasMatch(line.text)) return true;
+  if (column == null || (w.first.x0 - column).abs() > h * .8) return false;
+  for (var n = 1; n < w.length && n <= 4; n++) {
+    if (w[n].x0 - w[n - 1].x1 > h * 1.2) return true;
+  }
+  return false;
+}
 
 (Part, int)? _heading(Line line, double h) {
   final w = line.words;
@@ -82,7 +102,7 @@ String tidy(Iterable<String> words) => words.join(' ').replaceAllMapped(RegExp(r
     final s = [for (var i = 0; i < n; i++) w[i].text].join(' ');
     final colon = s.endsWith(':');
     // A heading is alone on its line, ends in a colon, or has a gap after it.
-    if (!(colon || n == w.length || w[n].x0 - w[n - 1].x1 > h * 1.2)) continue;
+    if (!(colon || n == w.length || w[n].x0 - w[n - 1].x1 > h * .75)) continue;
     final bare = s.replaceAll(RegExp(r'[\s:.–-]+$'), '');
     for (final p in Part.values) {
       if (RegExp('^${p._heading}\$', caseSensitive: false).hasMatch(bare)) return (p, n);

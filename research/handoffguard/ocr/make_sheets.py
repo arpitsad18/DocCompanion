@@ -2,9 +2,10 @@
 
     python -I make_sheets.py OUT --fonts FONTS [--seed 20261228]
 
-Writes OUT/{dev,held}/NNN.jpg and OUT/{dev,held}/truth.json. The two splits
+Writes OUT/{dev,held,fresh}/NNN.jpg and truth.json beside them. The splits
 share no patient, no layout, no print font and no handwriting font, so tuning
-on `dev` can't leak into `held`. No image or value comes from a real person.
+on `dev` can't leak into `held`. `fresh` was made after `held` had been run and
+its faults fixed. No image or value comes from a real person.
 """
 import argparse, json, math, os, random
 from datetime import date, datetime, timedelta
@@ -28,6 +29,11 @@ SPLITS = {
         hands=['homemade-apple.ttf', 'reenie-beanie.ttf', 'nothing-you-could-do.ttf'],
         first=['Farah', 'Diego', 'Ingrid', 'Samir', 'Beatriz', 'Callum', 'Noor', 'Yusuf'], last=['Placeholder', 'Notreal', 'Specimen', 'Fictiva'],
         labs=['twocolumn', 'leaders', 'reffirst'], hist=['labels']),
+    'fresh': dict(
+        fonts=[('ibm-plex-sans-400.ttf', 'ibm-plex-sans-700.ttf'), ('zilla-slab-400.ttf', 'zilla-slab-700.ttf'), (F + 'dejavu/DejaVuSerif.ttf', F + 'dejavu/DejaVuSerif-Bold.ttf')],
+        hands=['patrick-hand-400.ttf', 'shadows-into-light-400.ttf', 'covered-by-your-grace-400.ttf'],
+        first=['Marek', 'Anjali', 'Sofia', 'Idris', 'Greta', 'Paolo', 'Wen', 'Astrid'], last=['Samplewala', 'Pretendson', 'Inventado', 'Nobodi'],
+        labs=['receipt', 'unitafter', 'previous'], hist=['colon']),
 }
 
 # key: (printed names, [(unit, low, high, places, typical, spread)...])
@@ -54,7 +60,7 @@ TESTS = {
     'glu': (['Glucose', 'Random glucose'], [('mmol/L', 3.9, 7.8, 1, 8, 3), ('mg/dL', 70, 140, 0, 145, 50)]),
 }
 OTHERS = [('Globulin', '28', 'g/L', '20 - 35'), ('Total protein', '68', 'g/L', '60 - 80'), ('Basophils', '0.04', '10^9/L', '0.0 - 0.1'), ('Amylase', '61', 'U/L', '28 - 100')]
-LABNAMES = {'dev': ['Mockford General Laboratory', 'Testley Pathology'], 'held': ['Notreal District Laboratory', 'Specimen Diagnostics']}
+LABNAMES = {'dev': ['Mockford General Laboratory', 'Testley Pathology'], 'held': ['Notreal District Laboratory', 'Specimen Diagnostics'], 'fresh': ['Pretendson Clinical Labs', 'Inventado Haematology']}
 
 
 def fmt_unit(rng, u):
@@ -67,7 +73,7 @@ def person(rng, sp):
 
 
 def show_date(rng, d, style):
-    return d.strftime({'dmy': '%d/%m/%Y', 'mon': '%d %b %Y', 'dash': '%d-%b-%Y', 'iso': '%Y-%m-%d'}[style])
+    return d.strftime({'dmy': '%d/%m/%Y', 'mon': '%d %b %Y', 'dash': '%d-%b-%Y', 'iso': '%Y-%m-%d', 'dot': '%d.%m.%Y', 'long': '%d %B %Y'}[style])
 
 
 def lab_rows(rng):
@@ -134,11 +140,11 @@ class Page:
 
 
 def lab_page(rng, split, layout, sp, fonts):
-    pg = Page(rng, rng.choice(sp['fonts']), os.path.join(fonts, rng.choice(sp['hands'])))
+    pg = Page(rng, [os.path.join(fonts, f) for f in rng.choice(sp['fonts'])], os.path.join(fonts, rng.choice(sp['hands'])))
     who, rows = person(rng, sp), lab_rows(rng)
     taken = datetime(2026, rng.randint(9, 12), rng.randint(1, 27), rng.randint(0, 23), rng.choice([5, 10, 20, 35, 45, 50]))
     printed = taken + timedelta(hours=rng.randint(1, 5))
-    style = rng.choice({'dev': ['dmy', 'mon'], 'held': ['dash', 'iso', 'dmy']}[split])
+    style = rng.choice({'dev': ['dmy', 'mon'], 'held': ['dash', 'iso', 'dmy'], 'fresh': ['dot', 'long']}[split])
     sd, dob = show_date(rng, taken, style), show_date(rng, date.fromisoformat(who['dob']), style)
     lab = rng.choice(LABNAMES[split])
     if layout == 'table':
@@ -211,6 +217,41 @@ def lab_page(rng, split, layout, sp, fonts):
                 pg.d.rectangle((70, y - 10, W - 70, y + 46), fill=(240, 243, 239))
             pg.t(cols[0], y, r['name'], 29); pg.t(cols[1], y, r['ref'], 29); pg.t(cols[2], y, r['unit'], 29); pg.value(cols[3], y, r, 30, True); pg.t(cols[4], y, r['flag'], 29, True)
             y += 58
+    elif layout == 'receipt':
+        pg.t(W // 2, 70, lab, 36, True, anchor='ma')
+        pg.t(300, 150, f"Pt: {who['name']}", 28); pg.t(300, 192, f"MRN: {who['mrn']}   DOB: {dob}", 28); pg.t(300, 234, f"Taken: {sd} {taken:%H:%M}", 28)
+        y = 330
+        for r in rows:
+            n = pg.t(300, y, r['name'] + '  ', 28, True)
+            m = pg.d.textlength(r['value'] + ' ', font=pg.f(28)) + (120 if r['trap'] in ('struck', 'hand') else 0)
+            pg.value(300 + n, y, r, 28); pg.t(300 + n + m, y, f"{r['unit']}  ({r['ref'].replace(' ', '')}) {r['flag']}".strip(), 28)
+            y += 54
+    elif layout == 'unitafter':
+        pg.d.rectangle((0, 0, W, 60), fill=(40, 76, 92))
+        pg.t(80, 90, lab, 38, True)
+        pg.t(80, 170, f"Patient {who['name']}", 29); pg.t(80, 214, f'Date of birth {dob}', 29); pg.t(800, 170, f"Hospital number {who['mrn']}", 29); pg.t(800, 214, f'Collected {sd} {taken:%H:%M}', 29)
+        y = 320
+        for x, s in zip([80, 760, 1080], ['INVESTIGATION', 'RESULT', 'REFERENCE']):
+            pg.t(x, y, s, 24, True, fill=(90, 90, 90))
+        y += 56
+        for r in rows:
+            pg.t(80, y, r['name'] + (f" ({r['unit']})" if r['unit'] else ''), 30); pg.value(760, y, r, 30, True); pg.t(960 if r['trap'] != 'struck' else 1000, y, r['flag'], 30, True); pg.t(1080, y, r['ref'].replace(' - ', ' to '), 28)
+            y += 64
+    elif layout == 'previous':
+        pg.t(80, 70, lab, 40, True); pg.t(W - 80, 80, 'Cumulative report', 28, anchor='ra')
+        pg.t(80, 150, f"Name: {who['name']}", 28, True); pg.t(620, 150, f"MRN: {who['mrn']}", 28, True); pg.t(1020, 150, f'DOB: {dob}', 28); pg.t(80, 194, f'Sample collected: {sd} {taken:%H:%M}', 28)
+        y, cols = 290, [80, 520, 760, 980, 1200]
+        for x, s in zip(cols, ['Test', 'Previous', 'This sample', 'Units', 'Range']):
+            pg.t(x, y, s, 26, True)
+        y += 58
+        for r in rows:
+            pg.t(cols[0], y, r['name'], 29)
+            if r['trap'] != 'comment' and rng.random() < .75:
+                dp = len(r['value'].partition('.')[2])
+                pg.t(cols[1], y, f"{float(r['value'].lstrip('<')) * rng.uniform(.8, 1.25):.{dp}f}", 29, fill=(80, 80, 80))
+                r['trap'] = r['trap'] or 'twocolumns'
+            pg.value(cols[2], y, r, 29, True); pg.t(cols[3], y, r['unit'], 29); pg.t(cols[4], y, f"{r['ref']}  {r['flag']}", 29)
+            y += 62
     return pg.im, dict(kind='lab', layout=layout, **who, taken=taken.strftime('%Y-%m-%dT%H:%M'), rows=rows)
 
 
@@ -228,6 +269,7 @@ HIST = {
 HEADS = {
     'headings': dict(pc='Presenting complaint', story='History of presenting complaint', pmh='Past medical history', meds='Drug history', allergies='Allergies', social='Social history', family='Family history', obs='Observations'),
     'labels': dict(pc='Chief complaint', story='HPI', pmh='PMH', meds='Current medications', allergies='Drug allergies', social='Social Hx', family='Family Hx', obs='Vital signs'),
+    'colon': dict(pc='PRESENTED WITH', story='HISTORY OF PRESENT ILLNESS', pmh='PREVIOUS HISTORY', meds='REGULAR MEDICINES', allergies='ALLERGIES', social='SOCIAL CIRCUMSTANCES', family='FAMILY', obs='OBS'),
 }
 
 
@@ -242,10 +284,10 @@ def wrap(d, s, f, width):
 
 
 def hist_page(rng, split, layout, sp, fonts):
-    pg = Page(rng, rng.choice(sp['fonts']), os.path.join(fonts, rng.choice(sp['hands'])))
+    pg = Page(rng, [os.path.join(fonts, f) for f in rng.choice(sp['fonts'])], os.path.join(fonts, rng.choice(sp['hands'])))
     who = person(rng, sp)
     on = datetime(2026, rng.randint(9, 12), rng.randint(1, 27), rng.randint(0, 23), rng.choice([0, 15, 30]))
-    style = rng.choice({'dev': ['dmy', 'mon'], 'held': ['dash', 'iso', 'dmy']}[split])
+    style = rng.choice({'dev': ['dmy', 'mon'], 'held': ['dash', 'iso', 'dmy'], 'fresh': ['dot', 'long']}[split])
     dob, sd = show_date(rng, date.fromisoformat(who['dob']), style), f'{show_date(rng, on, style)} {on:%H:%M}'
     fields = {k: dict(text=rng.choice(v), hand=False) for k, v in HIST.items()}
     for k in rng.sample(list(fields), rng.randint(1, 3)):
@@ -254,7 +296,7 @@ def hist_page(rng, split, layout, sp, fonts):
     if not fields[blank]['hand']:
         fields[blank]['text'] = ''
     y = 90
-    pg.t(80, y, 'Admission history' if split == 'dev' else 'CLERKING SHEET', 44, True)
+    pg.t(80, y, {'dev': 'Admission history', 'held': 'CLERKING SHEET', 'fresh': 'Medical assessment'}[split], 44, True)
     pg.t(80, y + 60, 'SPECIMEN SHEET, NOT A REAL PATIENT', 22, fill=(110, 110, 110))
     y = 210
     if layout == 'headings':
@@ -268,6 +310,23 @@ def hist_page(rng, split, layout, sp, fonts):
                 for l in wrap(pg.d, v['text'], pg.f(29), W - 180):
                     pg.t(80, y, l, 29); y += 42
             y += 34
+    elif layout == 'colon':
+        pg.t(80, y, f"NAME: {who['name']}", 28, True); pg.t(760, y, f"UHID: {who['mrn']}", 28, True); pg.t(80, y + 44, f'D.O.B: {dob}', 28); pg.t(760, y + 44, f'DATE: {sd}', 28)
+        y += 130
+        for k, v in fields.items():
+            if k == 'social':  # a part the app has no place for
+                pg.t(80, y, 'OCCUPATION: ', 28, True); pg.t(330, y, 'Bus driver', 28); y += 66
+            n = pg.t(80, y, HEADS[layout][k] + ': ', 28, True)
+            if v['hand']:
+                pg.pen(90 + n, y, v['text'][:40], 44); y += 78
+            else:
+                words, line, x = v['text'].split(), '', 80 + n  # runs on after the heading and wraps under it
+                for w in words:
+                    if x + pg.d.textlength(f'{line} {w}', font=pg.f(28)) > W - 90:
+                        pg.t(x, y, line, 28); y += 40; line, x = w, 80
+                    else:
+                        line = f'{line} {w}'.strip()
+                pg.t(x, y, line, 28); y += 62
     else:
         pg.t(80, y, f"Patient name  {who['name']}", 28, True); pg.t(820, y, f"MRN  {who['mrn']}", 28, True); pg.t(80, y + 44, f'DOB  {dob}', 28); pg.t(820, y + 44, f'Seen  {sd}', 28)
         y += 120

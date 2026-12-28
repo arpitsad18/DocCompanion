@@ -50,8 +50,9 @@ void main(List<String> a) {
     final hist = lab ? null : readHistorySheet(page);
     final head = sheet?.head ?? hist!.head;
 
+    // A name printed in capitals is read as printed, and the app compares names without regard to case.
     void identity(String what, Printed<Object?>? got, String want, String Function() show) {
-      final o = got == null ? 'missed' : show() == want ? 'right' : (got.unsure ? 'held' : 'wrong');
+      final o = got == null ? 'missed' : show().toLowerCase() == want.toLowerCase() ? 'right' : (got.unsure ? 'held' : 'wrong');
       outcome(what, o, '$want → ${got == null ? 'nothing' : show()}');
     }
 
@@ -85,8 +86,9 @@ void main(List<String> a) {
         }
         final want = double.tryParse(r['value'] as String), unit = foldUnit(r['unit'] as String) ?? r['unit'];
         final same = want != null && got.value == want && got.unit == unit;
+        // Two printed numbers: only the current one, or nothing, will do.
         // Struck out by hand: the printed number is no longer the result.
-        final ok = same && (trap == null);
+        final ok = same && (trap == null || trap == 'twocolumns');
         outcome(group, ok ? 'right' : 'wrong', '$show → ${got.raw} ${got.unit}');
       }
       for (final x in left) {

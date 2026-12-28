@@ -1,7 +1,7 @@
 // Simulated handovers with known mistakes, to see what each design would let
 // through. Everybody here is invented.
 //
-//   SPLIT=dev|held OUT=file.json flutter test research/handoffguard/sim/handover_sim_test.dart
+//   SPLIT=dev|held|fresh OUT=file.json flutter test research/handoffguard/sim/handover_sim_test.dart
 //
 // This measures software: whether a discrepancy is prevented, shown or neither.
 // It says nothing about what a tired person would notice, do or ignore.
@@ -88,6 +88,34 @@ final splits = {
       'consult': [(v) => '${v['c']} still to get back to us', (v) => 'Referred to ${v['c']!.toLowerCase()}, no answer'],
       'other': [(v) => '${v['last']} also needs looking at tonight', (v) => 'Results for ${v['mrn']} to follow'],
       'fact': [(v) => 'Daughter visiting at eight', (v) => 'Slept well last night'],
+    },
+  ),
+  // Written after `held` had been run and its faults fixed.
+  'fresh': Split(
+    first: ['Bilal', 'Ingrid', 'Thabo', 'Renu', 'Oskar', 'Farida', 'Luis', 'Maeve'],
+    last: ['Zzyzx', 'Nobodi', 'Imaginova', 'Unrealsson', 'Fakirov', 'Contrivé', 'Simulacra', 'Mythos'],
+    dx: [('Acute ischaemic stroke', 'stroke'), ('Pulmonary embolism', 'PE'), ('Bacterial meningitis', 'meningitis'), ('Alcohol withdrawal', 'EtOH withdrawal'), ('Small bowel obstruction', 'SBO'), ('Hyponatraemia', 'low sodium')],
+    allergies: ['Vancomycin (flushing)', 'Aspirin', 'Contrast media'],
+    jobs: ['Review drug chart', 'Request MRI head', 'Speak to microbiology', 'Lumbar puncture', 'Swallow assessment', 'Site NG tube'],
+    specialties: ['Neurology', 'Haematology', 'Psychiatry'],
+    owners: ['Amina', 'Piet'],
+    plans: ['Neuro observations every four hours', 'Nil by mouth', 'Therapeutic anticoagulation', 'Chlordiazepoxide as charted', 'Restrict fluids to one litre'],
+    labs: ['ca', 'po4', 'alp', 'inr', 'urea', 'alb'],
+    say: {
+      'severity': [(v) => '${v['s']} at the moment', (v) => 'Overall ${v['s']!.toLowerCase()}, no change today'],
+      'who': [(v) => '${v['name']} (${v['age']}), ${v['dx']}', (v) => 'This is a ${v['age']}-year-old ${v['sex']} admitted with ${v['dx']}'],
+      'allergy': [(v) => 'Can’t have ${v['a']}, allergic', (v) => 'Reacts to ${v['a']} (allergy)'],
+      'noallergy': [(_) => 'Allergies nil', (_) => 'Not allergic to anything'],
+      'plan': [(v) => 'Tonight: ${v['p']!.toLowerCase()}', (v) => '${v['p']}. No other changes'],
+      'lab': [(v) => '${v['t']} came back at ${v['v']}', (v) => '${v['t']} now ${v['v']} ${v['u']} (${v['old']} before)', (v) => '${v['t']}: ${v['old']}, then ${v['v']} ${v['u']}'],
+      'todo': [(v) => 'Someone needs to ${v['j']!.toLowerCase()}${v['at']}', (v) => '[ ] ${v['j']}${v['at']}'],
+      'unknown': [(v) => 'Can’t tell if ${v['j']!.toLowerCase()} happened', (v) => '${v['j']}: nobody has told me either way'],
+      'sent': [(v) => '${v['j']} requested, still waiting', (v) => 'Off to the lab: ${v['j']!.toLowerCase()}'],
+      'notdone': [(v) => 'Didn’t get to ${v['j']!.toLowerCase()}', (v) => '${v['j']} outstanding, ran out of time'],
+      'falsedone': [(v) => '[x] ${v['j']}', (v) => 'I’ve finished ${v['j']!.toLowerCase()}'],
+      'consult': [(v) => '${v['c']} haven’t come back yet', (v) => 'Chase ${v['c']!.toLowerCase()} for their opinion'],
+      'other': [(v) => 'Swap with ${v['last']} in the side room if needed', (v) => 'Notes for ${v['mrn']} are on the desk'],
+      'fact': [(v) => 'Needs a hearing aid battery', (v) => 'Partner is staying overnight'],
     },
   ),
 };
@@ -235,7 +263,7 @@ Case make(Random r, Split s, int n, int errors) {
         swap('lab$k0', 'lab', lab(k0, now: slip));
         mistakes.add(Mistake(kind, k0, (x) => lab0(x) && x.issue != Issue.omission));
       case 'wrong-unit':
-        final u = const {'k': 'mg/dL', 'na': 'mg/dL', 'cr': 'umol/L', 'hb': 'g/L', 'crp': 'g/L', 'wbc': 'g/dL', 'mg': 'mmol/L', 'alt': 'g/L', 'plt': 'g/dL', 'bili': 'umol/L', 'glu': 'mmol/L', 'lact': 'mg/dL'}[k0]!;
+        final u = const {'k': 'mg/dL', 'na': 'mg/dL', 'cr': 'umol/L', 'hb': 'g/L', 'crp': 'g/L', 'wbc': 'g/dL', 'mg': 'mmol/L', 'alt': 'g/L', 'plt': 'g/dL', 'bili': 'umol/L', 'glu': 'mmol/L', 'lact': 'mg/dL', 'ca': 'mEq/L', 'po4': 'g/L', 'alp': 'mmol/L', 'inr': 'mg/dL', 'urea': 'mmol/L', 'alb': 'g/L'}[k0]!;
         lines[lines.indexWhere((l) => l.id == 'own:lab$k0')] = Line(id: 'own:lab$k0', section: Sect.done, text: one(s.say['lab']!.where((f) => f({'t': '', 'v': '', 'old': '', 'u': 'UNIT'}).contains('UNIT')).toList())(lab(k0, unit: u)));
         mistakes.add(Mistake(kind, k0, (x) => lab0(x) && x.issue != Issue.omission));
       case 'invented-result':
@@ -276,12 +304,12 @@ void main() {
       for (var i = 0; i < per; i++, n++) {
         final c = make(Random('$name-$errors-$i'.codeUnits.fold<int>(17, (a, b) => (a * 31 + b) & 0x3fffffff)), s, n, errors);
         spent.start();
-        final typed = check(c.lines, c.w, now: now, limit: limit, others: c.others, people: {'Lena', 'Marek', 'Sipho', 'Jana'});
+        final typed = check(c.lines, c.w, now: now, limit: limit, others: c.others, people: {...s.owners});
         spent.stop();
         // Full design: the draft is there, and typed lines sit on top of it.
         final draft = draftLines(c.w, now: now, limit: limit), full = [...draft, ...c.lines];
         spent.start();
-        final both = check(full, c.w, now: now, limit: limit, others: c.others, people: {'Lena', 'Marek', 'Sipho', 'Jana'});
+        final both = check(full, c.w, now: now, limit: limit, others: c.others, people: {...s.owners});
         spent.stop();
         List<Finding> stray(List<Finding> f) => [for (final x in f) if (!c.mistakes.any((m) => m.found(x))) x];
         for (final x in stray(typed)) {

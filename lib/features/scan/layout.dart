@@ -91,7 +91,9 @@ class Layout {
       if (m.start > at) yield (s.substring(at, m.start), at / n, m.start / n);
       at = m.end;
     }
-    if (at < n) yield (at == 0 ? s : s.substring(at), at / n, 1);
+    if (at >= n) return;
+    final rest = s.substring(at), end = RegExp(r'(?<=[A-Za-z)]{2})\.{2}$').firstMatch(rest)?.start ?? rest.length;
+    yield (rest.substring(0, end), at / n, (at + end) / n);
   }
 }
 
@@ -117,6 +119,7 @@ bool? dayFirst(String page) {
 
 /// The first date in [s]. Two-digit years are not read: 03/04/05 has no safe meaning.
 PrintedDate? readDate(String s, {bool? dayFirst}) {
+  s = s.replaceAll(RegExp(r'(?<![\d])0(?=ct)', caseSensitive: false), 'O'); // 14-0ct-1938
   DateTime? real(int y, int m, int d) {
     final x = DateTime(y, m, d);
     return m >= 1 && m <= 12 && x.month == m && x.day == d && y >= 1890 && y <= 2200 ? x : null;
@@ -162,7 +165,7 @@ class SheetHead {
 }
 
 final _labels = <String, RegExp>{
-  'dob': RegExp(r'^(?:date\s*of\s*birth|d\.?\s?o\.?\s?b\.?|born)(?:\s*[:.]+)?\s*', caseSensitive: false),
+  'dob': RegExp(r'^(?:date\s*of\s*birth|d\.?\s?[o0]\.?\s?b\.?|born)(?:\s*[:.]+)?\s*', caseSensitive: false),
   'taken': RegExp(r'^(?:(?:specimen|sample|blood|date|time|date/time)\s*(?:of\s*)?)*(?:collected|collection|taken|drawn|sampled|seen)(?:\s*(?:on|at|date|time))*(?:\s*:)?\s*', caseSensitive: false),
   'reported': RegExp(r'^(?:date\s*)?(?:reported|printed|authorised|received|issued)(?:\s*(?:on|at|date|time))*(?:\s*:)?\s*', caseSensitive: false),
   'mrn': RegExp(r'^(?:(?:hospital|hosp|record|patient|medical\s*record|registration|reg|unit|lab)\.?\s*(?:no|number|id)\b\.?|m\.?r\.?n\.?\b|u\.?h\.?i\.?d\.?\b|id\s*(?:no|number)?\b\.?)(?:\s*:)?\s*', caseSensitive: false),
@@ -284,5 +287,6 @@ const printLimit = .72;
 bool handwritten(Iterable<Word> words) {
   if (words.any((w) => w.run.pen > penLimit)) return true;
   final a = [for (final w in words) if (w.text.length > 1) ?w.run.alike]..sort();
-  return a.isNotEmpty && a[a.length ~/ 2] < .82;
+  // Letters that can't be told apart, or compared with the rest of the page, prove nothing. Joined-up writing does that.
+  return a.isEmpty || a[a.length ~/ 2] < .82;
 }

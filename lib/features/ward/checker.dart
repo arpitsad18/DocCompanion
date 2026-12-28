@@ -63,9 +63,9 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   }
   final age = int.tryParse(RegExp(r'^\d+').firstMatch(p.age ?? '')?[0] ?? '');
   if (age != null && (p.age!.endsWith('y') || RegExp(r'^\d+$').hasMatch(p.age!))) {
-    final m = RegExp(r'\b(\d{1,3})\s?-?(?:(?:y/?o|yrs?|years?(?:[\s-]old)?|y)\b|(?:m|f|man|woman|male|female|lady|gentleman)\b)').firstMatch(low);
+    final m = RegExp(r'\b(\d{1,3})\s?-?(?:(?:y/?o|yrs?|years?(?:[\s-]old)?|y)\b|(?:man|woman|male|female|lady|gentleman)\b)').firstMatch(low) ?? RegExp(r'(?:^|\ban? |, )(\d{2,3})(?:M|F|W)\b', multiLine: true).firstMatch(text);
     if (m != null && int.parse(m[1]!) != age && int.parse(m[1]!) > 1) {
-      out.add(Finding(Issue.identity, 'age', 'Age ${m[1]} here, ${p.age} in the chart', evidence: ['${p.name}, ${p.age}'], refs: [me], critical: true, line: _where(lines, m[0]!)));
+      out.add(Finding(Issue.identity, 'age', 'Age ${m[1]} here, ${p.age} in the chart', evidence: ['${p.name}, ${p.age}'], refs: [me], critical: true, line: _where(lines, m[0]!.trim())));
     }
   }
 
@@ -73,7 +73,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   // Every mention counts: a typed "stable" under a drafted "Unstable" is the slip to catch.
   final said = <(Line, String)>[
     for (final l in lines)
-      if (((l.section == Sect.illness ? RegExp(r'^(?:currently\s+)?(unstable|watcher|stable)\b') : null)?.firstMatch(l.text.toLowerCase().trim()) ??
+      if (((l.section == Sect.illness ? RegExp(r'(?<!\b(?:not|no longer|was|previously)\s+)\b(unstable|watcher|stable)\b') : null)?.firstMatch(l.text.toLowerCase().trim()) ??
               RegExp(r'\b(?:severity|status|currently|remains|patient is|is now)\s*:?\s*(unstable|watcher|stable)\b').firstMatch(l.text.toLowerCase()))?[1]
           case final x?)
         (l, x)
@@ -86,7 +86,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   }
 
   // ---- allergies ----
-  final none = RegExp(r'\b(?:nkda|nkma|no (?:known )?(?:drug )?allerg\w*|allerg\w*\s*:?\s*(?:none|nil|no known)\w*)', caseSensitive: false);
+  final none = RegExp(r'\b(?:nkda|nkma|(?:no|nil|denies|denies any) (?:known )?(?:drug )?allerg\w*|allerg\w*\s*:?\s*(?:none|nil|no known)\w*)', caseSensitive: false);
   final chartNone = p.allergies != null && RegExp(r'^\s*(?:nkda|nkma|none|nil|no )', caseSensitive: false).hasMatch(p.allergies!);
   final about = lines.where((l) => RegExp(r'\b(?:allerg|nkda|nkma)', caseSensitive: false).hasMatch(l.text)).toList();
   if (about.isEmpty) {
@@ -95,7 +95,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
         : Finding(Issue.omission, 'allergies', 'Allergies aren’t mentioned', evidence: ['Chart: ${p.allergies}'], refs: [me], critical: !chartNone, add: fresh['field:allergies']));
   }
   for (final l in about) {
-    final said = RegExp(r'(?:allerg|nkda|nkma)[^\n.]*', caseSensitive: false).allMatches(l.text).map((m) => m[0]).join(' ');
+    final said = RegExp(r'[^\n.;,]*(?:allerg|nkda|nkma)[^\n.]*', caseSensitive: false).allMatches(l.text).map((m) => m[0]).join(' ');
     final saysNone = none.hasMatch(l.text), saysUnknown = RegExp(r'not recorded|not known|unknown|not asked', caseSensitive: false).hasMatch(said);
     if (p.allergies == null) {
       if (saysUnknown) continue;
@@ -110,7 +110,7 @@ List<Finding> check(List<Line> lines, WardPatient w, {required DateTime now, req
   }
 
   // ---- diagnosis and plan ----
-  if (p.diagnosis != null && !has.contains('field:diagnosis') && _cover(p.diagnosis!, low) < .5 && !_shortened(p.diagnosis!, low)) {
+  if (p.diagnosis != null && !has.contains('field:diagnosis') && _cover(p.diagnosis!, low) < .5 && !_shortened(p.diagnosis!, text)) {
     out.add(Finding(Issue.omission, 'diagnosis', 'The main diagnosis isn’t mentioned', evidence: ['Chart: ${p.diagnosis}'], refs: [me], critical: true, add: fresh['field:diagnosis']));
   }
   final planLine = lines.where((l) => l.id == 'field:plan').firstOrNull ?? lines.where((l) => l.section == Sect.plan).firstOrNull;
@@ -258,10 +258,11 @@ double _cover(String chart, String low) {
 }
 
 /// "AKI" for acute kidney injury, "cellulitis" for cellulitis of the left leg.
-bool _shortened(String chart, String low) {
+bool _shortened(String chart, String text) {
+  final low = text.toLowerCase();
   if (RegExp(r'[a-z]{9,}').allMatches(chart.toLowerCase()).any((m) => low.contains(m[0]!))) return true;
   final w = [for (final x in chart.toLowerCase().replaceAll('ketoacid', 'keto acid').split(RegExp(r'[^a-z]+'))) if (x.isNotEmpty) x[0]].join();
-  return RegExp(r'\b[a-z]{3,5}\b').allMatches(low).any((m) => w.contains(m[0]!));
+  return RegExp(r'\b(?:[a-z]{3,5}|[A-Z]{2,5})\b').allMatches(text).any((m) => w.contains(m[0]!.toLowerCase()));
 }
 
 /// The lines that talk about a job, the likeliest first.
