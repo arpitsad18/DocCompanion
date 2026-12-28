@@ -4,6 +4,9 @@ Everything here is software tested on made-up data. **Nobody used it.** The
 numbers say what the program catches or misreads, not what a doctor would notice,
 do, or ignore, and not whether patients would be safer.
 
+**Phase 2 changed the checker.** Its results on new sealed handovers are in
+[phase2](phase2/README.md). Everything below is phase 1, before that change.
+
 ## In short
 
 - On handovers in wording the checker had **never met**, it caught or prevented

@@ -4,7 +4,8 @@ The ward list and handover part of DocCompanion. A prototype for testing with
 made-up patients. **Not for use with real ones**: no clinician has reviewed it,
 and nothing here has been tried on a ward.
 
-- [What was tested, and how it did](../../research/handoffguard/README.md)
+- [What was tested, and how it did](../../research/handoffguard/README.md), and
+  [phase 2, the latest checker](../../research/handoffguard/phase2/README.md)
 - [What already exists](PRIOR_ART.md)
 - [Draft protocol for a trial with residents](PHASE3_PROTOCOL.md)
 - [How sharing between phones could work](SYNC_DESIGN.md)
@@ -20,8 +21,10 @@ jobs. Every line can be edited, removed or added to. The draft is saved as it is
 written, so a locked phone loses nothing. Each patient is confirmed on their own.
 
 **Checking.** The handover is compared with the chart and differences are shown
-beside the line, with what the chart says. Typed lines the checker can't read are
-marked "Not checked against the chart".
+beside the line, with what the chart says. A typed line passes only if every telling
+word in it was read. If not, it names the ones that weren't (*Not checked:
+“haemolysed”*), or says "Not checked against the chart". The next doctor sees "Not
+checked" on that line too.
 
 **Taking over.** The next doctor reads each patient on the same phone, may say it
 back, and accepts. Open jobs move to them then, and not before.
@@ -59,6 +62,8 @@ An owner who hasn't tapped "Got it" shows as not acknowledged.
 - One phone. The next doctor accepts on the giver's device. See the sync design.
 - A scan that hasn't been saved waits behind the lock screen, but is lost if the
   phone closes the app. The photo stays and can be read again.
+- Many typed lines are held as not checked: about 4 in 10 in wording the checker
+  hadn't met. That means nobody compared them, not that they are wrong.
 - Reference ranges and critical limits were drafted by AI and need review.
 - iOS has never been built or run.
 - Everything in the [test limits](../../research/handoffguard/README.md#limits).
