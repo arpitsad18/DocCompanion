@@ -111,7 +111,12 @@ class _TakeState extends State<_Take> {
             for (final l in i.lines.where((l) => l.section == x))
               Padding(
                 padding: const EdgeInsets.only(top: 3),
-                child: Text.rich(TextSpan(children: [TextSpan(text: l.text), if (l.mark != null) TextSpan(text: '  ${l.mark}', style: context.t.smallStrong.copyWith(color: dc.warn))]), style: context.t.body),
+                child: Text.rich(TextSpan(children: [
+                  TextSpan(text: l.text),
+                  if (l.mark != null) TextSpan(text: '  ${l.mark}', style: context.t.smallStrong.copyWith(color: dc.warn)),
+                  // Whoever takes over should know which words came from the chart and which from memory.
+                  if (l.own || l.edited || l.id == 'field:watch') TextSpan(text: l.edited ? '  Changed by hand' : '  Typed by hand', style: context.t.small),
+                ]), style: context.t.body),
               ),
           ],
         if (i.open.isNotEmpty) ...[

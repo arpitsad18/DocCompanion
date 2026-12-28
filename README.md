@@ -13,13 +13,15 @@ is no account and no server.
 | | |
 |---|---|
 | **Vault** | Photos of X-rays, CT, MRI, bloods, ECGs, microscopy, wounds and reports, encrypted and never in the phone's gallery. Sorted by type and patient, with window and contrast controls, side-by-side comparison and a redaction brush |
+| **Ward** | HandoffGuard: today's plan, jobs with owner and due time, and results with trends for every inpatient. One tap drafts an I-PASS handover and checks it against the chart. See [its notes and limits](docs/handoffguard/README.md) |
+| **Scan** | Reads photos of printed lab reports and history sheets on the phone. You check each value beside its picture before it is saved |
 | **Patients** | Inpatient and outpatient lists, a timeline, results with trends and flags, summary export |
 | **Record** | Doctor and patient recordings with consent, transcribed on the phone, with each voice labelled |
 | **History** | Guided history and examination by complaint, exported as text or PDF |
 | **Notes** | Templates for SOAP, progress, procedure, discharge, meetings and teaching, with dictation |
 | **Journals** | PubMed search with filters, abstracts, citations and saved papers; links to guideline sites |
 | **Toolkit** | 64 calculators, 34 cheat sheets plus your own, unit converter |
-| **Work** | Schedule with reminders, jobs, consults (SBAR), I-PASS handover, CME credits and certificates, procedure logbook |
+| **Work** | Schedule with reminders, jobs, consults (SBAR), CME credits and certificates, procedure logbook |
 | **Phone** | Home-screen widget and long-press shortcuts (Android) |
 
 ## Privacy
@@ -83,6 +85,16 @@ flutter test
 `test/screens_test.dart` walks every screen with sample patients in light, dark
 and at large text on a small phone. Set `DC_SHOTS=some/folder` to save pictures.
 
+### Sheet reader
+
+`test/scan_engine_test.dart` runs the real reader and is skipped unless `DC_ORT`
+points at ONNX Runtime, for example `linux/x64/libonnxruntime.so` in the
+`sherpa_onnx_linux` package in your pub cache. Everything else about scanning is
+tested from saved readings.
+
+How HandoffGuard was tested on made-up charts and sheets, and where it fails, is in
+[research/handoffguard](research/handoffguard/README.md).
+
 ### Speech model tests
 
 `test/speech_models_test.dart` runs the real speech models and is skipped unless
@@ -98,11 +110,14 @@ lib/core       encryption, lock, vault files, backup, PDF, theme, shared widgets
 lib/data       database, records, lab tests and ranges
 lib/features   one folder per area of the app
 android/app/src/main/kotlin   recording service, widget, sharing
-docs           clinical review record
+docs           clinical review record, HandoffGuard notes and draft trial protocol
+research       simulations, sheet generator and raw results
 ```
 
 ## Licences
 
-Atkinson Hyperlegible is under the SIL Open Font Licence. Silero VAD, pyannote
+Atkinson Hyperlegible is under the SIL Open Font Licence. The sheet reader's models
+are PP-OCRv6 small by the PaddleOCR authors, under the Apache Licence 2.0
+(`assets/models/ppocrv6_LICENSE.txt`). Silero VAD, pyannote
 segmentation, MedASR, Whisper and WeSpeaker have their own terms; read MedASR's
 before distributing the app.

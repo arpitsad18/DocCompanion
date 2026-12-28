@@ -16,7 +16,7 @@ import '../voice/speech_ui.dart';
 import 'backup_page.dart';
 import 'sample_data.dart';
 
-const appVersion = '0.1.0';
+const appVersion = '0.2.0';
 
 class SettingsPage extends StatefulWidget {
   const SettingsPage({super.key});

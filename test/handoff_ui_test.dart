@@ -160,6 +160,8 @@ void main() {
     await t.say('Add a line');
     await t.enterText(find.byType(TextField).last, 'If drowsy, call the registrar');
     await t.say('Save');
+    expect(find.text('Not checked against the chart'), findsOneWidget);
+    expect(find.text('1 not checked'), findsOneWidget);
     await t.pumpWidget(const SizedBox());
     await t.pumpWidget(DocCompanionApp(keys: s.keys, initialSession: s));
     await t.settle();
@@ -194,6 +196,7 @@ void main() {
     await t.say('Hand over 3 patients');
     expect(find.byType(ReceivePage), findsOneWidget);
     expect(find.text('Confirmed with these unresolved'), findsWidgets);
+    expect(find.textContaining('Typed by hand'), findsWidgets);
     for (var i = 0; i < 3; i++) {
       await t.hit(find.textContaining('I have '));
     }
