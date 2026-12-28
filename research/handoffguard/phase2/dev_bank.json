@@ -1,0 +1,322 @@
+{
+ "ent": {
+  "first": [
+   "Vesna",
+   "Xiomara",
+   "Faisal",
+   "Wendell",
+   "Stellan",
+   "Edda",
+   "Kirsi",
+   "Celeste"
+  ],
+  "last": [
+   "Hoaxley",
+   "Figmentsen",
+   "Counterfeld",
+   "Stubbs-Test",
+   "Imagin",
+   "Pretexter",
+   "Bogusby",
+   "Virtualli"
+  ],
+  "dx": [
+   [
+    "Left ankle fracture",
+    "broken left ankle"
+   ],
+   [
+    "Complete heart block",
+    "CHB"
+   ],
+   [
+    "Paracetamol overdose",
+    "paracetamol OD"
+   ],
+   [
+    "Gastroenteritis",
+    "D&V"
+   ],
+   [
+    "Status epilepticus",
+    "prolonged seizure"
+   ],
+   [
+    "Hypercalcaemia of malignancy",
+    "high calcium"
+   ],
+   [
+    "Non-ST elevation myocardial infarction",
+    "NSTEMI"
+   ],
+   [
+    "Left pleural effusion",
+    "effusion on the left"
+   ]
+  ],
+  "allergies": [
+   "Ondansetron",
+   "Metronidazole",
+   "Teicoplanin",
+   "Amoxicillin (rash)",
+   "Atracurium (anaphylaxis)",
+   "Diclofenac (wheeze)"
+  ],
+  "jobs": [
+   "Restart metformin",
+   "Speak to pharmacy",
+   "Repeat lactate",
+   "Chest X-ray",
+   "Gentamicin level",
+   "Remove sutures",
+   "24-hour ECG",
+   "Change dressing",
+   "Insert midline",
+   "Call next of kin",
+   "Second troponin",
+   "Review by dietitian",
+   "Chase CT report"
+  ],
+  "specialties": [
+   "Geriatrics",
+   "Dermatology",
+   "Rheumatology",
+   "Vascular surgery",
+   "Pain team",
+   "Critical care outreach"
+  ],
+  "owners": [
+   "Suki",
+   "Finn",
+   "Carmen",
+   "Mbali"
+  ],
+  "plans": [
+   "Non-weight bearing for six weeks",
+   "One-to-one nursing",
+   "Cardiac monitoring",
+   "Laxatives twice a day",
+   "IV co-trimoxazole for five days",
+   "Slow potassium replacement",
+   "Insulin infusion",
+   "Soft diet",
+   "Oral switch when afebrile",
+   "Isolate in a side room"
+  ]
+ },
+ "alias": {
+  "hb": [
+   "haemoglobin",
+   "hb"
+  ],
+  "wbc": [
+   "WCC",
+   "WBC"
+  ],
+  "neut": [
+   "Neut"
+  ],
+  "plt": [
+   "Plt"
+  ],
+  "na": [
+   "Na+"
+  ],
+  "k": [
+   "potassium",
+   "K"
+  ],
+  "hco3": [
+   "Bicarb"
+  ],
+  "cr": [
+   "Cr"
+  ],
+  "ca": [
+   "Ca"
+  ],
+  "mg": [
+   "Magnesium"
+  ],
+  "po4": [
+   "Phosphate"
+  ],
+  "bili": [
+   "bili"
+  ],
+  "alt": [
+   "alt"
+  ],
+  "alp": [
+   "Alk phos"
+  ],
+  "alb": [
+   "albumin"
+  ],
+  "inr": [
+   "inr"
+  ],
+  "crp": [
+   "CRP"
+  ],
+  "trop": [
+   "trop"
+  ],
+  "lact": [
+   "Lactate"
+  ],
+  "ph": [
+   "pH"
+  ],
+  "pco2": [
+   "pCO2"
+  ],
+  "glu": [
+   "Blood sugar"
+  ],
+  "ferr": [
+   "ferritin"
+  ],
+  "esr": [
+   "esr"
+  ]
+ },
+ "say": {
+  "time": [
+   "before {h}:{m}",
+   "for {h12}:{m}{ap}",
+   "({h}:{m})",
+   "by {h}{m}"
+  ],
+  "sev_stable": [
+   "Low risk tonight",
+   "Comfortable and steady",
+   "Steady as a rock",
+   "Stable"
+  ],
+  "sev_watcher": [
+   "On the watch list",
+   "Borderline, please look in on {them}",
+   "Could go off",
+   "Needs watching"
+  ],
+  "sev_unstable": [
+   "Red",
+   "Properly unwell",
+   "Sickest on the list",
+   "Critically ill"
+  ],
+  "who": [
+   "{name} is a {sex} of {age} being treated for {dx}",
+   "{last}, {sex} {age}yrs, {dx} on treatment",
+   "Bed {bed}: {last}, {age}, {dx}",
+   "Lovely {age} yr old {sex} here for {dx}",
+   "{dx}. {age}-year-old {sex}"
+  ],
+  "allergy": [
+   "Allergy: {a}!!",
+   "Allergy status: {a}",
+   "Had a reaction to {a} before",
+   "Sensitive to {a}",
+   "Allergic to {a}"
+  ],
+  "noallergy": [
+   "No allergies",
+   "No allergy history",
+   "No known drug allergies",
+   "Allergies - none known"
+  ],
+  "plan": [
+   "Plan is {p}",
+   "The idea is {p}",
+   "Mgmt: {p}",
+   "As per the round, {p}",
+   "Agreed today: {p}"
+  ],
+  "planneg": [
+   "Don’t do {p} any more",
+   "Decided against {p}",
+   "Scrap {p}",
+   "Not for {p}"
+  ],
+  "lab": [
+   "{t} {old}→{v}",
+   "{t} {v}",
+   "Tonight’s {t} is {v} {u}",
+   "{t} {v}{u}",
+   "{t} back at {v} {u}",
+   "{t} now at {v}, yesterday {old}",
+   "{v} for the {t}, {old} yesterday"
+  ],
+  "labtrend": [
+   "{t} {dir}: {old} then {v}",
+   "{t} {dir}, now {v}"
+  ],
+  "up": [
+   "up",
+   "rising"
+  ],
+  "down": [
+   "dropping",
+   "coming down"
+  ],
+  "todo": [
+   "Job: {j} {at}",
+   "Urgent: {j} {at}",
+   "{J} still to do, {at}",
+   "Can you make sure {j} happens {at}",
+   "For the night team: {j} {at}",
+   "Remember {j} {at}"
+  ],
+  "unknown": [
+   "{J} - ?done",
+   "Unclear if {j} got done",
+   "{J} was due, no idea if done",
+   "I don’t know what happened with {j}"
+  ],
+  "sent": [
+   "{J} in the lab",
+   "{J} - awaiting",
+   "{J} cooking, look out for the result",
+   "Nothing back yet on {j}"
+  ],
+  "notdone": [
+   "{J} - missed",
+   "{J} not yet done",
+   "Still to do {j}, I ran out of time",
+   "No one has done {j}"
+  ],
+  "done": [
+   "{J} dealt with",
+   "Done: {j}",
+   "No need to worry about {j}, done",
+   "I’ve done {j}"
+  ],
+  "consult": [
+   "Spoke to {c}, they will let us know",
+   "{c} to review",
+   "Waiting to hear from {c}",
+   "{c} aware, will come"
+  ],
+  "other": [
+   "{name} is waiting for a bed",
+   "Please see {mrn} too",
+   "K+ for {last} is still awaited",
+   "Mrs {last} needs her fluids rewriting"
+  ],
+  "fact": [
+   "BP 118/72 at six",
+   "Social worker is involved",
+   "Ex-smoker, 20 pack years",
+   "Vegetarian",
+   "Pain score 3/10 on movement",
+   "Eating half portions",
+   "No chest pain today",
+   "On 2 litres via nasal cannulae",
+   "Day 3 of admission",
+   "Wears glasses for reading"
+  ]
+ },
+ "name": "dev",
+ "seed": "dev"
+}
