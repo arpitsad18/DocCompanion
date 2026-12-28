@@ -152,6 +152,7 @@ void main() {
         db.put('tasks', {'id': 'mine$i', 'title': 'Mine', 'patient_id': 'p$i', 'owner': 'Ada Example', 'ack': DateTime(2026)});
         db.put('tasks', {'id': 'none$i', 'title': 'Nobody’s', 'patient_id': 'p$i'});
         db.put('tasks', {'id': 'other$i', 'title': 'Theirs', 'patient_id': 'p$i', 'owner': 'Sam Example'});
+        db.put('tasks', {'id': 'hers$i', 'title': 'Given earlier', 'patient_id': 'p$i', 'owner': 'lena example'});
         db.put('tasks', {'id': 'done$i', 'title': 'Done', 'patient_id': 'p$i', 'owner': 'Ada Example', 'done': DateTime.now()});
       }
       final id = startHandover(s);
@@ -170,6 +171,7 @@ void main() {
       final n = first.patientId.substring(1);
       expect(db.byId('tasks', 'mine$n'), allOf(containsPair('owner', 'Lena Example'), containsPair('ack', isNotNull)));
       expect(db.byId('tasks', 'none$n')!['owner'], 'Lena Example');
+      expect(db.byId('tasks', 'hers$n')!['ack'], isNotNull);
       expect(db.byId('tasks', 'other$n'), allOf(containsPair('owner', 'Sam Example'), containsPair('ack', isNull)));
       expect(db.byId('tasks', 'done$n')!['owner'], 'Ada Example');
       expect(db.byId('tasks', 'mine${1 - int.parse(n)}')!['owner'], 'Ada Example');
@@ -188,7 +190,7 @@ void main() {
       expect(handoverItems(db, h.id).every((x) => x.accepted == null), isTrue);
       db.run('DROP TRIGGER fail', const [], table: 'tasks');
       take(db, h, i);
-      expect(db.count('SELECT count(*) FROM tasks WHERE owner = ?', ['Lena Example']), 2);
+      expect(db.count('SELECT count(*) FROM tasks WHERE owner = ?', ['Lena Example']), 3);
     });
 
     test('goes into an encrypted backup and comes back; goes when the patient does', () async {

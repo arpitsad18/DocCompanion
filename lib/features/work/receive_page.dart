@@ -9,8 +9,12 @@ import '../ward/draft.dart';
 import '../ward/ward_model.dart';
 import 'handover_page.dart';
 
+/// The receiver was given this job earlier and hasn't said they have it.
+bool _waiting(Handover h, Task t) => t.ack == null && t.owner?.trim().toLowerCase() == h.receiver?.trim().toLowerCase() && t.owner != null;
+
 /// Takes one patient. Their open jobs that were the giver's, or nobody's,
-/// become the receiver's, acknowledged. Someone else's jobs stay theirs.
+/// become the receiver's, acknowledged. So are any the receiver already had
+/// waiting. Someone else's jobs stay theirs.
 /// All of it happens, or none of it.
 void acceptItem(Db db, Handover h, Item i, {String? readback, required DateTime now, required bool Function(String?) isGiver}) {
   db.transaction(() {
@@ -18,7 +22,7 @@ void acceptItem(Db db, Handover h, Item i, {String? readback, required DateTime 
     db.put('handover_items', {'id': i.id, 'accepted': now, 'readback': readback});
     for (final r in db.all('SELECT * FROM tasks WHERE patient_id = ? AND done IS NULL', [i.patientId])) {
       final t = Task(r);
-      if (t.owner == null || isGiver(t.owner)) db.put('tasks', {'id': t.id, 'owner': h.receiver, 'ack': now});
+      if (t.owner == null || isGiver(t.owner) || _waiting(h, t)) db.put('tasks', {'id': t.id, 'owner': h.receiver, 'ack': now});
     }
     final left = db.count('SELECT count(*) FROM handover_items WHERE handover_id = ? AND accepted IS NULL', [h.id]);
     if (left == 0) db.put('handovers', {'id': h.id, 'status': 'accepted', 'accepted': now});
@@ -95,7 +99,7 @@ class _TakeState extends State<_Take> {
     final i = widget.i, p = widget.p, h = widget.h, dc = context.dc, s = context.session;
     final now = DateTime.now();
     final jobs = [for (final r in s.db.all('SELECT * FROM tasks WHERE patient_id = ? AND done IS NULL', [i.patientId])) Task(r)].where((t) => jobState(t, now).open);
-    final mine = jobs.where((t) => t.owner == null || t.owner == h.giver || (s.settings.isMe(h.giver) && s.settings.isMe(t.owner))).length;
+    final mine = jobs.where((t) => t.owner == null || t.owner == h.giver || (s.settings.isMe(h.giver) && s.settings.isMe(t.owner)) || _waiting(h, t)).length;
     return Panel(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -111,12 +115,13 @@ class _TakeState extends State<_Take> {
             for (final l in i.lines.where((l) => l.section == x))
               Padding(
                 padding: const EdgeInsets.only(top: 3),
-                child: Text.rich(TextSpan(children: [
+                // Each line on its own, so a screen reader reads them one at a time.
+                child: Semantics(container: true, child: Text.rich(TextSpan(children: [
                   TextSpan(text: l.text),
                   if (l.mark != null) TextSpan(text: '  ${l.mark}', style: context.t.smallStrong.copyWith(color: dc.warn)),
                   // Whoever takes over should know which words came from the chart and which from memory.
                   if (l.own || l.edited || l.id == 'field:watch') TextSpan(text: l.edited ? '  Changed by hand' : '  Typed by hand', style: context.t.small),
-                ]), style: context.t.body),
+                ]), style: context.t.body)),
               ),
           ],
         if (i.open.isNotEmpty) ...[
@@ -134,13 +139,17 @@ class _TakeState extends State<_Take> {
         if (i.accepted != null) ...[
           if (i.readback != null) Text('Said back: ${i.readback}', style: context.t.body),
         ] else ...[
-          TextField(
-            controller: _c,
-            minLines: 1,
-            maxLines: 4,
-            textCapitalization: TextCapitalization.sentences,
-            decoration: const InputDecoration(labelText: 'Say it back (optional)', hintText: 'The main point, in your own words'),
+          Semantics(
+            container: true,
+            child: TextField(
+              controller: _c,
+              minLines: 1,
+              maxLines: 4,
+              textCapitalization: TextCapitalization.sentences,
+              decoration: const InputDecoration(labelText: 'Say it back (optional)', hintText: 'The main point, in your own words'),
+            ),
           ),
+
           const SizedBox(height: 10),
           FilledButton(
             onPressed: () {

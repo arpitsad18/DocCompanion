@@ -123,15 +123,17 @@ class _WardTabState extends State<WardTab> {
             if (v.ward.isNotEmpty && q.isEmpty)
               Row(children: [
                 Expanded(
+                  flex: v.draft && !big ? 3 : 2, // room for the longer label
                   child: FilledButton.icon(
-                    style: big ? FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8)) : null,
+                    style: big || v.draft ? FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8)) : null,
                     onPressed: () => openHandover(context, ward: _ward),
-                    icon: big ? null : const Icon(Icons.sync_alt, size: 20),
+                    icon: big || v.draft ? null : const Icon(Icons.sync_alt, size: 20),
                     label: Text(v.draft ? (big ? 'Continue' : 'Continue handover') : 'Hand over', maxLines: 1, overflow: TextOverflow.ellipsis),
                   ),
                 ),
                 const SizedBox(width: 10),
                 Expanded(
+                  flex: 2,
                   child: OutlinedButton.icon(
                     style: big ? OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8)) : null,
                     onPressed: () => addJob(context, patients: [for (final w in here) w.p]),

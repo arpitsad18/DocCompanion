@@ -15,6 +15,7 @@ import 'package:doc_companion/features/ward/job_sheet.dart';
 import 'package:doc_companion/features/ward/ward_tab.dart';
 import 'package:doc_companion/features/work/handover_page.dart';
 import 'package:doc_companion/features/work/receive_page.dart';
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -165,6 +166,7 @@ void main() {
     await t.pumpWidget(const SizedBox());
     await t.pumpWidget(DocCompanionApp(keys: s.keys, initialSession: s));
     await t.settle();
+    expect(t.renderObject<RenderParagraph>(find.text('Continue handover')).didExceedMaxLines, isFalse);
     await t.say('Continue handover');
     expect(find.text('If drowsy, call the registrar'), findsOneWidget);
     expect(s.db.count('SELECT count(*) FROM handovers'), 1);

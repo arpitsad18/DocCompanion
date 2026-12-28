@@ -254,6 +254,39 @@ void main() {
     expect(broken, isEmpty);
   }
 
+  // A field takes in the text around it unless something keeps them apart, and
+  // then a screen reader reads a whole card as one box.
+  testWidgets('a text box reads out only its own label', (t) async {
+    final h = t.ensureSemantics();
+    final s = await boot(t, dark: false, size: const Size(412, 892));
+    final nav = t.state<DocCompanionAppState>(find.byType(DocCompanionApp)).navigator.currentState!;
+    final bad = <String>[];
+    for (final (name, page, scroll: _) in stops) {
+      nav.push(MaterialPageRoute<void>(builder: (_) => page(s))).ignore();
+      await t.settle(8);
+      final fields = [
+        for (final e in find.byType(EditableText).evaluate()) t.getRect(find.byWidget(e.widget).first).height,
+      ];
+      final tallest = fields.isEmpty ? 0.0 : fields.reduce((a, b) => a > b ? a : b);
+      void look(SemanticsNode n) {
+        final d = n.getSemanticsData();
+        if (d.flagsCollection.isTextField && (d.rect.height > tallest + 70 || d.label.split('\n').length > 3)) bad.add('$name: ${d.label.replaceAll('\n', ' / ')} ${d.rect.height}');
+        n.visitChildren((c) {
+          look(c);
+          return true;
+        });
+      }
+
+      look(t.binding.renderViews.first.owner!.semanticsOwner!.rootSemanticsNode!);
+      nav.popUntil((r) => r.isFirst);
+      await t.settle(3);
+    }
+    h.dispose();
+    await t.pumpWidget(const SizedBox());
+    await t.settle(2);
+    expect(bad, isEmpty);
+  });
+
   testWidgets('light', (t) => walk(t, 'light', dark: false, size: const Size(412, 892)));
   testWidgets('dark', (t) => walk(t, 'dark', dark: true, size: const Size(412, 892)));
   testWidgets('small phone, large text', (t) => walk(t, 'large', dark: false, size: const Size(360, 640), text: 1.6));

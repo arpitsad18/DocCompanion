@@ -150,8 +150,21 @@ Every test in `test/` passes (see the main README). They cover, for this part:
 - A job typed on one line was understood: patient, time, owner and awaited result.
 - An unsaved scan stayed open behind the lock screen while it was being read.
 - No patient text was found in the phone's log.
-- **Not finished:** a full-page scan. The emulator has no fast vector instructions,
-  and the page was stopped after about 17 minutes. Speed on a phone is unknown.
+- A small made-up sheet was read by the installed app with no network. The patient,
+  number and time were right; two printed values were saved; "<5" and a handwritten
+  value were held back. It took over ten minutes, because the emulator has no fast
+  vector instructions.
+- The new results reached the ward list and the open draft, which then flagged an old
+  creatinine still quoted in a consult.
+- A handover to nobody was refused. With two of three patients taken over, only those
+  two patients' jobs had moved, and the handover could be carried on.
+- **Not finished:** a full-page scan, stopped after about 17 minutes. Speed on a
+  phone is unknown.
+
+Using it there also found faults the tests had missed, now fixed and tested: a
+screen reader was given a whole patient as one text box on the takeover page; a
+button was cut short; a heading said "new today" above older results; and accepting a
+patient didn't acknowledge a job already waiting for that doctor.
 
 ## Limits
 
