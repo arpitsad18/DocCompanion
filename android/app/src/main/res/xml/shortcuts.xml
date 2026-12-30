@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="capture" android:enabled="true" android:icon="@drawable/sc_capture" android:shortcutShortLabel="@string/act_photo">
+        <intent android:action="es.antonborri.home_widget.action.LAUNCH" android:targetPackage="com.doccompanion.app" android:targetClass="com.doccompanion.app.MainActivity" android:data="doccompanion://capture"/>
+    </shortcut>
+    <shortcut android:shortcutId="record" android:enabled="true" android:icon="@drawable/sc_record" android:shortcutShortLabel="@string/act_record">
+        <intent android:action="es.antonborri.home_widget.action.LAUNCH" android:targetPackage="com.doccompanion.app" android:targetClass="com.doccompanion.app.MainActivity" android:data="doccompanion://record"/>
+    </shortcut>
+    <shortcut android:shortcutId="note" android:enabled="true" android:icon="@drawable/sc_note" android:shortcutShortLabel="@string/act_note">
+        <intent android:action="es.antonborri.home_widget.action.LAUNCH" android:targetPackage="com.doccompanion.app" android:targetClass="com.doccompanion.app.MainActivity" android:data="doccompanion://note"/>
+    </shortcut>
+</shortcuts>

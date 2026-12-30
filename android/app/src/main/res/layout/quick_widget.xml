@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="4dp"
+        android:textColor="@color/on_hero" android:textSize="16sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:text="@string/widget_nothing"/>
+    <TextView android:id="@+id/jobs" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:layout_marginBottom="8dp"
+        android:textColor="@color/on_hero2" android:textSize="13sp" android:maxLines="1" android:text="@string/widget_no_jobs"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:minHeight="48dp" android:orientation="horizontal" android:baselineAligned="false">
+        <LinearLayout android:id="@+id/capture" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="3dp"
+            android:background="@drawable/widget_button" android:gravity="center" android:orientation="vertical" android:contentDescription="@string/act_photo">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_photo" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/act_photo" android:textColor="@color/on_hero" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/record" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="3dp"
+            android:background="@drawable/widget_button" android:gravity="center" android:orientation="vertical" android:contentDescription="@string/act_record">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_mic" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/act_record" android:textColor="@color/on_hero" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/note" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="3dp"
+            android:background="@drawable/widget_button" android:gravity="center" android:orientation="vertical" android:contentDescription="@string/act_note">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_note" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/act_note" android:textColor="@color/on_hero" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/search" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="3dp"
+            android:background="@drawable/widget_button" android:gravity="center" android:orientation="vertical" android:contentDescription="@string/act_search">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_search" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/act_search" android:textColor="@color/on_hero" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
