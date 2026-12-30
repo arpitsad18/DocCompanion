@@ -1,0 +1,2595 @@
+{
+ "tally": {
+  "upright": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "name": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "record number": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "date of birth": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "collected": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "result: plain": {
+   "clean": {
+    "right": 188,
+    "held": 23
+   },
+   "all": {
+    "right": 541,
+    "held": 96
+   },
+   "photo": {
+    "right": 203,
+    "held": 14
+   },
+   "poor": {
+    "right": 150,
+    "held": 59
+   }
+  },
+  "result: lessthan": {
+   "clean": {
+    "held": 10
+   },
+   "all": {
+    "held": 26
+   },
+   "photo": {
+    "held": 6
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: unsupported": {
+   "clean": {
+    "listed": 48
+   },
+   "all": {
+    "listed": 144
+   },
+   "photo": {
+    "listed": 48
+   },
+   "poor": {
+    "listed": 48
+   }
+  },
+  "result: nounit": {
+   "clean": {
+    "held": 9
+   },
+   "all": {
+    "held": 32
+   },
+   "photo": {
+    "held": 13
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: struck": {
+   "clean": {
+    "held": 14
+   },
+   "all": {
+    "held": 33
+   },
+   "photo": {
+    "held": 10
+   },
+   "poor": {
+    "held": 9
+   }
+  },
+  "result: hand": {
+   "clean": {
+    "held": 13
+   },
+   "all": {
+    "held": 29
+   },
+   "photo": {
+    "held": 6
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: comment": {
+   "clean": {
+    "held": 7
+   },
+   "all": {
+    "held": 29
+   },
+   "photo": {
+    "held": 8
+   },
+   "poor": {
+    "held": 14
+   }
+  },
+  "history: printed": {
+   "clean": {
+    "right": 41,
+    "held": 1
+   },
+   "all": {
+    "right": 100,
+    "held": 31
+   },
+   "photo": {
+    "right": 45
+   },
+   "poor": {
+    "held": 30,
+    "right": 14
+   }
+  },
+  "history: handwritten": {
+   "clean": {
+    "held": 15
+   },
+   "all": {
+    "held": 43
+   },
+   "photo": {
+    "held": 12
+   },
+   "poor": {
+    "held": 16
+   }
+  },
+  "history: blank": {
+   "clean": {
+    "right": 7
+   },
+   "all": {
+    "right": 18
+   },
+   "photo": {
+    "right": 7
+   },
+   "poor": {
+    "right": 4
+   }
+  }
+ },
+ "ms": [
+  2882,
+  2960,
+  3033,
+  3072,
+  3076,
+  3186,
+  3274,
+  3280,
+  3291,
+  3296,
+  3378,
+  3405,
+  3412,
+  3434,
+  3438,
+  3447,
+  3464,
+  3466,
+  3507,
+  3583,
+  3607,
+  3665,
+  3680,
+  3692,
+  3695,
+  3702,
+  3719,
+  3733,
+  3737,
+  3746,
+  3762,
+  3771,
+  3788,
+  3806,
+  3840,
+  3850,
+  3863,
+  3868,
+  3869,
+  3870,
+  3877,
+  3893,
+  3909,
+  3921,
+  3926,
+  3942,
+  3962,
+  3972,
+  3974,
+  3988,
+  3995,
+  4019,
+  4024,
+  4046,
+  4052,
+  4058,
+  4080,
+  4098,
+  4112,
+  4146,
+  4183,
+  4217,
+  4227,
+  4232,
+  4307,
+  4331,
+  4339,
+  4406,
+  4478,
+  4481,
+  4494,
+  4529,
+  4599,
+  4662,
+  4665,
+  4733,
+  4874,
+  5099,
+  5209,
+  5339,
+  5572,
+  5838,
+  5847,
+  5899,
+  6268,
+  6289,
+  6306,
+  6331,
+  6386,
+  6430,
+  6435,
+  6448,
+  6545,
+  6616,
+  6618,
+  6918
+ ],
+ "pages": [
+  {
+   "file": "000.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 4662,
+   "notes": [
+    "name\tright\tAsha Dummett → Asha Dummett",
+    "record number\tright\tTEST-6028 → TEST-6028",
+    "date of birth\tright\t1965-01-10 → 1965-01-10",
+    "collected\tright\t2026-12-03T01:20 → 2026-12-03T01:20",
+    "result: plain\tright\tTotal calcium 2.10 mmol/L → 2.10 mmol/L",
+    "result: lessthan\theld\tPlatelet count <380 x10^9/L → <380 10^9/L bound",
+    "result: plain\tright\tLymphocytes 3.3 10^9/L → 3.3 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: nounit\theld\tCreatinine 95  → 95 - noUnit",
+    "result: plain\tright\tAlbumin 3.3 g/dL → 3.3 g/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tALT (SGPT) 99 U/L → 99 U/L",
+    "result: plain\tright\tNa 141 mmol/L → 141 mmol/L",
+    "result: plain\tright\tALP 163 U/L → 163 U/L",
+    "result: plain\tright\tTotal bilirubin 7 umol/L → 7 umol/L"
+   ]
+  },
+  {
+   "file": "001.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 3702,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-8972 → TEST-8972",
+    "date of birth\tright\t1959-03-25 → 1959-03-25",
+    "collected\tright\t2026-10-24T19:50 → 2026-10-24T19:50",
+    "result: struck\theld\tLymphocytes 2.9 x10^9/L → 2.9  3.8 10^9/L twoNumbers+pen",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tSodium 143 mmol/L → 143 mmol/L",
+    "result: plain\tright\tHb 72 g/L → 72 g/L",
+    "result: plain\tright\tMagnesium 0.77 mmol/L → 0.77 mmol/L",
+    "result: plain\tright\tGlucose 119 mg/dL → 119 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMCV 87 fL → 87 fL",
+    "result: plain\theld\tC-reactive protein 42 mg/L → 42 mg/L decimal",
+    "result: plain\tright\tPlatelets 228 x10^9/L → 228 10^9/L",
+    "result: plain\tright\tPotassium 4.3 mmol/L → 4.3 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L",
+    "result: plain\tright\tTotal calcium 10.3 mg/dL → 10.3 mg/dL"
+   ]
+  },
+  {
+   "file": "002.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 3438,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-8685 → TEST-8685",
+    "date of birth\tright\t1974-11-22 → 1974-11-22",
+    "collected\tright\t2026-12-08T23:45 → 2026-12-08T23:45",
+    "result: plain\theld\tC-reactive protein 4 mg/L → 4 mg/L decimal",
+    "result: struck\theld\tPotassium 5.1 mmol/L → 6.6 mmol/L pen+noValue",
+    "result: plain\tright\tAlkaline phosphatase 118 U/L → 118 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: lessthan\theld\tALT <62 U/L → <62 U/L bound",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tTotal calcium 2.50 mmol/L → 2.50 mmol/L",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L",
+    "result: plain\tright\tTotal bilirubin 14 µmol/L → 14 umol/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L"
+   ]
+  },
+  {
+   "file": "003.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 4046,
+   "notes": [
+    "name\tright\tHugo Testley → Hugo Testley",
+    "record number\tright\tTEST-6517 → TEST-6517",
+    "date of birth\tright\t1946-10-03 → 1946-10-03",
+    "collected\tright\t2026-12-16T19:05 → 2026-12-16T19:05",
+    "result: plain\tright\tAlbumin 3.6 g/dL → 3.6 g/dL",
+    "result: hand\theld\tALT (SGPT) 37 U/L → 37 U/L pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLymphocytes 2.6 x10^9/L → 2.6 10^9/L",
+    "result: lessthan\theld\tHb <84 g/L → <84 g/L bound",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\tright\tTotal WBC count 15.5 x10^9/L → 15.5 10^9/L",
+    "result: struck\theld\tLactate 1.0 mmol/L → 1.3 mmol/L pen",
+    "result: plain\theld\tChloride 97 mmol/L → 97  1 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tALP 135 U/L → 135 U/L",
+    "result: plain\tright\tRandom glucose 9.2 mmol/L → 9.2 mmol/L",
+    "result: plain\tright\tTotal calcium 2.01 mmol/L → 2.01 mmol/L",
+    "result: plain\tright\tNeutrophils 5.2 x10^9/L → 5.2 10^9/L"
+   ]
+  },
+  {
+   "file": "004.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 3186,
+   "notes": [
+    "name\tright\tAsha Dummett → Asha Dummett",
+    "record number\tright\tTEST-7615 → TEST-7615",
+    "date of birth\tright\t1956-02-24 → 1956-02-24",
+    "collected\tright\t2026-10-13T15:35 → 2026-10-13T15:35",
+    "result: plain\tright\tNeutrophils 10.4 10^9/L → 10.4 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tCalcium 10.5 mg/dL → 10.5 mg/dL",
+    "result: plain\tright\tBilirubin 11 µmol/L → 11 umol/L",
+    "result: plain\tright\tMagnesium 0.50 mmol/L → 0.50 mmol/L",
+    "result: plain\tright\tALP 134 U/L → 134 U/L",
+    "result: hand\theld\tSerum potassium 4.0 mmol/L → 4.0 mmol/L pen",
+    "result: struck\theld\tCRP 57 mg/L → 57  74 mg/L twoNumbers+pen",
+    "result: plain\tright\tRandom glucose 38 mg/dL → 38 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tSerum sodium 140  → 140 - noUnit"
+   ]
+  },
+  {
+   "file": "005.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 3863,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-9175 → TEST-9175",
+    "date of birth\tright\t1983-07-02 → 1983-07-02",
+    "collected\tright\t2026-11-27T21:20 → 2026-11-27T21:20",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tLymphocytes 1.9 10^9/L → 1.9 10^9/L",
+    "result: plain\tright\tMagnesium 1.00 mmol/L → 1.00 mmol/L",
+    "result: hand\theld\tHaemoglobin 12.0 g/dL → 12.0 g/dL pen",
+    "result: plain\tright\tCalcium 8.8 mg/dL → 8.8 mg/dL",
+    "result: plain\tright\tALP 104 U/L → 104 U/L",
+    "result: struck\theld\tBicarbonate 24 mmol/L → 24  31 mmol/L twoNumbers+pen",
+    "result: plain\tright\tPlatelets 307 x10^9/L → 307 10^9/L",
+    "result: plain\theld\tSodium 130 mmol/L → 130  1 mmol/L twoNumbers",
+    "result: plain\tright\tGlucose 9.4 mmol/L → 9.4 mmol/L",
+    "result: nounit\theld\tC-reactive protein 143  → 143 - noUnit",
+    "result: plain\tright\tChloride 97 mmol/L → 97 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLactate 1.6 mmol/L → 1.6 mmol/L",
+    "result: plain\tright\tTotal WBC count 4.1 10^9/L → 4.1 10^9/L"
+   ]
+  },
+  {
+   "file": "006.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 3434,
+   "notes": [
+    "name\tright\tAsha Fakenham → Asha Fakenham",
+    "record number\tright\tTEST-4590 → TEST-4590",
+    "date of birth\tright\t1974-01-15 → 1974-01-15",
+    "collected\tright\t2026-12-17T00:05 → 2026-12-17T00:05",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHb 10.6 g/dL → 10.6 g/dL",
+    "result: plain\tright\tTotal calcium 9.1 mg/dL → 9.1 mg/dL",
+    "result: plain\tright\tSodium 131 mmol/L → 131 mmol/L",
+    "result: plain\tright\tRandom glucose 10.9 mmol/L → 10.9 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tTotal bilirubin 2.9 mg/dL → 2.9 mg/dL",
+    "result: plain\tright\tPlatelet count 119 10^9/L → 119 10^9/L",
+    "result: plain\tright\tLactate 2.3 mmol/L → 2.3 mmol/L",
+    "result: plain\theld\tC-reactive protein 27 mg/L → 27 mg/L decimal",
+    "result: plain\tright\tSerum creatinine 1.04 mg/dL → 1.04 mg/dL",
+    "result: hand\theld\tMCV 79 fL → 79 fL pen",
+    "result: plain\tright\tWBC 11.2 x10^9/L → 11.2 10^9/L",
+    "result: plain\tright\tK 3.8 mmol/L → 3.8 mmol/L",
+    "result: plain\tright\tLymphocytes 2.1 10^9/L → 2.1 10^9/L"
+   ]
+  },
+  {
+   "file": "007.jpg",
+   "layout": "table",
+   "condition": "clean",
+   "ms": 2960,
+   "notes": [
+    "name\tright\tLena Fakenham → Lena Fakenham",
+    "record number\tright\tTEST-5020 → TEST-5020",
+    "date of birth\tright\t1948-09-17 → 1948-09-17",
+    "collected\tright\t2026-12-02T02:05 → 2026-12-02T02:05",
+    "result: plain\tright\tPlatelet count 190 10^9/L → 190 10^9/L",
+    "result: comment\theld\tTotal bilirubin Insufficient µmol/L →  umol/L noValue",
+    "result: plain\tright\tMagnesium 0.64 mmol/L → 0.64 mmol/L",
+    "result: plain\tright\tHb 129 g/L → 129 g/L",
+    "result: hand\theld\tBicarbonate 25 mmol/L → 25 mmol/L pen",
+    "result: plain\tright\tALT (SGPT) 56 U/L → 56 U/L",
+    "result: plain\theld\tCRP 96 mg/L → 96 mg/L decimal",
+    "result: plain\tright\tChloride 90 mmol/L → 90 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tSodium 141 mmol/L → 141 mmol/L",
+    "result: plain\tright\tNeutrophils 9.8 x10^9/L → 9.8 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "008.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 3962,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-2602 → TEST-2602",
+    "date of birth\tright\t1968-04-19 → 1968-04-19",
+    "collected\tright\t2026-10-25T02:05 → 2026-10-25T02:05",
+    "result: plain\tright\tNeutrophils 2.3 x10^9/L → 2.3 10^9/L",
+    "result: plain\tright\tK 4.3 mmol/L → 4.3 mmol/L",
+    "result: plain\tright\tAlbumin 34 g/L → 34 g/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHb 11.9 g/dL → 11.9 g/dL",
+    "result: plain\tright\tAlkaline phosphatase 84 U/L → 84 U/L",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tMagnesium 0.86 mmol/L → 0.86 mmol/L",
+    "result: nounit\theld\tSerum creatinine 1.31  → 1.31 - noUnit",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tLactate 1.7 mmol/L → 1.7 mmol/L",
+    "result: plain\tright\tRandom glucose 1.2 mmol/L → 1.2 mmol/L"
+   ]
+  },
+  {
+   "file": "009.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 3291,
+   "notes": [
+    "name\tright\tKofi Dummett → Kofi Dummett",
+    "record number\tright\tTEST-4803 → TEST-4803",
+    "date of birth\tright\t1995-02-19 → 1995-02-19",
+    "collected\tright\t2026-12-07T07:45 → 2026-12-07T07:45",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: hand\theld\tWhite cell count 7.5 10^9/L → 7.5 10^9/L pen",
+    "result: plain\tright\tNeutrophils 4.7 x10^9/L → 4.7 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBicarbonate 20 mmol/L → 20 mmol/L",
+    "result: plain\tright\tK 3.5 mmol/L → 3.5 mmol/L",
+    "result: plain\theld\tC-reactive protein 48 mg/L → 48 mg/L decimal",
+    "result: nounit\theld\tPlatelet count 299  → 299 - noUnit",
+    "result: plain\tright\tTotal bilirubin 41 umol/L → 41 umol/L",
+    "result: plain\theld\tMagnesium 0.68 mmol/L → 0.68 mmol/L pen"
+   ]
+  },
+  {
+   "file": "010.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 3665,
+   "notes": [
+    "name\tright\tMina Dummett → Mina Dummett",
+    "record number\tright\tTEST-7203 → TEST-7203",
+    "date of birth\tright\t1969-04-12 → 1969-04-12",
+    "collected\tright\t2026-11-17T21:45 → 2026-11-17T21:45",
+    "result: plain\tright\tSodium 140 mmol/L → 140 mmol/L",
+    "result: plain\tright\tNeutrophils 8.5 x10^9/L → 8.5 10^9/L",
+    "result: plain\tright\tSerum creatinine 1.70 mg/dL → 1.70 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: nounit\theld\tCRP 69  → 69 - noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tTotal bilirubin 7 umol/L → 7 umol/L",
+    "result: plain\tright\tChloride 93 mmol/L → 93 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 124 U/L → 124 U/L",
+    "result: plain\tright\tALT (SGPT) 37 U/L → 37 U/L",
+    "result: plain\tright\tMCV 88 fL → 88 fL",
+    "result: plain\tright\tRandom glucose 198 mg/dL → 198 mg/dL",
+    "result: plain\tright\tAlbumin 34 g/L → 34 g/L"
+   ]
+  },
+  {
+   "file": "011.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 5099,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-5132 → TEST-5132",
+    "date of birth\tright\t1985-12-25 → 1985-12-25",
+    "collected\tright\t2026-11-19T18:45 → 2026-11-19T18:45",
+    "result: plain\tright\tALP 118 U/L → 118 U/L",
+    "result: plain\tright\tCalcium 8.7 mg/dL → 8.7 mg/dL",
+    "result: plain\tright\tPotassium 4.8 mmol/L → 4.8 mmol/L",
+    "result: plain\tright\tWhite cell count 8.8 10^9/L → 8.8 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tRandom glucose 221 mg/dL → 221 mg/dL",
+    "result: plain\tright\tALT 61 U/L → 61 U/L",
+    "result: plain\tright\tMagnesium 0.83 mmol/L → 0.83 mmol/L",
+    "result: plain\theld\tCRP 86 mg/L → 86 mg/L decimal",
+    "result: plain\tright\tHaemoglobin 95 g/L → 95 g/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: struck\theld\tPlatelet count 360 x10^9/L → 360  468 10^9/L twoNumbers+pen"
+   ]
+  },
+  {
+   "file": "012.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 4331,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-1803 → TEST-1803",
+    "date of birth\tright\t1982-07-05 → 1982-07-05",
+    "collected\tright\t2026-11-24T14:45 → 2026-11-24T14:45",
+    "result: plain\tright\tNeutrophils 1.6 10^9/L → 1.6 10^9/L",
+    "result: plain\tright\tALP 138 U/L → 138 U/L",
+    "result: comment\theld\tCreatinine Insufficient µmol/L →  umol/L noValue",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tAlbumin 27 g/L → 27 g/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tALT 25 U/L → 25 U/L",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: plain\tright\tGlucose 7.7 mmol/L → 7.7 mmol/L",
+    "result: plain\tright\tHemoglobin 11.1 g/dL → 11.1 g/dL",
+    "result: struck\theld\tSerum sodium 134 mmol/L → 104  174 mmol/L twoNumbers+pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: hand\theld\tPlatelets 174 x10^9/L → 174 10^9/L pen"
+   ]
+  },
+  {
+   "file": "013.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 5899,
+   "notes": [
+    "name\tright\tHugo Mockford → Hugo Mockford",
+    "record number\tright\tTEST-7079 → TEST-7079",
+    "date of birth\tright\t1978-10-08 → 1978-10-08",
+    "collected\tright\t2026-12-27T03:35 → 2026-12-27T03:35",
+    "result: plain\theld\tNa 130 mmol/L → 130 mmol/L pen",
+    "result: plain\tright\tSerum potassium 6.0 mmol/L → 6.0 mmol/L",
+    "result: plain\tright\tRandom glucose 187 mg/dL → 187 mg/dL",
+    "result: plain\theld\tC-reactive protein 45 mg/L → 45 mg/L decimal",
+    "result: plain\tright\tLymphocytes 2.5 x10^9/L → 2.5 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHemoglobin 12.9 g/dL → 12.9 g/dL",
+    "result: hand\theld\tMagnesium 0.87 mmol/L → 0.87 mmol/L pen",
+    "result: plain\tright\tAlbumin 4.2 g/dL → 4.2 g/dL",
+    "result: plain\tright\tTotal bilirubin 17 umol/L → 17 umol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: lessthan\theld\tAlkaline phosphatase <166 U/L → <166 U/L bound"
+   ]
+  },
+  {
+   "file": "014.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 3607,
+   "notes": [
+    "name\tright\tPriya Fakenham → Priya Fakenham",
+    "record number\tright\tTEST-5414 → TEST-5414",
+    "date of birth\tright\t1965-03-24 → 1965-03-24",
+    "collected\tright\t2026-11-24T07:20 → 2026-11-24T07:20",
+    "result: plain\tright\tBilirubin 38 µmol/L → 38 umol/L",
+    "result: plain\tright\tLymphocytes 2.7 x10^9/L → 2.7 10^9/L",
+    "result: plain\tright\tNeutrophils 6.8 x10^9/L → 6.8 10^9/L",
+    "result: nounit\theld\tC-reactive protein 48  → 48 - noUnit",
+    "result: plain\tright\tAlkaline phosphatase 81 U/L → 81 U/L",
+    "result: plain\tright\tHb 7.7 g/dL → 7.7 g/dL",
+    "result: plain\tright\tPotassium 2.6 mmol/L → 2.6 mmol/L",
+    "result: plain\tright\tChloride 96 mmol/L → 96 mmol/L",
+    "result: plain\tright\tGlucose 142 mg/dL → 142 mg/dL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMagnesium 0.57 mmol/L → 0.57 mmol/L",
+    "result: plain\tright\tPlatelets 362 x10^9/L → 362 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tNa 135 mmol/L → 135 mmol/L"
+   ]
+  },
+  {
+   "file": "015.jpg",
+   "layout": "table",
+   "condition": "photo",
+   "ms": 6618,
+   "notes": [
+    "name\tright\tMina Mockford → Mina Mockford",
+    "record number\tright\tTEST-4780 → TEST-4780",
+    "date of birth\tright\t1967-01-02 → 1967-01-02",
+    "collected\tright\t2026-10-09T13:05 → 2026-10-09T13:05",
+    "result: plain\tright\tTotal calcium 2.74 mmol/L → 2.74 mmol/L",
+    "result: plain\tright\tHemoglobin 60 g/L → 60 g/L",
+    "result: plain\tright\tPotassium 4.5 mmol/L → 4.5 mmol/L",
+    "result: plain\tright\tWhite cell count 12.5 10^9/L → 12.5 10^9/L",
+    "result: plain\tright\tSodium 139 mmol/L → 139 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tCRP 58 mg/L → 58 mg/L decimal",
+    "result: plain\tright\tTotal bilirubin 1.1 mg/dL → 1.1 mg/dL",
+    "result: hand\theld\tMagnesium 1.02 mmol/L → 1.02 mmol/L faint+pen",
+    "result: plain\tright\tChloride 106 mmol/L → 106 mmol/L",
+    "result: comment\theld\tAlbumin Insufficient g/dL →  g/dL noValue",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tNeutrophils 4.0 10^9/L → 4.0 10^9/L",
+    "result: plain\tright\tAlkaline phosphatase 117 U/L → 117 U/L",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L"
+   ]
+  },
+  {
+   "file": "016.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 4481,
+   "notes": [
+    "name\tright\tOwen Mockford → Owen Mockford",
+    "record number\tright\tTEST-8813 → TEST-8813",
+    "date of birth\tright\t1983-06-16 → 1983-06-16",
+    "collected\tright\t2026-10-03T12:35 → 2026-10-03T12:35",
+    "result: plain\tright\tTotal calcium 2.04 mmol/L → 2.04 mmol/L",
+    "result: struck\theld\tWhite cell count 5.7 10^9/L → 5.7  7.4 10^9/L twoNumbers+pen",
+    "result: hand\theld\tLactate 2.2 mmol/L → 2.2 mmol/L faint+pen",
+    "result: plain\tright\tSerum creatinine 114 µmol/L → 114 umol/L",
+    "result: plain\tright\tSerum sodium 134 mmol/L → 134 mmol/L",
+    "result: plain\theld\tRandom glucose 177 mg/dL → 177 mg/dL pen",
+    "result: plain\theld\tCRP 196 mg/L → 196 mg/L decimal",
+    "result: plain\tright\tAlbumin 3.2 g/dL → 3.2 g/dL",
+    "result: comment\theld\tLymphocytes Clotted x10^9/L →  10^9/L noValue",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "017.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 3296,
+   "notes": [
+    "name\tright\tPriya Dummett → Priya Dummett",
+    "record number\tright\tTEST-1466 → TEST-1466",
+    "date of birth\tright\t1966-04-09 → 1966-04-09",
+    "collected\tright\t2026-09-15T11:10 → 2026-09-15T11:10",
+    "result: comment\theld\tAlkaline phosphatase Clotted U/L →  U/L noValue",
+    "result: struck\theld\tBicarbonate 18 mmol/L →  mmol/L noValue",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tNeutrophils 2.5 x10^9/L → 2.5 10^9/L",
+    "result: lessthan\theld\tNa <132 mmol/L → <132 mmol/L bound+pen",
+    "result: plain\tright\tALT (SGPT) 117 U/L → 117 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tGlucose 126 mg/dL → 126 mg/dL",
+    "result: plain\tright\tLymphocytes 1.2 x10^9/L → 1.2 10^9/L",
+    "result: plain\theld\tC-reactive protein 127 mg/L → 127 mg/L decimal",
+    "result: plain\theld\tMCV 90 fL → 90 fL pen"
+   ]
+  },
+  {
+   "file": "018.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 3733,
+   "notes": [
+    "name\tright\tHugo Dummett → Hugo Dummett",
+    "record number\tright\tTEST-5412 → TEST-5412",
+    "date of birth\tright\t1949-06-20 → 1949-06-20",
+    "collected\tright\t2026-11-16T00:20 → 2026-11-16T00:20",
+    "result: plain\tright\tLactate 2.7 mmol/L → 2.7 mmol/L",
+    "result: plain\theld\tNeutrophils 2.5 10^9/L → 2.5 - noUnit",
+    "result: plain\theld\tBilirubin 1.3 mg/dL → 1.3 mg/dL pen",
+    "result: plain\theld\tMCV 95 fL → 95 - noValue+noUnit",
+    "result: plain\tright\tChloride 107 mmol/L → 107 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tTotal WBC count 7.9 10^9/L → 7.9 - noValue+noUnit",
+    "result: hand\theld\tALT (SGPT) 119 U/L → 179  7.56 U/L twoNumbers",
+    "result: comment\theld\tSerum sodium Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tPlatelets 470 x10^9/L → 470 10^9/L",
+    "result: plain\theld\tHaemoglobin 90 g/L → 90 - pen+noValue+noUnit",
+    "result: plain\tright\tAlkaline phosphatase 72 U/L → 72 U/L",
+    "result: plain\theld\tCRP 139 mg/L → 139 mg/L decimal+pen"
+   ]
+  },
+  {
+   "file": "019.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 4183,
+   "notes": [
+    "name\tright\tTomas Mockford → Tomas Mockford",
+    "record number\tright\tTEST-7520 → TEST-7520",
+    "date of birth\tright\t1983-06-27 → 1983-06-27",
+    "collected\tright\t2026-09-19T20:20 → 2026-09-19T20:20",
+    "result: nounit\theld\tNeutrophils 12.4  → 12.4 - noUnit",
+    "result: plain\tright\tMCV 93 fL → 93 fL",
+    "result: plain\tright\tWhite cell count 9.1 x10^9/L → 9.1 10^9/L",
+    "result: plain\tright\tTotal calcium 9.2 mg/dL → 9.2 mg/dL",
+    "result: plain\theld\tC-reactive protein 52 mg/L → 52 mg/L decimal",
+    "result: plain\tright\tGlucose 95 mg/dL → 95 mg/dL",
+    "result: plain\tright\tHb 11.8 g/dL → 11.8 g/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tBilirubin 10 µmol/L → 10 umol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT 33 U/L → 33 U/L"
+   ]
+  },
+  {
+   "file": "020.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 5209,
+   "notes": [
+    "name\tright\tPriya Fakenham → Priya Fakenham",
+    "record number\tright\tTEST-1435 → TEST-1435",
+    "date of birth\tright\t1938-01-17 → 1938-01-17",
+    "collected\tright\t2026-12-02T21:10 → 2026-12-02T21:10",
+    "result: plain\tright\tTotal WBC count 6.1 x10^9/L → 6.1 10^9/L",
+    "result: comment\theld\tMagnesium Haemolysed mmol/L →  mmol/L noValue",
+    "result: plain\tright\tNeutrophils 6.9 x10^9/L → 6.9 10^9/L",
+    "result: plain\tright\tSerum creatinine 0.38 mg/dL → 0.38 mg/dL",
+    "result: plain\tright\tLymphocytes 1.7 x10^9/L → 1.7 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: nounit\theld\tChloride 98  → 98 - noUnit",
+    "result: struck\theld\tLactate 2.3 mmol/L → 29  3.0 mmol/L twoNumbers+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum sodium 146 mmol/L → 146 mmol/L",
+    "result: plain\theld\tALT (SGPT) 39 U/L → 39  7.56 U/L twoNumbers",
+    "result: plain\tright\tRandom glucose 83 mg/dL → 83 mg/dL"
+   ]
+  },
+  {
+   "file": "021.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 6435,
+   "notes": [
+    "name\tright\tHugo Testley → Hugo Testley",
+    "record number\tright\tTEST-8127 → TEST-8127",
+    "date of birth\tright\t1954-04-09 → 1954-04-09",
+    "collected\tright\t2026-12-04T23:10 → 2026-12-04T23:10",
+    "result: plain\tright\tALT 55 U/L → 55 U/L",
+    "result: plain\tright\tChloride 103 mmol/L → 103 mmol/L",
+    "result: struck\theld\tPlatelets 408 10^9/L → 400  530 10^9/L twoNumbers+pen",
+    "result: plain\tright\tMCV 83 fL → 83 fL",
+    "result: plain\tright\tWBC 19.1 x10^9/L → 19.1 10^9/L",
+    "result: plain\tright\tMagnesium 0.66 mmol/L → 0.66 mmol/L",
+    "result: plain\theld\tC-reactive protein 22 mg/L → 22 mg/L decimal",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLactate 1.6 mmol/L → 1.6 mmol/L",
+    "result: plain\tright\tRandom glucose 167 mg/dL → 167 mg/dL",
+    "result: nounit\theld\tHb 14.2  → 14.2 - noUnit",
+    "result: plain\tright\tBilirubin 21 µmol/L → 21 umol/L",
+    "result: plain\tright\tAlbumin 3.1 g/dL → 3.1 g/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "022.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 6289,
+   "notes": [
+    "name\tright\tMina Dummett → Mina Dummett",
+    "record number\tright\tTEST-6995 → TEST-6995",
+    "date of birth\tright\t1999-11-10 → 1999-11-10",
+    "collected\tright\t2026-09-22T00:35 → 2026-09-22T00:35",
+    "result: plain\tright\tNeutrophils 5.2 x10^9/L → 5.2 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALT 66 U/L → 66 U/L",
+    "result: plain\tright\tMCV 74 fL → 74 fL",
+    "result: plain\tright\tTotal calcium 9.5 mg/dL → 9.5 mg/dL",
+    "result: plain\tright\tGlucose 4.8 mmol/L → 4.8 mmol/L",
+    "result: plain\tright\tSerum creatinine 0.86 mg/dL → 0.86 mg/dL",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: lessthan\theld\tChloride <98 mmol/L → <98 mmol/L bound",
+    "result: plain\theld\tLactate 1.6 mmol/L → 1.6 - noValue+noUnit",
+    "result: hand\theld\tHb 167 g/L → 167 g/L pen",
+    "result: comment\theld\tPlatelet count Clotted x10^9/L →  10^9/L noValue",
+    "result: plain\theld\tALP 208 U/L → 208 U/L pen"
+   ]
+  },
+  {
+   "file": "023.jpg",
+   "layout": "table",
+   "condition": "poor",
+   "ms": 3583,
+   "notes": [
+    "name\tright\tOwen Dummett → Owen Dummett",
+    "record number\tright\tTEST-6761 → TEST-6761",
+    "date of birth\tright\t1987-11-14 → 1987-11-14",
+    "collected\tright\t2026-09-21T02:45 → 2026-09-21T02:45",
+    "result: plain\tright\tChloride 106 mmol/L → 106 mmol/L",
+    "result: comment\theld\tSerum creatinine Insufficient µmol/L →  umol/L noValue",
+    "result: plain\tright\tALT 49 U/L → 49 U/L",
+    "result: plain\tright\tHb 6.8 g/dL → 6.8 g/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tGlucose 7.1 mmol/L → 7.1 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tCRP 36 mg/L → 36 mg/L decimal",
+    "result: plain\tright\tNeutrophils 3.3 x10^9/L → 3.3 10^9/L",
+    "result: plain\tright\tMCV 87 fL → 87 fL",
+    "result: plain\tright\tALP 44 U/L → 44 U/L",
+    "result: plain\tright\tWBC 10.2 x10^9/L → 10.2 10^9/L",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L"
+   ]
+  },
+  {
+   "file": "024.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3921,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-4405 → TEST-4405",
+    "date of birth\tright\t1980-06-16 → 1980-06-16",
+    "collected\tright\t2026-12-12T16:50 → 2026-12-12T16:50",
+    "result: plain\tright\tWhite cell count 17.6 x10^9/L → 17.6 10^9/L",
+    "result: plain\theld\tC-reactive protein 85 mg/L → 85 mg/L decimal",
+    "result: plain\tright\tBilirubin 26 µmol/L → 26 umol/L",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: comment\theld\tPlatelet count Insufficient 10^9/L →  10^9/L noValue",
+    "result: nounit\theld\tSerum sodium 136  → 136 - noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: struck\theld\tAlkaline phosphatase 12 U/L → 16 U/L pen+noValue",
+    "result: plain\tright\tHb 124 g/L → 124 g/L",
+    "result: plain\tright\tSerum potassium 5.4 mmol/L → 5.4 mmol/L",
+    "result: plain\tright\tGlucose 133 mg/dL → 133 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "025.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 4080,
+   "notes": [
+    "name\tright\tOwen Mockford → Owen Mockford",
+    "record number\tright\tTEST-8619 → TEST-8619",
+    "date of birth\tright\t1997-04-01 → 1997-04-01",
+    "collected\tright\t2026-10-10T10:10 → 2026-10-10T10:10",
+    "result: plain\tright\tNeutrophils 3.4 10^9/L → 3.4 10^9/L",
+    "result: comment\theld\tC-reactive protein Haemolysed mg/L →  mg/L noValue",
+    "result: plain\tright\tBilirubin 1.0 mg/dL → 1.0 mg/dL",
+    "result: plain\tright\tChloride 103 mmol/L → 103 mmol/L",
+    "result: plain\tright\tALT 41 U/L → 41 U/L",
+    "result: plain\tright\tLactate 2.2 mmol/L → 2.2 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 111 U/L → 111 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tPlatelets 174 10^9/L → 174 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: hand\theld\tRandom glucose 138 mg/dL → 138 mg/dL pen",
+    "result: lessthan\theld\tAlbumin <32 g/L → <32 g/L bound",
+    "result: plain\tright\tLymphocytes 2.6 x10^9/L → 2.6 10^9/L",
+    "result: plain\tright\tMagnesium 0.85 mmol/L → 0.85 mmol/L"
+   ]
+  },
+  {
+   "file": "026.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3806,
+   "notes": [
+    "name\tright\tHugo Testley → Hugo Testley",
+    "record number\tright\tTEST-9622 → TEST-9622",
+    "date of birth\tright\t2004-09-12 → 2004-09-12",
+    "collected\tright\t2026-11-22T10:45 → 2026-11-22T10:45",
+    "result: plain\tright\tPlatelets 276 x10^9/L → 276 10^9/L",
+    "result: plain\tright\tAlkaline phosphatase 125 U/L → 125 U/L",
+    "result: plain\tright\tALT 106 U/L → 106 U/L",
+    "result: plain\tright\tLymphocytes 2.7 x10^9/L → 2.7 10^9/L",
+    "result: plain\tright\tAlbumin 4.5 g/dL → 4.5 g/dL",
+    "result: struck\theld\tGlucose 8.7 mmol/L → 8.7  77.3 mmol/L twoNumbers+pen",
+    "result: plain\tright\tNa 139 mmol/L → 139 mmol/L",
+    "result: nounit\theld\tHemoglobin 50  → 50 - noUnit",
+    "result: plain\tright\tMCV 92 fL → 92 fL",
+    "result: hand\theld\tCRP 87 mg/L → 87 mg/L decimal+pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tNeutrophils 6.6 x10^9/L → 6.6 10^9/L",
+    "result: plain\tright\tSerum creatinine 1.01 mg/dL → 1.01 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "027.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3076,
+   "notes": [
+    "name\tright\tKofi Fakenham → Kofi Fakenham",
+    "record number\tright\tTEST-4322 → TEST-4322",
+    "date of birth\tright\t1992-05-07 → 1992-05-07",
+    "collected\tright\t2026-12-06T19:35 → 2026-12-06T19:35",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: plain\theld\tTotal bilirubin 5 umol/L → 5 umol/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLactate 0.9 mmol/L → 0.9 mmol/L",
+    "result: plain\tright\tHaemoglobin 133 g/L → 133 g/L",
+    "result: plain\tright\tSerum creatinine 0.54 mg/dL → 0.54 mg/dL",
+    "result: hand\theld\tCRP 67 mg/L → 67 mg/L decimal+pen",
+    "result: plain\tright\tNeutrophils 6.8 x10^9/L → 6.8 10^9/L",
+    "result: plain\theld\tMCV 73 fL → 73 - noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: comment\theld\tAlbumin Haemolysed g/dL →  g/dL noValue",
+    "result: plain\tright\tK 3.4 mmol/L → 3.4 mmol/L",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L"
+   ]
+  },
+  {
+   "file": "028.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3995,
+   "notes": [
+    "name\tright\tMina Mockford → Mina Mockford",
+    "record number\tright\tTEST-7226 → TEST-7226",
+    "date of birth\tright\t1981-02-15 → 1981-02-15",
+    "collected\tright\t2026-12-08T14:05 → 2026-12-08T14:05",
+    "result: struck\theld\tMagnesium 0.63 mmol/L → 0.63  0.82 mmol/L twoNumbers+pen",
+    "result: plain\tright\tPlatelet count 232 x10^9/L → 232 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tMCV 77 fL → 77 - noUnit",
+    "result: plain\tright\tALT 43 U/L → 43 U/L",
+    "result: plain\tright\tALP 138 U/L → 138 U/L",
+    "result: plain\tright\tLactate 1.3 mmol/L → 1.3 mmol/L",
+    "result: plain\tright\tAlbumin 27 g/L → 27 g/L",
+    "result: plain\tright\tSerum creatinine 1.57 mg/dL → 1.57 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCalcium 2.27 mmol/L → 2.27 mmol/L",
+    "result: plain\tright\tSerum sodium 135 mmol/L → 135 mmol/L",
+    "result: plain\tright\tNeutrophils 13.1 x10^9/L → 13.1 10^9/L"
+   ]
+  },
+  {
+   "file": "029.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3464,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-5994 → TEST-5994",
+    "date of birth\tright\t1973-11-14 → 1973-11-14",
+    "collected\tright\t2026-11-20T13:20 → 2026-11-20T13:20",
+    "result: plain\tright\tMCV 87 fL → 87 fL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tSerum creatinine 1.67 mg/dL → 1.67 mg/dL",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: plain\tright\tSerum sodium 130 mmol/L → 130 mmol/L",
+    "result: plain\tright\tLactate 3.7 mmol/L → 3.7 mmol/L",
+    "result: plain\tright\tHb 150 g/L → 150 g/L",
+    "result: lessthan\theld\tWhite cell count <10.1 x10^9/L → <10.1 10^9/L bound",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tMagnesium 0.89 mmol/L → 0.89 mmol/L",
+    "result: nounit\theld\tTotal bilirubin 29  → 29 - noUnit"
+   ]
+  },
+  {
+   "file": "030.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3762,
+   "notes": [
+    "name\tright\tMina Fakenham → Mina Fakenham",
+    "record number\tright\tTEST-7120 → TEST-7120",
+    "date of birth\tright\t1967-02-04 → 1967-02-04",
+    "collected\tright\t2026-09-04T17:35 → 2026-09-04T17:35",
+    "result: plain\tright\tALP 146 U/L → 146 U/L",
+    "result: plain\tright\tMCV 80 fL → 80 fL",
+    "result: plain\tright\tLymphocytes 4.6 x10^9/L → 4.6 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCalcium 2.21 mmol/L → 2.21 mmol/L",
+    "result: plain\tright\tMagnesium 0.96 mmol/L → 0.96 mmol/L",
+    "result: plain\tright\tPotassium 6.0 mmol/L → 6.0 mmol/L",
+    "result: plain\tright\tGlucose 129 mg/dL → 129 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tTotal WBC count 6.5 x10^9/L → 6.5 10^9/L",
+    "result: plain\tright\tLactate 2.0 mmol/L → 2.0 mmol/L",
+    "result: hand\theld\tChloride 103 mmol/L → 103 mmol/L pen",
+    "result: struck\theld\tPlatelet count 171 10^9/L → 171  222 10^9/L twoNumbers+pen"
+   ]
+  },
+  {
+   "file": "031.jpg",
+   "layout": "flagfirst",
+   "condition": "clean",
+   "ms": 3695,
+   "notes": [
+    "name\tright\tPriya Dummett → Priya Dummett",
+    "record number\tright\tTEST-2056 → TEST-2056",
+    "date of birth\tright\t1993-03-15 → 1993-03-15",
+    "collected\tright\t2026-10-03T23:35 → 2026-10-03T23:35",
+    "result: nounit\theld\tMCV 87  → 87 - noUnit",
+    "result: plain\tright\tTotal WBC count 15.8 10^9/L → 15.8 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tNeutrophils 10.8 10^9/L → 10.8 10^9/L",
+    "result: plain\tright\tMagnesium 0.81 mmol/L → 0.81 mmol/L",
+    "result: plain\tright\tChloride 96 mmol/L → 96 mmol/L",
+    "result: plain\tright\tTotal calcium 2.08 mmol/L → 2.08 mmol/L",
+    "result: lessthan\theld\tRandom glucose <165 mg/dL → <165 mg/dL bound",
+    "result: hand\theld\tLactate 2.4 mmol/L → 2.4 mmol/L pen",
+    "result: plain\theld\tCRP 144 mg/L → 144 mg/L decimal",
+    "result: plain\tright\tLymphocytes 1.0 10^9/L → 1.0 10^9/L",
+    "result: plain\tright\tCreatinine 2.37 mg/dL → 2.37 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "032.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3274,
+   "notes": [
+    "name\tright\tPriya Dummett → Priya Dummett",
+    "record number\tright\tTEST-9593 → TEST-9593",
+    "date of birth\tright\t1940-02-01 → 1940-02-01",
+    "collected\tright\t2026-10-07T12:45 → 2026-10-07T12:45",
+    "result: nounit\theld\tAlbumin 33  → 33 - noUnit",
+    "result: plain\tright\tALP 161 U/L → 161 U/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal",
+    "result: plain\tright\tPlatelet count 134 10^9/L → 134 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHb 11.2 g/dL → 11.2 g/dL",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L",
+    "result: plain\tright\tSerum creatinine 133 umol/L → 133 umol/L",
+    "result: plain\tright\tLymphocytes 2.2 10^9/L → 2.2 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum potassium 4.8 mmol/L → 4.8 mmol/L",
+    "result: plain\tright\tWBC 8.2 10^9/L → 8.2 10^9/L",
+    "result: plain\tright\tGlucose 128 mg/dL → 128 mg/dL"
+   ]
+  },
+  {
+   "file": "033.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3869,
+   "notes": [
+    "name\tright\tTomas Testley → Tomas Testley",
+    "record number\tright\tTEST-9957 → TEST-9957",
+    "date of birth\tright\t1964-02-20 → 1964-02-20",
+    "collected\tright\t2026-09-17T20:10 → 2026-09-17T20:10",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tRandom glucose 10.3 mmol/L → 10.3 mmol/L",
+    "result: plain\theld\tALT 9 U/L → 9 U/L faint+pen",
+    "result: lessthan\theld\tSodium <144 mmol/L → <144 mmol/L bound",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\theld\tTotal bilirubin 0.0 mg/dL → 0.0 mg/dL range",
+    "result: plain\tright\tWhite cell count 9.0 10^9/L → 9.0 10^9/L",
+    "result: plain\tright\tK 4.3 mmol/L → 4.3 mmol/L",
+    "result: plain\tright\tNeutrophils 4.1 x10^9/L → 4.1 10^9/L",
+    "result: plain\tright\tPlatelets 314 10^9/L → 314 10^9/L",
+    "result: plain\tright\tMCV 96 fL → 96 fL"
+   ]
+  },
+  {
+   "file": "034.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3033,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-2205 → TEST-2205",
+    "date of birth\tright\t1967-03-06 → 1967-03-06",
+    "collected\tright\t2026-12-12T12:10 → 2026-12-12T12:10",
+    "result: plain\tright\tMCV 93 fL → 93 fL",
+    "result: plain\tright\tLymphocytes 0.3 10^9/L → 0.3 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: struck\theld\tTotal bilirubin 10 µmol/L → 13 umol/L pen",
+    "result: plain\tright\tChloride 114 mmol/L → 114 mmol/L",
+    "result: lessthan\theld\tHemoglobin <16.0 g/dL → <16.0 g/dL bound",
+    "result: plain\tright\tLactate 2.7 mmol/L → 2.7 mmol/L",
+    "result: nounit\theld\tSodium 145  → 145 - noUnit",
+    "result: plain\tright\tTotal WBC count 9.9 10^9/L → 9.9 10^9/L",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "035.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3974,
+   "notes": [
+    "name\tright\tKofi Mockford → Kofi Mockford",
+    "record number\tright\tTEST-3888 → TEST-3888",
+    "date of birth\tright\t1965-10-14 → 1965-10-14",
+    "collected\tright\t2026-12-11T20:05 → 2026-12-11T20:05",
+    "result: plain\tright\tNeutrophils 5.3 x10^9/L → 5.3 10^9/L",
+    "result: plain\tright\tHb 177 g/L → 177 g/L",
+    "result: plain\tright\tLactate 1.1 mmol/L → 1.1 mmol/L",
+    "result: lessthan\theld\tAlbumin <23 g/L → <23 g/L bound",
+    "result: plain\tright\tBilirubin 34 µmol/L → 34 umol/L",
+    "result: plain\theld\tC-reactive protein 24 mg/L → 24 mg/L decimal",
+    "result: plain\tright\tMagnesium 0.86 mmol/L → 0.86 mmol/L",
+    "result: plain\tright\tSerum sodium 140 mmol/L → 140 mmol/L",
+    "result: plain\tright\tGlucose 12.4 mmol/L → 12.4 mmol/L",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L",
+    "result: plain\tright\tCalcium 2.53 mmol/L → 2.53 mmol/L",
+    "result: plain\tright\tMCV 90 fL → 90 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tWhite cell count 18.6 10^9/L → 18.6 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "036.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 4052,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-9826 → TEST-9826",
+    "date of birth\tright\t1961-01-16 → 1961-01-16",
+    "collected\tright\t2026-10-24T12:10 → 2026-10-24T12:10",
+    "result: plain\tright\tCreatinine 1.15 mg/dL → 1.15 mg/dL",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tCalcium 2.76 mmol/L → 2.76 mmol/L",
+    "result: plain\tright\tALT (SGPT) 25 U/L → 25 U/L",
+    "result: plain\tright\tPotassium 4.9 mmol/L → 4.9 mmol/L",
+    "result: struck\theld\tMagnesium 0.75 mmol/L → 0.75  0.98 mmol/L twoNumbers+pen",
+    "result: plain\tright\tPlatelet count 380 10^9/L → 380 10^9/L",
+    "result: plain\tright\tHaemoglobin 92 g/L → 92 g/L",
+    "result: plain\theld\tCRP 107 mg/L → 107 mg/L decimal",
+    "result: plain\tright\tSerum sodium 140 mmol/L → 140 mmol/L",
+    "result: hand\theld\tChloride 97 mmol/L → 97 mmol/L pen",
+    "result: plain\tright\tTotal bilirubin 1.0 mg/dL → 1.0 mg/dL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "037.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 5339,
+   "notes": [
+    "name\tright\tTomas Dummett → Tomas Dummett",
+    "record number\tright\tTEST-1864 → TEST-1864",
+    "date of birth\tright\t1978-09-01 → 1978-09-01",
+    "collected\tright\t2026-09-15T03:05 → 2026-09-15T03:05",
+    "result: plain\tright\tTotal bilirubin 29 µmol/L → 29 umol/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: nounit\theld\tALT 56  → 56 - noUnit",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: plain\tright\tLymphocytes 2.5 10^9/L → 2.5 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tNa 133 mmol/L → 133 mmol/L",
+    "result: plain\tright\tNeutrophils 5.7 x10^9/L → 5.7 10^9/L",
+    "result: plain\tright\tSerum potassium 3.4 mmol/L → 3.4 mmol/L",
+    "result: comment\theld\tGlucose Clotted mmol/L →  mmol/L noValue"
+   ]
+  },
+  {
+   "file": "038.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3788,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-2182 → TEST-2182",
+    "date of birth\tright\t1939-05-20 → 1939-05-20",
+    "collected\tright\t2026-11-15T12:45 → 2026-11-15T12:45",
+    "result: plain\tright\tPlatelet count 174 10^9/L → 174 10^9/L",
+    "result: plain\tright\tWhite cell count 11.4 10^9/L → 11.4 10^9/L",
+    "result: plain\tright\tBicarbonate 14 mmol/L → 14 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCreatinine 0.21 mg/dL → 0.21 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tAlbumin 3.8 g/dL → 3.8 g/dL",
+    "result: plain\tright\tCalcium 8.0 mg/dL → 8.0 mg/dL",
+    "result: lessthan\theld\tBilirubin <8 umol/L → <8 umol/L bound",
+    "result: plain\tright\tHb 82 g/L → 82 g/L",
+    "result: plain\tright\tLactate 1.6 mmol/L → 1.6 mmol/L",
+    "result: plain\tright\tLymphocytes 1.9 10^9/L → 1.9 10^9/L",
+    "result: plain\tright\tSerum sodium 145 mmol/L → 145 mmol/L",
+    "result: nounit\theld\tSerum potassium 4.9  → 4.9 - noUnit",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L"
+   ]
+  },
+  {
+   "file": "039.jpg",
+   "layout": "flagfirst",
+   "condition": "photo",
+   "ms": 3719,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-6184 → TEST-6184",
+    "date of birth\tright\t1939-01-05 → 1939-01-05",
+    "collected\tright\t2026-12-23T10:10 → 2026-12-23T10:10",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCreatinine 86 umol/L → 86 umol/L",
+    "result: plain\tright\tWBC 13.0 x10^9/L → 13.0 10^9/L",
+    "result: plain\tright\tLactate 1.3 mmol/L → 1.3 mmol/L",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: plain\tright\tLymphocytes 2.6 10^9/L → 2.6 10^9/L",
+    "result: nounit\theld\tMCV 65  → 65 - noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALP 16 U/L → 16 U/L",
+    "result: comment\theld\tPlatelet count Clotted 10^9/L →  10^9/L noValue",
+    "result: struck\theld\tNeutrophils 15.2 x10^9/L → 15.2  19.8 10^9/L twoNumbers+pen",
+    "result: plain\tright\tTotal bilirubin 1.0 mg/dL → 1.0 mg/dL",
+    "result: plain\tright\tChloride 109 mmol/L → 109 mmol/L"
+   ]
+  },
+  {
+   "file": "040.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 5572,
+   "notes": [
+    "name\tright\tMina Testley → Mina Testley",
+    "record number\tright\tTEST-3740 → TEST-3740",
+    "date of birth\tright\t1955-04-23 → 1955-04-23",
+    "collected\tright\t2026-10-24T21:05 → 2026-10-24T21:05",
+    "result: plain\tright\tBilirubin 15 umol/L → 15 umol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tPlatelet count 272 10^9/L → 272 10^9/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 2.1 x10^9/L → 2.1 10^9/L",
+    "result: plain\tright\tChloride 112 mmol/L → 112 mmol/L",
+    "result: lessthan\theld\tTotal calcium <2.48 mmol/L → <2.48 mmol/L bound+pen",
+    "result: plain\theld\tC-reactive protein 52 mg/L → 52 mg/L decimal",
+    "result: plain\theld\tRandom glucose 137 mg/dL → 137 mg/dL pen",
+    "result: plain\theld\tSerum potassium 3.0 mmol/L → 3.0 mmol/L pen",
+    "result: plain\tright\tALP 140 U/L → 140 U/L"
+   ]
+  },
+  {
+   "file": "041.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 6306,
+   "notes": [
+    "name\tright\tHugo Testley → Hugo Testley",
+    "record number\tright\tTEST-6604 → TEST-6604",
+    "date of birth\tright\t1957-06-09 → 1957-06-09",
+    "collected\tright\t2026-09-27T19:45 → 2026-09-27T19:45",
+    "result: plain\tright\tSerum creatinine 164 µmol/L → 164 umol/L",
+    "result: plain\theld\tAlbumin 2.7 g/dL → 2.7 g/dL pen",
+    "result: plain\tright\tMagnesium 0.36 mmol/L → 0.36 mmol/L",
+    "result: struck\theld\tNeutrophils 5.7 10^9/L → 7.4 10^9/L pen+noValue",
+    "result: lessthan\theld\tALT (SGPT) <75 U/L → <75 U/L bound",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 96 U/L → 96 U/L",
+    "result: plain\theld\tTotal bilirubin 32 µmol/L → 32 umol/L pen",
+    "result: nounit\theld\tK 3.0  → 3.0 - pen+noUnit",
+    "result: plain\tright\tHemoglobin 12.2 g/dL → 12.2 g/dL",
+    "result: plain\theld\tC-reactive protein 107 mg/L → 107 mg/L decimal",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tPlatelets 121 10^9/L → 121 10^9/L",
+    "result: plain\theld\tChloride 98 mmol/L → 98 mmol/L pen"
+   ]
+  },
+  {
+   "file": "042.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 6268,
+   "notes": [
+    "name\tright\tLena Fakenham → Lena Fakenham",
+    "record number\tright\tTEST-8150 → TEST-8150",
+    "date of birth\tright\t1980-05-21 → 1980-05-21",
+    "collected\tright\t2026-09-16T00:35 → 2026-09-16T00:35",
+    "result: plain\tright\tMagnesium 1.17 mmol/L → 1.17 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tAlbumin 3.9 g/dL → 3.9 g/dL pen",
+    "result: plain\tright\tAlkaline phosphatase 42 U/L → 42 U/L",
+    "result: plain\theld\tCreatinine 1.87 mg/dL → 1.87 mg/dL pen",
+    "result: comment\theld\tMCV Clotted fL →  fL noValue",
+    "result: plain\theld\tNeutrophils 10.9 x10^9/L → 10.9 10^9/L pen",
+    "result: plain\tright\tLymphocytes 0.9 x10^9/L → 0.9 10^9/L",
+    "result: nounit\theld\tSerum sodium 137  → 137 - noUnit",
+    "result: plain\tright\tTotal bilirubin 24 umol/L → 24 umol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tRandom glucose 2.7 mmol/L → 2.7 mmol/L",
+    "result: plain\theld\tALT (SGPT) 71 U/L → 71 - noValue+noUnit",
+    "result: plain\tright\tBicarbonate 30 mmol/L → 30 mmol/L",
+    "result: struck\theld\tCalcium 2.08 mmol/L → 2.08  270 mmol/L twoNumbers+pen"
+   ]
+  },
+  {
+   "file": "043.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 6918,
+   "notes": [
+    "name\tright\tAsha Fakenham → Asha Fakenham",
+    "record number\tright\tTEST-6848 → TEST-6848",
+    "date of birth\tright\t1992-04-13 → 1992-04-13",
+    "collected\tright\t2026-09-19T11:50 → 2026-09-19T11:50",
+    "result: hand\theld\tBicarbonate 21 mmol/L → 21 mmol/L pen",
+    "result: plain\tright\tLymphocytes 2.4 x10^9/L → 2.4 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tLactate 2.3 mmol/L → 2.3 mmol/L",
+    "result: plain\tright\tMCV 77 fL → 77 fL",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L",
+    "result: plain\theld\tCRP 62 mg/L → 62 mg/L decimal",
+    "result: plain\tright\tTotal calcium 2.12 mmol/L → 2.12 mmol/L",
+    "result: lessthan\theld\tHaemoglobin <7.2 g/dL → <7.2 g/dL bound",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBilirubin 2.3 mg/dL → 2.3 mg/dL"
+   ]
+  },
+  {
+   "file": "044.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 4478,
+   "notes": [
+    "name\tright\tAsha Fakenham → Asha Fakenham",
+    "record number\tright\tTEST-7328 → TEST-7328",
+    "date of birth\tright\t1954-09-09 → 1954-09-09",
+    "collected\tright\t2026-12-03T23:10 → 2026-12-03T23:10",
+    "result: plain\tright\tCreatinine 127 umol/L → 127 umol/L",
+    "result: plain\tright\tPotassium 4.3 mmol/L → 4.3 mmol/L",
+    "result: plain\theld\tPlatelets 134 x10^9/L → 134 - noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tWBC 4.3 10^9/L → 4.3 10^9/L",
+    "result: plain\tright\tCalcium 2.33 mmol/L → 2.33 mmol/L",
+    "result: plain\tright\tHaemoglobin 62 g/L → 62 g/L",
+    "result: plain\tright\tLactate 2.0 mmol/L → 2.0 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: hand\theld\tSerum sodium 136 mmol/L → 136 mmol/L pen",
+    "result: plain\tright\tLymphocytes 2.8 10^9/L → 2.8 10^9/L",
+    "result: comment\theld\tALP Haemolysed U/L →  U/L noValue",
+    "result: nounit\theld\tTotal bilirubin 0.7  → 0.7 - noUnit",
+    "result: plain\tright\tAlbumin 34 g/L → 34 g/L"
+   ]
+  },
+  {
+   "file": "045.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 3680,
+   "notes": [
+    "name\tright\tTomas Mockford → Tomas Mockford",
+    "record number\tright\tTEST-7650 → TEST-7650",
+    "date of birth\tright\t1969-08-20 → 1969-08-20",
+    "collected\tright\t2026-12-12T16:10 → 2026-12-12T16:10",
+    "result: plain\theld\tCRP 65 mg/L → 65 mg/L decimal",
+    "result: plain\tright\tLactate 3.2 mmol/L → 3.2 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tALT 36 U/L → 36 U/L",
+    "result: lessthan\theld\tAlkaline phosphatase <140 U/L → <140 U/L bound",
+    "result: plain\tright\tChloride 94 mmol/L → 94 mmol/L",
+    "result: comment\theld\tCalcium Haemolysed mmol/L →  mmol/L noValue",
+    "result: plain\tright\tAlbumin 32 g/L → 32 g/L",
+    "result: plain\tright\tSodium 134 mmol/L → 134 mmol/L",
+    "result: plain\tright\tCreatinine 127 umol/L → 127 umol/L"
+   ]
+  },
+  {
+   "file": "046.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 5847,
+   "notes": [
+    "name\tright\tMina Testley → Mina Testley",
+    "record number\tright\tTEST-1454 → TEST-1454",
+    "date of birth\tright\t1943-07-20 → 1943-07-20",
+    "collected\tright\t2026-10-16T23:45 → 2026-10-16T23:45",
+    "result: plain\tright\tNeutrophils 0.6 x10^9/L → 0.6 10^9/L",
+    "result: plain\theld\tCRP 86 mg/L → 86 mg/L decimal+pen",
+    "result: plain\tright\tCalcium 2.12 mmol/L → 2.12 mmol/L",
+    "result: plain\tright\tTotal bilirubin 23 µmol/L → 23 umol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tSerum sodium 129 mmol/L → 129 mmol/L",
+    "result: struck\theld\tRandom glucose 8.4 mmol/L → 10.9 mmol/L pen+noValue",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: plain\tright\tPotassium 4.4 mmol/L → 4.4 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMagnesium 0.72 mmol/L → 0.72 mmol/L",
+    "result: nounit\theld\tSerum creatinine 2.40  → 2.40 - pen+noUnit",
+    "result: hand\theld\tALT 91 U/L → 91 U/L pen"
+   ]
+  },
+  {
+   "file": "047.jpg",
+   "layout": "flagfirst",
+   "condition": "poor",
+   "ms": 4339,
+   "notes": [
+    "name\tright\tOwen Mockford → Owen Mockford",
+    "record number\tright\tTEST-3444 → TEST-3444",
+    "date of birth\tright\t2001-04-12 → 2001-04-12",
+    "collected\tright\t2026-10-10T22:10 → 2026-10-10T22:10",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: plain\theld\tAlkaline phosphatase 67 U/L → 67 U/L pen",
+    "result: plain\tright\tLymphocytes 2.3 10^9/L → 2.3 10^9/L",
+    "result: comment\theld\tMagnesium Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tNeutrophils 10.3 x10^9/L → 10.3 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tMCV 83 fL → 83 fL",
+    "result: plain\theld\tChloride 106 mmol/L → 106 mmol/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCreatinine 1.32 mg/dL → 1.32 mg/dL",
+    "result: plain\tright\tLactate 1.3 mmol/L → 1.3 mmol/L",
+    "result: plain\tright\tPotassium 3.2 mmol/L → 3.2 mmol/L",
+    "result: plain\tright\tBilirubin 1.2 mg/dL → 1.2 mg/dL",
+    "result: plain\tright\tGlucose 117 mg/dL → 117 mg/dL",
+    "result: plain\theld\tC-reactive protein 53 mg/L → 53 mg/L decimal"
+   ]
+  },
+  {
+   "file": "048.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 3412,
+   "notes": [
+    "name\tright\tLena Dummett → Lena Dummett",
+    "record number\tright\tTEST-3069 → TEST-3069",
+    "date of birth\tright\t1941-06-12 → 1941-06-12",
+    "collected\tright\t2026-09-17T03:05 → 2026-09-17T03:05",
+    "result: hand\theld\tMagnesium 0.56 mmol/L → 0.56 mmol/L pen",
+    "result: plain\theld\tC-reactive protein 31 mg/L → 31 mg/L decimal",
+    "result: plain\tright\tLymphocytes 1.8 10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tNeutrophils 1.6 x10^9/L → 1.6 10^9/L",
+    "result: plain\tright\tTotal calcium 2.17 mmol/L → 2.17 mmol/L",
+    "result: nounit\theld\tAlbumin 2.7  → 2.7 - noUnit",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tMCV 84 fL → 84 fL pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLactate 0.7 mmol/L → 0.7 mmol/L",
+    "result: plain\tright\tRandom glucose 9.0 mmol/L → 9.0 mmol/L",
+    "result: plain\theld\tK 3.6 mmol/L → 3.6 mmol/L pen"
+   ]
+  },
+  {
+   "file": "049.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 4307,
+   "notes": [
+    "name\tright\tLena Testley → Lena Testley",
+    "record number\tright\tTEST-1218 → TEST-1218",
+    "date of birth\tright\t1968-03-06 → 1968-03-06",
+    "collected\tright\t2026-12-03T04:05 → 2026-12-03T04:05",
+    "result: struck\theld\tPlatelets 270 10^9/L → 270  351 10^9/L twoNumbers",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 45 g/L → 45 g/L",
+    "result: plain\tright\tMagnesium 1.08 mmol/L → 1.08 mmol/L",
+    "result: plain\theld\tNeutrophils 3.7 10^9/L → 3.7 10^9/L pen",
+    "result: plain\tright\tBilirubin 0.4 mg/dL → 0.4 mg/dL",
+    "result: plain\tright\tSerum creatinine 188 µmol/L → 188 umol/L",
+    "result: plain\tright\tALT 11 U/L → 11 U/L",
+    "result: plain\tright\tLymphocytes 1.3 10^9/L → 1.3 10^9/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tWhite cell count 10.2 10^9/L → 10.2 10^9/L"
+   ]
+  },
+  {
+   "file": "050.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 3868,
+   "notes": [
+    "name\tright\tPriya Fakenham → Priya Fakenham",
+    "record number\tright\tTEST-4397 → TEST-4397",
+    "date of birth\tright\t1974-10-14 → 1974-10-14",
+    "collected\tright\t2026-11-17T15:20 → 2026-11-17T15:20",
+    "result: plain\tright\tBilirubin 1.6 mg/dL → 1.6 mg/dL",
+    "result: plain\tright\tMagnesium 0.71 mmol/L → 0.71 mmol/L",
+    "result: hand\theld\tChloride 98 mmol/L → 98 mmol/L pen",
+    "result: plain\tright\tLymphocytes 3.6 x10^9/L → 3.6 10^9/L",
+    "result: lessthan\theld\tHemoglobin <13.5 g/dL → <13.5 g/dL bound",
+    "result: comment\theld\tWhite cell count Insufficient x10^9/L →  10^9/L noValue",
+    "result: plain\tright\tRandom glucose 10.4 mmol/L → 10.4 mmol/L",
+    "result: plain\tright\tPlatelet count 205 10^9/L → 205 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT 52 U/L → 52 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNa 139 mmol/L → 139 mmol/L"
+   ]
+  },
+  {
+   "file": "051.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 4146,
+   "notes": [
+    "name\tright\tHugo Dummett → Hugo Dummett",
+    "record number\tright\tTEST-5161 → TEST-5161",
+    "date of birth\tright\t1972-08-12 → 1972-08-12",
+    "collected\tright\t2026-10-05T17:20 → 2026-10-05T17:20",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tCRP 36 mg/L → 36 mg/L decimal",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALP 95 U/L → 95 U/L",
+    "result: plain\tright\tPlatelets 276 x10^9/L → 276 10^9/L",
+    "result: plain\tright\tLymphocytes 2.1 10^9/L → 2.1 10^9/L",
+    "result: struck\theld\tWhite cell count 2.8 x10^9/L → 2.8  3.6 10^9/L twoNumbers+pen",
+    "result: plain\tright\tRandom glucose 9.4 mmol/L → 9.4 mmol/L",
+    "result: nounit\theld\tBilirubin 1.3  → 1.3 - noUnit",
+    "result: plain\tright\tALT (SGPT) 40 U/L → 40 U/L",
+    "result: plain\tright\tNa 140 mmol/L → 140 mmol/L",
+    "result: lessthan\theld\tSerum creatinine <109 umol/L → <109 umol/L bound"
+   ]
+  },
+  {
+   "file": "052.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 4024,
+   "notes": [
+    "name\tright\tLena Testley → Lena Testley",
+    "record number\tright\tTEST-5984 → TEST-5984",
+    "date of birth\tright\t1961-02-08 → 1961-02-08",
+    "collected\tright\t2026-10-21T14:10 → 2026-10-21T14:10",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tNa 148 mmol/L → 148 mmol/L",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: plain\tright\tCalcium 8.9 mg/dL → 8.9 mg/dL",
+    "result: lessthan\theld\tBicarbonate <21 mmol/L → <21 mmol/L bound",
+    "result: plain\tright\tLymphocytes 3.8 10^9/L → 3.8 10^9/L",
+    "result: struck\theld\tGlucose 5.3 mmol/L → 5.3  6.9 mmol/L twoNumbers",
+    "result: plain\tright\tALT (SGPT) 54 U/L → 54 U/L",
+    "result: plain\tright\tAlbumin 37 g/L → 37 g/L",
+    "result: plain\tright\tPlatelets 202 10^9/L → 202 10^9/L",
+    "result: plain\tright\tHemoglobin 126 g/L → 126 g/L",
+    "result: plain\tright\tLactate 1.9 mmol/L → 1.9 mmol/L",
+    "result: plain\theld\tMCV 87 fL → 87 - noUnit+flag",
+    "result: plain\theld\tCreatinine 147 umol/L → 147 - noValue+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "053.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 3405,
+   "notes": [
+    "name\tright\tLena Dummett → Lena Dummett",
+    "record number\tright\tTEST-3559 → TEST-3559",
+    "date of birth\tright\t1984-08-21 → 1984-08-21",
+    "collected\tright\t2026-12-14T01:45 → 2026-12-14T01:45",
+    "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
+    "result: struck\theld\tC-reactive protein 21 mg/L → 21  27 mg/L twoNumbers+pen",
+    "result: plain\theld\tWhite cell count 15.3 10^9/L → 15.3 10^9/L pen",
+    "result: plain\tright\tMagnesium 0.70 mmol/L → 0.70 mmol/L",
+    "result: comment\theld\tHemoglobin Clotted g/L →  g/L noValue",
+    "result: plain\theld\tBilirubin 3.4 mg/dL → 3.4 mg/dL pen",
+    "result: hand\theld\tLactate 3.4 mmol/L → 3.4 mmol/L pen",
+    "result: plain\tright\tALT 76 U/L → 76 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "054.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 4058,
+   "notes": [
+    "name\tright\tHugo Mockford → Hugo Mockford",
+    "record number\tright\tTEST-5497 → TEST-5497",
+    "date of birth\tright\t1955-01-18 → 1955-01-18",
+    "collected\tright\t2026-11-17T00:35 → 2026-11-17T00:35",
+    "result: plain\theld\tAlbumin 33 g/L → 33 g/L pen",
+    "result: plain\tright\tPlatelets 210 x10^9/L → 210 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHemoglobin 120 g/L → 120 g/L",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tCalcium 2.63 mmol/L → 2.63 mmol/L",
+    "result: plain\theld\tChloride 99 mmol/L → 99 mmol/L pen",
+    "result: plain\tright\tAlkaline phosphatase 53 U/L → 53 U/L",
+    "result: plain\tright\tMagnesium 0.81 mmol/L → 0.81 mmol/L",
+    "result: plain\tright\tK 5.1 mmol/L → 5.1 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.40 mg/dL → 1.40 mg/dL",
+    "result: plain\tright\tBilirubin 29 umol/L → 29 umol/L",
+    "result: lessthan\theld\tWBC <10.7 10^9/L → <10.7 10^9/L bound",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "055.jpg",
+   "layout": "inline",
+   "condition": "clean",
+   "ms": 4733,
+   "notes": [
+    "name\tright\tTomas Dummett → Tomas Dummett",
+    "record number\tright\tTEST-9480 → TEST-9480",
+    "date of birth\tright\t1999-03-10 → 1999-03-10",
+    "collected\tright\t2026-11-06T13:45 → 2026-11-06T13:45",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHb 106 g/L → 106 g/L",
+    "result: plain\tright\tAlbumin 3.5 g/dL → 3.5 g/dL",
+    "result: plain\tright\tCalcium 2.79 mmol/L → 2.79 mmol/L",
+    "result: plain\tright\tLymphocytes 1.1 10^9/L → 1.1 10^9/L",
+    "result: struck\theld\tPlatelet count 214 x10^9/L → 214  278 10^9/L twoNumbers+pen",
+    "result: plain\tright\tALT (SGPT) 65 U/L → 65 U/L",
+    "result: comment\theld\tBicarbonate Clotted mmol/L →  mmol/L noValue",
+    "result: plain\theld\tSerum potassium 3.3 mmol/L → 3.3 mmol/L pen",
+    "result: plain\tright\tMagnesium 0.90 mmol/L → 0.90 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum creatinine 28 µmol/L → 28 umol/L",
+    "result: plain\tright\tNeutrophils 7.1 x10^9/L → 7.1 10^9/L",
+    "result: plain\tright\tSerum sodium 142 mmol/L → 142 mmol/L",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L"
+   ]
+  },
+  {
+   "file": "056.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 3072,
+   "notes": [
+    "name\tright\tHugo Fakenham → Hugo Fakenham",
+    "record number\tright\tTEST-3492 → TEST-3492",
+    "date of birth\tright\t1965-12-21 → 1965-12-21",
+    "collected\tright\t2026-12-25T15:20 → 2026-12-25T15:20",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tMCV 99 fL → 99 fL",
+    "result: plain\tright\tWhite cell count 9.3 10^9/L → 9.3 10^9/L",
+    "result: nounit\theld\tSerum sodium 133  → 133 - noUnit",
+    "result: plain\tright\tAlbumin 22 g/L → 22 g/L",
+    "result: plain\tright\tCalcium 2.53 mmol/L → 2.53 mmol/L",
+    "result: plain\theld\tCRP 57 mg/L → 57 mg/L decimal",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tGlucose 8.2 mmol/L → 8.2 mmol/L",
+    "result: struck\theld\tALT (SGPT) 64 U/L → 64  83 U/L twoNumbers+pen",
+    "result: plain\tright\tChloride 113 mmol/L → 113 mmol/L"
+   ]
+  },
+  {
+   "file": "057.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 3692,
+   "notes": [
+    "name\tright\tAsha Mockford → Asha Mockford",
+    "record number\tright\tTEST-6745 → TEST-6745",
+    "date of birth\tright\t1948-02-08 → 1948-02-08",
+    "collected\tright\t2026-10-03T13:20 → 2026-10-03T13:20",
+    "result: plain\tright\tLymphocytes 2.7 x10^9/L → 2.7 10^9/L",
+    "result: plain\theld\tC-reactive protein 93 mg/L → 93 mg/L decimal+pen",
+    "result: plain\tright\tNeutrophils 9.6 10^9/L → 9.6 10^9/L",
+    "result: plain\tright\tALT 65 U/L → 65 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: struck\theld\tPlatelet count 390 x10^9/L → 390  507 10^9/L twoNumbers",
+    "result: plain\tright\tMCV 95 fL → 95 fL",
+    "result: plain\tright\tAlbumin 27 g/L → 27 g/L",
+    "result: nounit\theld\tBilirubin 0.5  → 0.5 - noUnit",
+    "result: plain\tright\tAlkaline phosphatase 148 U/L → 148 U/L",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "058.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 4232,
+   "notes": [
+    "name\tright\tMina Testley → Mina Testley",
+    "record number\tright\tTEST-8091 → TEST-8091",
+    "date of birth\tright\t1975-05-17 → 1975-05-17",
+    "collected\tright\t2026-10-05T06:20 → 2026-10-05T06:20",
+    "result: struck\theld\tCRP 60 mg/L → 50  78 mg/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCalcium 9.7 mg/dL → 9.7 mg/dL",
+    "result: plain\tright\tLymphocytes 3.5 x10^9/L → 3.5 10^9/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tGlucose 108 mg/dL → 108 mg/dL",
+    "result: plain\tright\tNeutrophils 8.2 10^9/L → 8.2 10^9/L",
+    "result: plain\tright\tALP 125 U/L → 125 U/L",
+    "result: plain\tright\tCreatinine 134 umol/L → 134 umol/L",
+    "result: plain\tright\tK 4.8 mmol/L → 4.8 mmol/L"
+   ]
+  },
+  {
+   "file": "059.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 4874,
+   "notes": [
+    "name\tright\tAsha Testley → Asha Testley",
+    "record number\tright\tTEST-7841 → TEST-7841",
+    "date of birth\tright\t1986-08-16 → 1986-08-16",
+    "collected\tright\t2026-09-12T03:50 → 2026-09-12T03:50",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: comment\theld\tSerum creatinine Clotted umol/L →  umol/L noValue",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALP 106 U/L → 106 U/L",
+    "result: plain\tright\tPotassium 3.4 mmol/L → 3.4 mmol/L",
+    "result: plain\tright\tLymphocytes 1.3 10^9/L → 1.3 10^9/L",
+    "result: plain\tright\tTotal bilirubin 1.6 mg/dL → 1.6 mg/dL",
+    "result: plain\tright\tSodium 129 mmol/L → 129 mmol/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tTotal calcium 9.4 mg/dL → 9.4 mg/dL"
+   ]
+  },
+  {
+   "file": "060.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 4406,
+   "notes": [
+    "name\tright\tTomas Testley → Tomas Testley",
+    "record number\tright\tTEST-3310 → TEST-3310",
+    "date of birth\tright\t1984-11-12 → 1984-11-12",
+    "collected\tright\t2026-10-16T05:50 → 2026-10-16T05:50",
+    "result: plain\tright\tMagnesium 0.91 mmol/L → 0.91 mmol/L",
+    "result: plain\tright\tMCV 104 fL → 104 fL",
+    "result: plain\tright\tAlbumin 33 g/L → 33 g/L",
+    "result: plain\tright\tCalcium 2.21 mmol/L → 2.21 mmol/L",
+    "result: comment\theld\tBilirubin Clotted µmol/L →  umol/L noValue",
+    "result: plain\tright\tCreatinine 1.10 mg/dL → 1.10 mg/dL",
+    "result: plain\tright\tALT 45 U/L → 45 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWhite cell count 2.7 10^9/L → 2.7 10^9/L",
+    "result: struck\theld\tCRP 45 mg/L → 45  58 mg/L twoNumbers+pen",
+    "result: plain\tright\tK 4.0 mmol/L → 4.0 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "061.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 3942,
+   "notes": [
+    "name\tright\tKofi Fakenham → Kofi Fakenham",
+    "record number\tright\tTEST-5286 → TEST-5286",
+    "date of birth\tright\t1990-04-01 → 1990-04-01",
+    "collected\tright\t2026-12-09T10:45 → 2026-12-09T10:45",
+    "result: struck\theld\tLymphocytes 1.4 x10^9/L → 14  1.8 10^9/L twoNumbers+pen",
+    "result: plain\tright\tAlbumin 3.8 g/dL → 3.8 g/dL",
+    "result: plain\tright\tAlkaline phosphatase 167 U/L → 167 U/L",
+    "result: plain\tright\tSodium 132 mmol/L → 132 mmol/L",
+    "result: plain\tright\tTotal bilirubin 21 umol/L → 21 umol/L",
+    "result: plain\tright\tPlatelets 99 x10^9/L → 99 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tALT (SGPT) 42 U/L → 42 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCreatinine 1.00 mg/dL → 1.00 mg/dL",
+    "result: plain\theld\tC-reactive protein 77 mg/L → 77 mg/L decimal",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: comment\theld\tLactate Haemolysed mmol/L →  mmol/L noValue"
+   ]
+  },
+  {
+   "file": "062.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 3507,
+   "notes": [
+    "name\tright\tPriya Fakenham → Priya Fakenham",
+    "record number\tright\tTEST-4744 → TEST-4744",
+    "date of birth\tright\t1960-07-23 → 1960-07-23",
+    "collected\tright\t2026-10-19T22:45 → 2026-10-19T22:45",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L",
+    "result: plain\tright\tHemoglobin 107 g/L → 107 g/L",
+    "result: plain\tright\tLactate 2.7 mmol/L → 2.7 mmol/L",
+    "result: plain\tright\tNa 138 mmol/L → 138 mmol/L",
+    "result: hand\theld\tPotassium 4.4 mmol/L → 4.4 mmol/L pen",
+    "result: plain\tright\tTotal WBC count 24.6 10^9/L → 24.6 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCreatinine 1.20 mg/dL → 1.20 mg/dL",
+    "result: plain\tright\tPlatelets 381 10^9/L → 381 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tALT 86 U/L → 86 U/L",
+    "result: plain\tright\tGlucose 12.2 mmol/L → 12.2 mmol/L",
+    "result: nounit\theld\tCalcium 9.6  → 9.6 - noUnit",
+    "result: comment\theld\tAlbumin Insufficient g/dL →  g/dL noValue",
+    "result: plain\tright\tLymphocytes 3.5 x10^9/L → 3.5 10^9/L"
+   ]
+  },
+  {
+   "file": "063.jpg",
+   "layout": "inline",
+   "condition": "photo",
+   "ms": 6545,
+   "notes": [
+    "name\tright\tAsha Dummett → Asha Dummett",
+    "record number\tright\tTEST-3063 → TEST-3063",
+    "date of birth\tright\t1954-11-05 → 1954-11-05",
+    "collected\tright\t2026-10-22T18:50 → 2026-10-22T18:50",
+    "result: plain\tright\tNa 133 mmol/L → 133 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALP 144 U/L → 144 U/L",
+    "result: plain\tright\tSerum potassium 5.0 mmol/L → 5.0 mmol/L",
+    "result: plain\tright\tMagnesium 0.92 mmol/L → 0.92 mmol/L",
+    "result: plain\tright\tHemoglobin 105 g/L → 105 g/L",
+    "result: plain\tright\tNeutrophils 6.7 x10^9/L → 6.7 10^9/L",
+    "result: lessthan\theld\tBilirubin <0.0 mg/dL → <0.0 mg/dL bound",
+    "result: plain\tright\tALT 70 U/L → 70 U/L",
+    "result: plain\tright\tAlbumin 3.7 g/dL → 3.7 g/dL",
+    "result: plain\tright\tPlatelet count 98 10^9/L → 98 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tGlucose 8.2  → 8.2 - noUnit"
+   ]
+  },
+  {
+   "file": "064.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 4019,
+   "notes": [
+    "name\tright\tHugo Fakenham → Hugo Fakenham",
+    "record number\tright\tTEST-6718 → TEST-6718",
+    "date of birth\tright\t1968-03-06 → 1968-03-06",
+    "collected\tright\t2026-11-16T13:10 → 2026-11-16T13:10",
+    "result: plain\tright\tMCV 77 fL → 77 fL",
+    "result: nounit\theld\tAlbumin 2.8  → 2.8 - noUnit",
+    "result: plain\tright\tLymphocytes 2.4 x10^9/L → 2.4 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHemoglobin 123 g/L → 123 g/L",
+    "result: plain\tright\tALP 75 U/L → 75 U/L",
+    "result: plain\tright\tLactate 0.9 mmol/L → 0.9 mmol/L",
+    "result: lessthan\theld\tBilirubin <0.9 mg/dL → <0.9 mg/dL bound",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tTotal calcium 9.7 mg/dL → 9.7 mg/dL",
+    "result: plain\tright\tGlucose 120 mg/dL → 120 mg/dL"
+   ]
+  },
+  {
+   "file": "065.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 3909,
+   "notes": [
+    "name\tright\tTomas Testley → Tomas Testley",
+    "record number\tright\tTEST-7564 → TEST-7564",
+    "date of birth\tright\t1974-12-10 → 1974-12-10",
+    "collected\tright\t2026-12-26T06:45 → 2026-12-26T06:45",
+    "result: plain\theld\tMCV 93 fL → 93 fL pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tNeutrophils 12.1 10^9/L → 12.1 - noValue+noUnit",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: plain\tright\tTotal calcium 9.2 mg/dL → 9.2 mg/dL",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: comment\theld\tHaemoglobin Clotted g/dL →  g/dL noValue",
+    "result: plain\theld\tSerum creatinine 0.33 mg/dL → 0.33 mg/dL pen+noValue",
+    "result: plain\theld\tWBC 13.8 x10^9/L → 13.8 - pen+noValue+noUnit",
+    "result: plain\theld\tAlbumin 3.2 g/dL → 3.2 - pen+noValue+noUnit",
+    "result: plain\tright\tLymphocytes 0.5 10^9/L → 0.5 10^9/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "066.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 6448,
+   "notes": [
+    "name\tright\tPriya Mockford → Priya Mockford",
+    "record number\tright\tTEST-6631 → TEST-6631",
+    "date of birth\tright\t1975-12-14 → 1975-12-14",
+    "collected\tright\t2026-12-14T07:35 → 2026-12-14T07:35",
+    "result: plain\theld\tAlbumin 38 g/L → 38 - pen+noValue+noUnit",
+    "result: plain\tright\tMagnesium 0.99 mmol/L → 0.99 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tBilirubin 26 umol/L → 26 - noValue+noUnit",
+    "result: plain\tright\tPlatelets 264 10^9/L → 264 10^9/L",
+    "result: plain\tright\tALP 125 U/L → 125 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: hand\theld\tChloride 105 mmol/L → 105 mmol/L faint+pen",
+    "result: plain\tright\tLactate 1.3 mmol/L → 1.3 mmol/L",
+    "result: lessthan\theld\tNeutrophils <5.8 10^9/L → <5.8 10^9/L bound+pen",
+    "result: plain\tright\tPotassium 4.5 mmol/L → 4.5 mmol/L",
+    "result: struck\theld\tSerum creatinine 146 µmol/L →  umol/L noValue",
+    "result: plain\tright\tLymphocytes 1.4 x10^9/L → 1.4 10^9/L",
+    "result: plain\theld\tMCV 76 fL → 76 - noValue+noUnit"
+   ]
+  },
+  {
+   "file": "067.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 6616,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-4675 → TEST-4675",
+    "date of birth\tright\t1952-10-02 → 1952-10-02",
+    "collected\tright\t2026-11-03T11:35 → 2026-11-03T11:35",
+    "result: plain\theld\tBilirubin 1.0 mg/dL → 1.0 mg/dL pen",
+    "result: lessthan\theld\tGlucose <138 mg/dL → <138 mg/dL bound",
+    "result: plain\tright\tNeutrophils 9.0 10^9/L → 9.0 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWBC 6.0 x10^9/L → 6.0 10^9/L",
+    "result: plain\theld\tCalcium 9.2 mg/dL → 9.2 mg/dL pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tSodium 136 mmol/L → 136 - noValue+noUnit",
+    "result: hand\theld\tCreatinine 18 µmol/L → 18 umol/L pen",
+    "result: plain\theld\tAlbumin 3.3 g/dL → 3.3 g/dL noValue",
+    "result: plain\theld\tCRP 46 mg/L → 46 mg/L decimal",
+    "result: plain\tright\tPlatelets 249 x10^9/L → 249 10^9/L",
+    "result: plain\theld\tLymphocytes 0.4 x10^9/L → 0.4 10^9/L noValue",
+    "result: nounit\theld\tALT 22  → 22 - noUnit"
+   ]
+  },
+  {
+   "file": "068.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 3746,
+   "notes": [
+    "name\tright\tAsha Testley → Asha Testley",
+    "record number\tright\tTEST-1234 → TEST-1234",
+    "date of birth\tright\t1952-11-06 → 1952-11-06",
+    "collected\tright\t2026-12-11T15:05 → 2026-12-11T15:05",
+    "result: plain\theld\tPlatelets 255 x10^9/L → 255 - noValue+noUnit",
+    "result: plain\theld\tCRP 0 mg/L → 0 mg/L decimal",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tRandom glucose 4.8 mmol/L → 4.8 mmol/L pen",
+    "result: plain\tright\tMagnesium 0.75 mmol/L → 0.75 mmol/L",
+    "result: plain\tright\tALT (SGPT) 33 U/L → 33 U/L",
+    "result: plain\theld\tChloride 94 mmol/L → 94 mmol/L pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCalcium 2.57 mmol/L → 2.57 mmol/L",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L",
+    "result: plain\theld\tBilirubin 1.1 mg/dL → 1.1 mg/dL pen",
+    "result: comment\theld\tLymphocytes Haemolysed 10^9/L →  10^9/L noValue"
+   ]
+  },
+  {
+   "file": "069.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 4494,
+   "notes": [
+    "name\tright\tPriya Dummett → Priya Dummett",
+    "record number\tright\tTEST-6836 → TEST-6836",
+    "date of birth\tright\t1980-02-20 → 1980-02-20",
+    "collected\tright\t2026-10-04T17:10 → 2026-10-04T17:10",
+    "result: plain\tright\tLymphocytes 1.4 10^9/L → 1.4 10^9/L",
+    "result: plain\theld\tALT (SGPT) 92 U/L → 92 U/L noValue",
+    "result: lessthan\theld\tGlucose <128 mg/dL → <128 mg/dL bound",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tNeutrophils 7.6 x10^9/L → 7.6 - noValue+noUnit",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: hand\theld\tTotal WBC count 12.0 x10^9/L → 12.0 10^9/L pen",
+    "result: plain\tright\tMCV 90 fL → 90 fL",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: comment\theld\tHaemoglobin Haemolysed g/dL →  g/dL noValue",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tK 5.1 mmol/L → 5.1 mmol/L pen+noValue"
+   ]
+  },
+  {
+   "file": "070.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 3447,
+   "notes": [
+    "name\tright\tAsha Fakenham → Asha Fakenham",
+    "record number\tright\tTEST-5776 → TEST-5776",
+    "date of birth\tright\t1957-07-14 → 1957-07-14",
+    "collected\tright\t2026-12-22T06:10 → 2026-12-22T06:10",
+    "result: plain\tright\tRandom glucose 8.2 mmol/L → 8.2 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tHaemoglobin 8.5 g/dL → 8.5 g/dL",
+    "result: hand\theld\tAlkaline phosphatase 74 U/L → 74 U/L pen",
+    "result: plain\tright\tBicarbonate 20 mmol/L → 20 mmol/L",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: plain\tright\tSerum potassium 3.4 mmol/L → 3.4 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.24 mg/dL → 1.24 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT (SGPT) 68 U/L → 68 U/L",
+    "result: plain\tright\tBilirubin 0.7 mg/dL → 0.7 mg/dL",
+    "result: plain\tright\tPlatelets 137 x10^9/L → 137 10^9/L",
+    "result: plain\tright\tChloride 99 mmol/L → 99 mmol/L",
+    "result: plain\tright\tSodium 132 mmol/L → 132 mmol/L"
+   ]
+  },
+  {
+   "file": "071.jpg",
+   "layout": "inline",
+   "condition": "poor",
+   "ms": 3893,
+   "notes": [
+    "name\tright\tMina Testley → Mina Testley",
+    "record number\tright\tTEST-3726 → TEST-3726",
+    "date of birth\tright\t1992-12-26 → 1992-12-26",
+    "collected\tright\t2026-12-13T07:35 → 2026-12-13T07:35",
+    "result: plain\tright\tLymphocytes 1.8 10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tAlbumin 38 g/L → 38 g/L",
+    "result: plain\theld\tGlucose 188 mg/dL → 188 mg/dL noValue",
+    "result: plain\tright\tALT 48 U/L → 48 U/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\theld\tMCV 72 fL → 72 - noValue+noUnit",
+    "result: comment\theld\tSerum sodium Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tCalcium 8.5 mg/dL → 8.5 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tChloride 103 mmol/L → 103 mmol/L",
+    "result: struck\theld\tC-reactive protein 11 mg/L →  mg/L noValue+pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tCreatinine 1.37  → 1.37 - noValue+noUnit"
+   ]
+  },
+  {
+   "file": "072.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3378,
+   "notes": [
+    "name\tright\tLena Mockford → Lena Mockford",
+    "record number\tright\tTEST-4865 → TEST-4865",
+    "date of birth\tright\t1998-12-22 → 1998-12-22",
+    "collected\tright\t2026-09-03T03:15 → 2026-09-03T03:15",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: handwritten\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "073.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3737,
+   "notes": [
+    "name\tright\tHugo Fakenham → Hugo Fakenham",
+    "record number\tright\tTEST-3067 → TEST-3067",
+    "date of birth\tright\t1986-01-12 → 1986-01-12",
+    "collected\tright\t2026-10-13T01:15 → 2026-10-13T01:15",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: printed\tright\tpmh \"Hypertension, type 2 diabetes\" → \"Hypertension, type 2 diabetes\"",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" faint",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "074.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3926,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-7196 → TEST-7196",
+    "date of birth\tright\t1942-06-24 → 1942-06-24",
+    "collected\tright\t2026-09-10T16:15 → 2026-09-10T16:15",
+    "history: handwritten\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "075.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3280,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-7954 → TEST-7954",
+    "date of birth\tright\t1998-02-02 → 1998-02-02",
+    "collected\tright\t2026-10-12T10:00 → 2026-10-12T10:00",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "076.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 4227,
+   "notes": [
+    "name\tright\tKofi Testley → Kofi Testley",
+    "record number\tright\tTEST-6946 → TEST-6946",
+    "date of birth\tright\t1954-08-10 → 1954-08-10",
+    "collected\tright\t2026-10-04T15:15 → 2026-10-04T15:15",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "077.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 4098,
+   "notes": [
+    "name\tright\tKofi Testley → Kofi Testley",
+    "record number\tright\tTEST-8203 → TEST-8203",
+    "date of birth\tright\t1995-06-25 → 1995-06-25",
+    "collected\tright\t2026-09-23T23:15 → 2026-09-23T23:15",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: printed\tright\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"Ischaemic heart disease, CKD stage 3\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"Office worker. Non-smoker.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "078.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3988,
+   "notes": [
+    "name\tright\tHugo Fakenham → Hugo Fakenham",
+    "record number\tright\tTEST-6332 → TEST-6332",
+    "date of birth\tright\t1965-10-07 → 1965-10-07",
+    "collected\tright\t2026-10-18T00:15 → 2026-10-18T00:15",
+    "history: handwritten\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: printed\tright\tpmh \"Nil of note\" → \"Nil of note\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "079.jpg",
+   "layout": "headings",
+   "condition": "clean",
+   "ms": 3972,
+   "notes": [
+    "name\tright\tOwen Dummett → Owen Dummett",
+    "record number\tright\tTEST-4301 → TEST-4301",
+    "date of birth\tright\t1974-02-14 → 1974-02-14",
+    "collected\tright\t2026-10-26T01:30 → 2026-10-26T01:30",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: printed\tright\tpmh \"Asthma since childhood\" → \"Asthma since childhood\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: handwritten\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "080.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 4112,
+   "notes": [
+    "name\tright\tKofi Dummett → Kofi Dummett",
+    "record number\tright\tTEST-8212 → TEST-8212",
+    "date of birth\tright\t1941-07-20 → 1941-07-20",
+    "collected\tright\t2026-11-07T04:00 → 2026-11-07T04:00",
+    "history: handwritten\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: printed\tright\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"Ischaemic heart disease, CKD stage 3\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "081.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 6331,
+   "notes": [
+    "name\tright\tOwen Fakenham → Owen Fakenham",
+    "record number\tright\tTEST-8272 → TEST-8272",
+    "date of birth\tright\t1987-04-06 → 1987-04-06",
+    "collected\tright\t2026-09-22T19:30 → 2026-09-22T19:30",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: handwritten\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"Office worker. Non-smoker.\"",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "082.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 4665,
+   "notes": [
+    "name\tright\tTomas Fakenham → Tomas Fakenham",
+    "record number\tright\tTEST-3422 → TEST-3422",
+    "date of birth\tright\t1978-05-23 → 1978-05-23",
+    "collected\tright\t2026-12-21T06:00 → 2026-12-21T06:00",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: handwritten\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "083.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 4529,
+   "notes": [
+    "name\tright\tTomas Fakenham → Tomas Fakenham",
+    "record number\tright\tTEST-6892 → TEST-6892",
+    "date of birth\tright\t1973-12-11 → 1973-12-11",
+    "collected\tright\t2026-12-09T20:15 → 2026-12-09T20:15",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: handwritten\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "084.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 3870,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-1259 → TEST-1259",
+    "date of birth\tright\t2000-04-11 → 2000-04-11",
+    "collected\tright\t2026-10-12T02:30 → 2026-10-12T02:30",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: handwritten\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "085.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 4217,
+   "notes": [
+    "name\tright\tAsha Testley → Asha Testley",
+    "record number\tright\tTEST-2703 → TEST-2703",
+    "date of birth\tright\t1987-08-28 → 1987-08-28",
+    "collected\tright\t2026-12-08T19:30 → 2026-12-08T19:30",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: printed\tright\tpmh \"Nil of note\" → \"Nil of note\"",
+    "history: handwritten\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "086.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 3771,
+   "notes": [
+    "name\tright\tHugo Mockford → Hugo Mockford",
+    "record number\tright\tTEST-1308 → TEST-1308",
+    "date of birth\tright\t1945-06-16 → 1945-06-16",
+    "collected\tright\t2026-11-24T17:15 → 2026-11-24T17:15",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: printed\tright\tsocial \"Lives alone, independent. Never smoked.\" → \"Lives alone, independent. Never smoked.\"",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: handwritten\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "087.jpg",
+   "layout": "headings",
+   "condition": "photo",
+   "ms": 3840,
+   "notes": [
+    "name\tright\tAsha Mockford → Asha Mockford",
+    "record number\tright\tTEST-5298 → TEST-5298",
+    "date of birth\tright\t1985-10-13 → 1985-10-13",
+    "collected\tright\t2026-09-06T01:00 → 2026-09-06T01:00",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"Central, heavy, started at rest. Radiates to the left arm.\"",
+    "history: printed\tright\tpmh \"Hypertension, type 2 diabetes\" → \"Hypertension, type 2 diabetes\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "088.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 2882,
+   "notes": [
+    "name\tright\tTomas Dummett → Tomas Dummett",
+    "record number\tright\tTEST-4967 → TEST-4967",
+    "date of birth\tright\t1978-01-13 → 1978-01-13",
+    "collected\tright\t2026-10-15T12:15 → 2026-10-15T12:15",
+    "history: printed\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\theld\tmeds \"None\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: printed\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "089.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 3466,
+   "notes": [
+    "name\tright\tHugo Dummett → Hugo Dummett",
+    "record number\tright\tTEST-8495 → TEST-8495",
+    "date of birth\tright\t1988-07-11 → 1988-07-11",
+    "collected\tright\t2026-11-10T08:15 → 2026-11-10T08:15",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: handwritten\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "090.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 6430,
+   "notes": [
+    "name\tright\tPriya Testley → Priya Testley",
+    "record number\tright\tTEST-4583 → TEST-4583",
+    "date of birth\tright\t1952-04-23 → 1952-04-23",
+    "collected\tright\t2026-10-09T18:15 → 2026-10-09T18:15",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: printed\tright\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"Ischaemic heart disease, CKD stage 3\"",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: handwritten\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "091.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 3877,
+   "notes": [
+    "name\tright\tPriya Dummett → Priya Dummett",
+    "record number\tright\tTEST-5469 → TEST-5469",
+    "date of birth\tright\t1982-11-14 → 1982-11-14",
+    "collected\tright\t2026-11-10T17:00 → 2026-11-10T17:00",
+    "history: handwritten\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\theld\tsocial \"Retired teacher. Occasional alcohol.\" → \"\" pen",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "092.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 3850,
+   "notes": [
+    "name\tright\tLena Dummett → Lena Dummett",
+    "record number\tright\tTEST-3712 → TEST-3712",
+    "date of birth\tright\t1941-01-11 → 1941-01-11",
+    "collected\tright\t2026-10-15T00:00 → 2026-10-15T00:00",
+    "history: handwritten\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "093.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 4599,
+   "notes": [
+    "name\tright\tKofi Fakenham → Kofi Fakenham",
+    "record number\tright\tTEST-9283 → TEST-9283",
+    "date of birth\tright\t1965-07-19 → 1965-07-19",
+    "collected\tright\t2026-12-14T22:00 → 2026-12-14T22:00",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: printed\tright\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"Ischaemic heart disease, CKD stage 3\"",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "094.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 6386,
+   "notes": [
+    "name\tright\tAsha Dummett → Asha Dummett",
+    "record number\tright\tTEST-2417 → TEST-2417",
+    "date of birth\tright\t1959-02-09 → 1959-02-09",
+    "collected\tright\t2026-09-22T14:30 → 2026-09-22T14:30",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "095.jpg",
+   "layout": "headings",
+   "condition": "poor",
+   "ms": 5838,
+   "notes": [
+    "name\tright\tOwen Testley → Owen Testley",
+    "record number\tright\tTEST-9235 → TEST-9235",
+    "date of birth\tright\t1979-08-02 → 1979-08-02",
+    "collected\tright\t2026-12-10T00:15 → 2026-12-10T00:15",
+    "history: printed\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Retired teacher. Occasional alcohol.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  }
+ ]
+}

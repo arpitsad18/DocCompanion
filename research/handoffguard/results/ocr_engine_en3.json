@@ -1,0 +1,3793 @@
+{
+"engine": "en3",
+"rows": [
+{
+"file": "000.jpg",
+"condition": "clean",
+"seconds": 6.23,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+11,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT,NOT A REAL PATIENT",
+"Patient name:",
+"Asha Dummett",
+"Hospital no:",
+"TEST-6028",
+"Date of birth:",
+"10/01/1965",
+"Sex:",
+"Male",
+"Collected:",
+"03/12/2026 01:20",
+"Reported:",
+"03/12/2026 06:20",
+"Test",
+"Result",
+"Units",
+"Reference range",
+"Flag",
+"Total calcium",
+"2.10",
+"mmol/L",
+"2.12 - 2.62",
+"L",
+"Platelet count",
+"<380",
+"x10^9/L",
+"150 - 400",
+"Lymphocytes",
+"3.3",
+"10^9/L",
+"1.0 - 4.0",
+"Total protein",
+"68",
+"g/L",
+"60 - 80",
+"Creatinine",
+"95",
+"60 -115",
+"Albumin",
+"3.3",
+"g/dL",
+"3.5 - 5.0",
+"L",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0 - 0.1",
+"Chloride",
+"98",
+"mmol/L",
+"98 - 106",
+"ALT (SGPT)",
+"99",
+"U/L",
+"7-56",
+"H",
+"Na",
+"141",
+"mmol/L",
+"135 - 145",
+"ALP",
+"163",
+"U/L",
+"40 - 130",
+"H",
+"Total bilirubin",
+"7",
+"umol/L",
+"2 - 21"
+]
+},
+{
+"file": "002.jpg",
+"condition": "clean",
+"seconds": 5.95,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+9,
+9
+],
+"decimal value": [
+2,
+2
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+10,
+11
+],
+"range": [
+11,
+11
+],
+"test name": [
+11,
+11
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"SPECIMEN REPORT,NOT A REAL PATIENT",
+"Patient name:Priya Mockford",
+"Hospital no: TEST-8685",
+"Date of birth:22 Nov 1974",
+"Sex:",
+"Female",
+"Collected:",
+"08 Dec 2026 23:45",
+"Reported:",
+"09 Dec 2026 04:45",
+"Test",
+"Result",
+"Units",
+"Reference range Flag",
+"C-reactive protein",
+"4",
+"mg/L",
+"0-5",
+"Potassium",
+"5.1",
+"6.6",
+"mmol/L",
+"3.5 - 5.0",
+"H",
+"Alkaline phosphatase",
+"118",
+"U/L",
+"40 - 130",
+"Amylase",
+"61",
+"U/L",
+"28 - 100",
+"ALT",
+"<62",
+"U/L",
+"7-56",
+"Globulin",
+"28",
+"g/L",
+"20 - 35",
+"Total calcium",
+"2.50",
+"mmol/L",
+"2.12 -2.62",
+"Lactate",
+"1.8",
+"mmol/L",
+"0.5 - 2.0",
+"Chloride",
+"95",
+"mmol/L",
+"98 - 106",
+"L",
+"Total bilirubin",
+"14",
+"umol/L",
+"2 - 21",
+"Bicarbonate",
+"24",
+"mmol/L",
+"22 - 28"
+]
+},
+{
+"file": "004.jpg",
+"condition": "clean",
+"seconds": 5.8,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+10,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT,NOT A REAL PATIENT",
+"Patient name:",
+"Asha Dummett",
+"Hospital no:",
+"TEST-7615",
+"Date of birth:",
+"24/02/1956",
+"Sex:",
+"Female",
+"Collected:",
+"13/10/2026 15:35",
+"Reported:",
+"13/10/2026 17:35",
+"Test",
+"Result",
+"Units",
+"Reference range",
+"Flag",
+"Neutrophils",
+"10.4",
+"10^9/L",
+"2.0 - 7.5",
+"H",
+"Total protein",
+"68",
+"g/L",
+"60 - 80",
+"Bicarbonate",
+"26",
+"mmol/L",
+"22 - 28",
+"Calcium",
+"10.5",
+"mg/dL",
+"8.5 - 10.5",
+"Bilirubin",
+"11",
+"mol/L",
+"2 -21",
+"Magnesium",
+"0.50",
+"mmol/L",
+"0.70 - 1.00",
+"L",
+"ALP",
+"134",
+"U/L",
+"40 - 130",
+"H",
+"Serum potassium",
+"4.0",
+"mmol/L",
+"3.5 - 5.0",
+"CRP",
+"57 74",
+"mg/L",
+"0 - 5",
+"H",
+"Random glucose",
+"38",
+"mg/dL",
+"70 - 140",
+"L",
+"Globulin",
+"28",
+"g/L",
+"20 - 35",
+"Serum sodium",
+"140",
+"135 - 145"
+]
+},
+{
+"file": "006.jpg",
+"condition": "clean",
+"seconds": 6.67,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+14,
+14
+],
+"decimal value": [
+10,
+10
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+15,
+15
+],
+"range": [
+15,
+15
+],
+"test name": [
+15,
+15
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT, NOT A REAL PATIENT",
+"Patient name:",
+"Asha Fakenham",
+"Hospital no:",
+"TEST-4590",
+"Date of birth:",
+"15/01/1974",
+"Sex:",
+"Female",
+"Collected:",
+"17/12/202600:05",
+"Reported:",
+"17/12/202605:05",
+"Test",
+"Result",
+"Units",
+"Reference range",
+"Flag",
+"Total protein",
+"68",
+"g/L",
+"60 - 80",
+"Hb",
+"10.6",
+"g/dL",
+"12.0 - 16.0",
+"L",
+"Total calcium",
+"9.1",
+"mg/dL",
+"8.5 - 10.5",
+"Sodium",
+"131",
+"mmol/L",
+"135 - 145",
+"L",
+"Random glucose",
+"10.9",
+"mmol/L",
+"3.9 - 7.8",
+"H",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0 - 0.1",
+"Total bilirubin",
+"2.9",
+"mg/dL",
+"0.1 - 1.2",
+"H",
+"Platelet count",
+"119",
+"10^9/L",
+"150 - 400",
+"L",
+"Lactate",
+"2.3",
+"mmol/L",
+"0.5 - 2.0",
+"H",
+"C-reactive protein",
+"27",
+"mg/L",
+"0-5",
+"H",
+"Serum creatinine",
+"1.04",
+"mg/dL",
+"0.70 - 1.30",
+"MCV",
+"fL",
+"80 - 100",
+"L",
+"79",
+"WBC",
+"11.2",
+"x10^9/L",
+"4.0 - 11.0",
+"H",
+"K",
+"3.8",
+"mmol/L",
+"3.5 - 5.0",
+"Lymphocytes",
+"2.1",
+"10^9/L",
+"1.0 - 4.0"
+]
+},
+{
+"file": "008.jpg",
+"condition": "photo",
+"seconds": 7.59,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+14,
+14
+],
+"decimal value": [
+9,
+9
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+13,
+13
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT,NOT A REAL PATIENT",
+"Patient name:",
+"Priya Mockford",
+"Date of birth:",
+"19/04/1968",
+"Hospital no:",
+"TEST-2602",
+"Collected:",
+"25/10/202602:05",
+"Sex:",
+"Female",
+"Reported:",
+"25/10/202606:05",
+"Test",
+"Result",
+"Units",
+"Neutrophils",
+"Reference range",
+"Flag",
+"2.3",
+"x10^9/L",
+"K",
+"2.0-7.5",
+"4.3",
+"Albumin",
+"mmol/L",
+"3.5-5.0",
+"34",
+"Total protein",
+"g/L",
+"35-50",
+"68",
+"L",
+"Hb",
+"g/L",
+"60-80",
+"11.9",
+"Alkaline phosphatase",
+"g/dL",
+"12.0-16.0",
+"84",
+"L",
+"Lymphocytes",
+"U/L",
+"40-130",
+"1.5",
+"MCV",
+"x10^9/L",
+"1.0-4.0",
+"81",
+"Basophils",
+"fL",
+"80-100",
+"0.04",
+"Magnesium",
+"10^9/L",
+"0.0-0.1",
+"0.86",
+"Serum creatinine",
+"mmol/L",
+"0.70-1.00",
+"1.31",
+"Bicarbonate",
+"0.70-1.30",
+"H",
+"26",
+"Lactate",
+"mmol/L",
+"22 -28",
+"1.7",
+"Random glucose",
+"mmol/L",
+"0.5-2.0",
+"1.2",
+"mmol/L",
+"3.9-7.8",
+"L"
+]
+},
+{
+"file": "010.jpg",
+"condition": "photo",
+"seconds": 5.82,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+12,
+12
+],
+"range": [
+13,
+13
+],
+"test name": [
+13,
+13
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT,NOT A REAL PATIENT",
+"Patient name:Mina Dummett",
+"Hospital no:",
+"TEST-7203",
+"Date of birth:",
+"12 Apr 1969",
+"Sex:",
+"Male",
+"Collected:",
+"17 Nov 2026 21:45",
+"Reported:",
+"18 Nov 2026 00:45",
+"Result",
+"Units",
+"Reference range",
+"Flag",
+"Test",
+"Sodium",
+"140",
+"mmol/L",
+"135-145",
+"Neutrophils",
+"8.5",
+"x10^9/L",
+"2.0-7.5",
+"H",
+"Serum creatinine",
+"1.70",
+"mg/dL",
+"0.70-1.30",
+"H",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0-0.1",
+"CRP",
+"69",
+"0-5",
+"H",
+"Amylase",
+"61",
+"U/L",
+"28-100",
+"Total bilirubin",
+"7",
+"umol/L",
+"2-21",
+"Chloride",
+"93",
+"mmol/L",
+"98-106",
+"L",
+"Alkaline phosphatase",
+"124",
+"U/L",
+"40-130",
+"ALT(SGPT)",
+"37",
+"U/L",
+"7-56",
+"MCV",
+"88",
+"fL",
+"80-100",
+"Random glucose",
+"198",
+"mg/dL",
+"70-140",
+"H",
+"Albumin",
+"34",
+"g/L",
+"35-50",
+"L"
+]
+},
+{
+"file": "012.jpg",
+"condition": "photo",
+"seconds": 5.94,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+13,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"SPECIMEN REPORT.NOT A REAL PATIENT",
+"Patient name:",
+"Priya Mockford",
+"Hospital no:",
+"TEST-1803",
+"Date of birth:",
+"05 Jul1982",
+"Sex:",
+"Male",
+"Collected:",
+"24 Nov 2026 14:45",
+"Reported:",
+"24 Nov 2026 15:45",
+"Test",
+"Result",
+"Units",
+"Reference range",
+"Flag",
+"Neutrophils",
+"1.6",
+"10^9/L",
+"2.0-7.5",
+"L",
+"ALP",
+"138",
+"U/L",
+"40-130",
+"H",
+"Creatinine",
+"Insufficient",
+"umol/L",
+"60-115",
+"Lymphocytes",
+"1.3",
+"x10^9/L",
+"1.0-4.0",
+"Globulin",
+"28",
+"g/L",
+"20-35",
+"Albumin",
+"27",
+"g/L",
+"35-50",
+"Bicarbonate",
+"22",
+"mmol/L",
+"22-28",
+"ALT",
+"25",
+"U/L",
+"7-56",
+"MCV",
+"81",
+"fL",
+"80-100",
+"Glucose",
+"7.7",
+"mmol/L",
+"3.9-7.8",
+"Hemoglobin",
+"11.1",
+"g/dL",
+"12.0-16.0",
+"L",
+"Serum sodium",
+"134",
+"174",
+"mmol/L",
+"135-145",
+"L",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0-0.1",
+"Platelets",
+"174",
+"x10^9/L",
+"150-400"
+]
+},
+{
+"file": "014.jpg",
+"condition": "photo",
+"seconds": 5.98,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+14,
+14
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+12,
+13
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"SPECIMEN REPORT, NOT A REAL PATIENT",
+"Hospital no:",
+"TEST-5414",
+"Patient name:",
+"Priya Fakenham",
+"Sex:",
+"Female",
+"Date of birth:",
+"24 Mar 1965",
+"Reported:",
+"24 Nov 2026 10:20",
+"Collected:",
+"24 Nov 2026 07:20",
+"Flag",
+"Units",
+"Reference range",
+"Result",
+"Test",
+"H",
+"2-21",
+"38",
+"umol/L",
+"Bilirubin",
+"x10^9/L",
+"1.0-4.0",
+"2.7",
+"Lymphocytes",
+"x10^9/L",
+"2.0-7.5",
+"6.8",
+"Neutrophils",
+"0-5",
+"H",
+"48",
+"C-reactive protein",
+"U/L",
+"40-130",
+"81",
+"Alkaline phosphatase",
+"12.0-16.0",
+"L",
+"7.7",
+"g/dL",
+"Hb",
+"L",
+"mmol/L",
+"3.5-5.0",
+"2.6",
+"Potassium",
+"98-106",
+"L",
+"96",
+"mmol/L",
+"Chloride",
+"70-140",
+"H",
+"142",
+"mg/dL",
+"Glucose",
+"g/L",
+"60-80",
+"68",
+"Total protein",
+"0.70-1.00",
+"L",
+"0.57",
+"mmol/L",
+"Magnesium",
+"x10^9/L",
+"150-400",
+"362",
+"Platelets",
+"10^9/L",
+"0.0-0.1",
+"0.04",
+"Basophils",
+"mmol/L",
+"135-145",
+"135",
+"Na"
+]
+},
+{
+"file": "016.jpg",
+"condition": "poor",
+"seconds": 5.22,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+8,
+8
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+10,
+11
+],
+"range": [
+11,
+11
+],
+"test name": [
+11,
+11
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORT.NOT A REALPATIENT",
+"Patient nameOwen Mockford",
+"Hospital noTEST-8813",
+"Date of birth16Jun 1983",
+"Sex:",
+"Male",
+"Collected:",
+"03 Oct 202612:35",
+"Reported:",
+"03 Oct 202616:35",
+"Test",
+"Result",
+"Units",
+"Reference range Flag",
+"Total calcium",
+"2.04",
+"mmol/L",
+"2.12-2.62",
+"L",
+"White cell count",
+"5.7",
+"7.4",
+"10^9/L",
+"4.0-11.0",
+"Lactate",
+"2.2",
+"mmol/L",
+"0.5-2.0",
+"H",
+"Serum creatinine",
+"114",
+"umol/L",
+"60-115",
+"Serum sodium",
+"134",
+"mmol/L",
+"135-145",
+"L",
+"Random glucose",
+"177",
+"mg/dL",
+"70-140",
+"H",
+"CRP",
+"196",
+"mg/L",
+"0-5",
+"H",
+"Albumin",
+"3.2",
+"g/dL",
+"3.5-5.0",
+"L",
+"Lymphocytes",
+"Clotted",
+"x10^9/L",
+"1.0-4.0",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0-0.1",
+"Amylase",
+"61",
+"U/L",
+"28-100"
+]
+},
+{
+"file": "018.jpg",
+"condition": "poor",
+"seconds": 6.07,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+0,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+14,
+15
+],
+"range": [
+15,
+15
+],
+"test name": [
+14,
+15
+]
+},
+"lines": [
+"Testley Pathology",
+"SPECIMEN REPORTNOT A REAL PATIENT",
+"Hospital no:",
+"TEST-S412",
+"Patient name:",
+"Hugo Dummett",
+"Sex:",
+"Female",
+"Date of birth:",
+"20 Jun 1949",
+"Collected:",
+"16 Nov 2026 00:20",
+"Reported:",
+"16 Nov 2026 04:20",
+"Units",
+"Reference range",
+"Flag",
+"Test",
+"Result",
+"2.7",
+"mmol/L",
+"0.5-2.0",
+"H",
+"Lactate",
+"Neutrophils",
+"2.5",
+"109/L",
+"2.0-7.5",
+"1.3",
+"mg/dL",
+"0.1-1.2",
+"H",
+"Bilirubin",
+"MCV",
+"95",
+"fL",
+"80-100",
+"Chioride",
+"107",
+"mmol/L",
+"98-106",
+"H",
+"Amylase",
+"61",
+"U/L",
+"28-100",
+"Bicarbonate",
+"18",
+"mmol/L",
+"22-28",
+"Basophils",
+"0.04",
+"10^9/L",
+"0.0-0.1",
+"Total WBC count",
+"7.9",
+"10^9/L",
+"4.0-11.0",
+"ALT (SGPT)",
+"U/L",
+"7-56",
+"H",
+"119",
+"Serum sodium",
+"Insufficient",
+"mmol/L",
+"135-145",
+"Platelets",
+"470",
+"x109/L",
+"150-400",
+"H",
+"Haemoglobin",
+"90",
+"g/L",
+"120-160",
+"1",
+"Alkaline phosphatase",
+"72",
+"U/L",
+"40-130",
+"CRP",
+"139",
+"mg/L",
+"0-5",
+"H"
+]
+},
+{
+"file": "020.jpg",
+"condition": "poor",
+"seconds": 5.54,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+11,
+12
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"TEST-1435",
+"SPECIMEN REPORT.NOT A REAL PATIENT",
+"Hospital no:",
+"Male",
+"Sex:",
+"Patient name:Priya Fakenham",
+"02 Dec 2026 23:10",
+"17 Jan 1938",
+"Reported:",
+"Date of birth:",
+"02 Dec 2026 21:10",
+"Flag",
+"Collected:",
+"Reference range",
+"Units",
+"Result",
+"Test",
+"4.0-11.0",
+"109/L",
+"6.1",
+"0.70-1.00",
+"Total WBC count",
+"Haemolysed mmolL",
+"2.0-7.5",
+"Magnesium",
+"x10^9/L",
+"6.9",
+"0.70-1.30",
+"Neutrophils",
+"0.38",
+"mg/dL",
+"1.0-4.0",
+"Serum creatinine",
+"10^9/L",
+"1.7",
+"60-80",
+"Lymphocytes",
+"68",
+"g/L",
+"Total protein",
+"98-106",
+"98",
+"H",
+"Chioride",
+"0.5-2.0",
+"3.0",
+"mmol/L",
+"2.3",
+"Lactate",
+"28-100",
+"U/L",
+"61",
+"H",
+"Amylase",
+"135-145",
+"mmol/L",
+"146",
+"Serum sodium",
+"7-56",
+"U/L",
+"39",
+"ALT(SGPT)",
+"70-140",
+"mg/dL",
+"83",
+"Random glucose"
+]
+},
+{
+"file": "022.jpg",
+"condition": "poor",
+"seconds": 5.81,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+1
+],
+"unit": [
+14,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"SPECIMEN REPORT.NOTA REAL PATIENT",
+"Patient nameMina Dummett",
+"Date of birth",
+"Hospital no:",
+"10 Nov 1999",
+"TEST-6995",
+"Collected:",
+"Sex:",
+"22 Sep 2026 00:35",
+"Female",
+"Reported:",
+"22 Sep 2026 04:35",
+"Test",
+"Result",
+"Units",
+"Reference range",
+"Neutrophils",
+"Flag",
+"5.2",
+"x10^9/L",
+"Total protein",
+"2.0-7.5",
+"68",
+"g/L",
+"Amylase",
+"60-80",
+"61",
+"U/L",
+"ALT",
+"28-100",
+"66",
+"U/L",
+"MCV",
+"7-56",
+"H",
+"74",
+"fL",
+"Total calcium",
+"80-100",
+"L",
+"9.5",
+"mg/dL",
+"Glucose",
+"8.5-10.5",
+"4.8",
+"mmolL",
+"Serum creatinine",
+"3.9-7.8",
+"0.86",
+"mg/dL",
+"Bicarbonate",
+"0.70-1.30",
+"18",
+"mmol/L",
+"Chloride",
+"22-28",
+"98",
+"mmol/L",
+"Lactate",
+"98-106",
+"1.6",
+"mmoVL",
+"Hb",
+"0.5-2.0",
+"167",
+"g/L",
+"Platelet count",
+"120-160",
+"H",
+"Clotted",
+"10^9/L",
+"150-400",
+"ALP",
+"208",
+"U/L",
+"40-130",
+"H"
+]
+},
+{
+"file": "024.jpg",
+"condition": "clean",
+"seconds": 5.07,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+2,
+2
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+10,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"Name Priya Mockford",
+"DOB 16/06/1980",
+"MRN TEST-4405",
+"Sample taken 12/12/2026 16:50",
+"White cell count",
+"H",
+"17.6",
+"x10^9/L",
+"(4.0 - 11.0)",
+"C-reactive protein",
+"H",
+"85",
+"mg/L",
+"(0 - 5)",
+"Bilirubin",
+"H",
+"26",
+"mol/L",
+"(2 - 21)",
+"Bicarbonate",
+"26",
+"mmol/L",
+"(22 - 28)",
+"Platelet count",
+"Insufficient",
+"10^9/L",
+"(150 - 400)",
+"Serum sodium",
+"136",
+"(135 - 145)",
+"Globulin",
+"28",
+"g/L",
+"(20 - 35)",
+"Alkaline phosphatase",
+"L",
+"12",
+"16",
+"U/L",
+"(40 - 130)",
+"Hb",
+"124",
+"g/L",
+"(120 - 160)",
+"Serum potassium",
+"H",
+"5.4",
+"mmol/L",
+"(3.5 - 5.0)",
+"Glucose",
+"133",
+"mg/dL",
+"(70 - 140)",
+"Amylase",
+"61",
+"U/L",
+"(28 - 100)"
+]
+},
+{
+"file": "026.jpg",
+"condition": "clean",
+"seconds": 5.87,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+12,
+12
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+13,
+13
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"MOCKFORD GENERALLABORATORY",
+"Name Hugo Testley",
+"DOB 12 Sep 2004",
+"MRN TEST-9622",
+"Sample taken 22 Nov 2026 10:45",
+"Platelets",
+"276",
+"x10^9/L",
+"(150 - 400)",
+"Alkaline phosphatase",
+"125",
+"U/L",
+"(40 - 130)",
+"ALT",
+"H",
+"106",
+"U/L",
+"(7 - 56)",
+"Lymphocytes",
+"2.7",
+"x10^9/L",
+"(1.0 - 4.0)",
+"Albumin",
+"4.5",
+"g/dL",
+"(3.5 - 5.0)",
+"Glucose",
+"H",
+"-8.7",
+"11.3",
+"mmol/L",
+"(3.9 - 7.8)",
+"Na",
+"139",
+"mmol/L",
+"(135 - 145)",
+"Hemoglobin",
+"L",
+"50",
+"(120 - 160)",
+"MCV",
+"92",
+"fL",
+"(80 - 100)",
+"CRP",
+"H",
+"mg/L",
+"(0 - 5)",
+"87",
+"Globulin",
+"28",
+"g/L",
+"(20 - 35)",
+"Neutrophils",
+"6.6",
+"x10^9/L",
+"(2.0 - 7.5)",
+"Serum creatinine",
+"1.01",
+"mg/dL",
+"(0.70 - 1.30)",
+"Basophils",
+"0.04",
+"10^9/L",
+"(0.0 - 0.1)"
+]
+},
+{
+"file": "028.jpg",
+"condition": "clean",
+"seconds": 5.44,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+12,
+12
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+13,
+13
+],
+"range": [
+12,
+13
+],
+"test name": [
+13,
+13
+]
+},
+"lines": [
+"MOCKFORD GENERALLABORATORY",
+"Name Mina Mockford",
+"DOB 15 Feb 1981",
+"MRN TEST-7226",
+"Sample taken 08 Dec 2026 14:05",
+"Magnesium",
+"L",
+"0.63",
+"0.82",
+"mmol/L",
+"(0.70 - 1.00)",
+"Platelet count",
+"232",
+"x10^9/L",
+"(150 - 400)",
+"Basophils",
+"0.04",
+"10^9/L",
+"(0.0 - 0.1)",
+"MCV",
+"77",
+"fL",
+"(80 - 100)",
+"L",
+"ALT",
+"43",
+"U/L",
+"(7 - 56)",
+"ALP",
+"H",
+"138",
+"U/L",
+"(40 - 130)",
+"Lactate",
+"1.3",
+"mmol/L",
+"(0.5 - 2.0)",
+"Albumin",
+"L",
+"27",
+"g/L",
+"(35 -50)",
+"Serum creatinine",
+"H",
+"1.57",
+"mg/dL",
+"(0.70 - 1.30)",
+"Globulin",
+"28",
+"g/L",
+"(20 - 35)",
+"Calcium",
+"2.27",
+"mmol/L",
+"(2.12  2.62)",
+"Serum sodium",
+"135",
+"mmol/L",
+"(135 - 145)",
+"Neutrophils",
+"H",
+"13.1",
+"x10^9/L",
+"(2.0 - 7.5)"
+]
+},
+{
+"file": "030.jpg",
+"condition": "clean",
+"seconds": 5.71,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+13,
+13
+],
+"range": [
+13,
+13
+],
+"test name": [
+13,
+13
+]
+},
+"lines": [
+"MOCKFORD GENERAL LABORATORY",
+"Name Mina Fakenham",
+"DOB 04 Feb 1967",
+"MRN TEST-7120",
+"Sample taken 04 Sep 2026 17:35",
+"ALP",
+"H",
+"146",
+"U/L",
+"(40 - 130)",
+"MCV",
+"80",
+"fL",
+"(80 - 100)",
+"Lymphocytes",
+"H",
+"4.6",
+"x10^9/L",
+"(1.0 - 4.0)",
+"Globulin",
+"28",
+"g/L",
+"(20 - 35)",
+"Calcium",
+"2.21",
+"mmol/L",
+"(2.12 - 2.62)",
+"Magnesium",
+"0.96",
+"mmol/L",
+"(0.70 - 1.00)",
+"Potassium",
+"H",
+"6.0",
+"mmol/L",
+"(3.5 - 5.0)",
+"Glucose",
+"129",
+"mg/dL",
+"(70 - 140)",
+"Amylase",
+"61",
+"U/L",
+"(28 - 100)",
+"Total WBC count",
+"6.5",
+"x10^9/L",
+"(4.0 - 11.0)",
+"Lactate",
+"2.0",
+"mmol/L",
+"(0.5 - 2.0)",
+"Chloride",
+"103",
+"mmol/L",
+"(98 - 106)",
+"Platelet count",
+"171 222",
+"10^9/L",
+"(150 - 400)"
+]
+},
+{
+"file": "032.jpg",
+"condition": "photo",
+"seconds": 5.04,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+12,
+12
+],
+"range": [
+13,
+13
+],
+"test name": [
+13,
+13
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"DOB 01/02/1940",
+"Name Priya Dummett",
+"Sample taken 07/10/2026 12:45",
+"MRN TEST-9593",
+"(35-50",
+"L",
+"33",
+"Albumin",
+"U/L",
+"(40-130",
+"H",
+"161",
+"ALP",
+"mg/L",
+"(0 - 5)",
+"0",
+"C-reactive protein",
+"10^9/L",
+"(150 -400)",
+"L",
+"134",
+"Platelet count",
+"g/L",
+"(60-80)",
+"68",
+"Total protein",
+"(12.0 - 16.0)",
+"11.2",
+"g/dL",
+"L",
+"Hb",
+"(0.5-2.0)",
+"2.1",
+"mmol/L",
+"H",
+"Lactate",
+"60-115",
+"133",
+"umol/L",
+"H",
+"Serum creatinine",
+"10^9/L",
+"(1.0 - 4.0)",
+"2.2",
+"Lymphocytes",
+"28-100)",
+"61",
+"U/L",
+"Amylase",
+"(3.5-5.0)",
+"4.8",
+"mmol/L",
+"Serum potassium",
+"(4.0- 11.0)",
+"8.2",
+"10^9/L",
+"WBC",
+"(70-140)",
+"128",
+"mg/dL",
+"Glucose"
+]
+},
+{
+"file": "034.jpg",
+"condition": "photo",
+"seconds": 4.58,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+9,
+9
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+9,
+10
+],
+"range": [
+11,
+11
+],
+"test name": [
+11,
+11
+]
+},
+"lines": [
+"MOCKFORD GENERALLABORATORY",
+"Name Priya Testley",
+"MRN TEST-2205",
+"DOB 06 Mar 1967",
+"Sample taken 12 Dec 2026 12:10",
+"MCV",
+"93",
+"Lymphocytes",
+"fL",
+"80-100)",
+"L",
+"0.3",
+"10^9/L",
+"Globulin",
+"(1.0-4.0)",
+"28",
+"Total bilirubin",
+"g/L",
+"20-35)",
+"-10",
+"13",
+"Chloride",
+"umol/L",
+"2-21)",
+"H",
+"114",
+"mmol/L",
+"Hemoglobin",
+"(98-106)",
+"<16.0",
+"g/dL",
+"Lactate",
+"(12.0- 16.0)",
+"H",
+"2.7",
+"mmol/L",
+"Sodium",
+"(0.5-2.0)",
+"145",
+"Total WBC count",
+"135-145)",
+"9.9",
+"10^9/L",
+"Bicarbonate",
+"(4.0-11.0)",
+"21",
+"mmol/L",
+"(22-28)",
+"Amylase",
+"61",
+"U/L",
+"28-100)"
+]
+},
+{
+"file": "036.jpg",
+"condition": "photo",
+"seconds": 5.59,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+12,
+12
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+14,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"Name Owen Fakenham",
+"DOB 16/01/1961",
+"MRN TEST-9826",
+"Sample taken 24/10/2026 12:10",
+"Creatinine",
+"1.15",
+"mg/dL",
+"(0.70 - 1.30)",
+"Bicarbonate",
+"22",
+"mmol/L",
+"(22 - 28)",
+"Calcium",
+"H",
+"2.76",
+"mmol/L",
+"(2.12 - 2.62)",
+"ALT (SGPT)",
+"25",
+"U/L",
+"(7-56)",
+"Potassium",
+"4.9",
+"mmol/L",
+"(3.5 - 5.0)",
+"Magnesium",
+"0.75",
+"0.98",
+"mmol/L",
+"(0.70 - 1.00)",
+"Platelet count",
+"380",
+"10^9/L",
+"(150 - 400)",
+"Haemoglobin",
+"L",
+"92",
+"g/L",
+"(120 - 160)",
+"CRP",
+"H",
+"107",
+"mg/L",
+"(0 - 5)",
+"Serum sodium",
+"140",
+"mmol/L",
+"(135 - 145)",
+"Chloride",
+"L",
+"97",
+"mmol/L",
+"Total bilirubin",
+"(98 - 106)",
+"1.0",
+"mg/dL",
+"Total protein",
+"(0.1 - 1.2)",
+"68",
+"g/L",
+"Globulin",
+"(60 - 80)",
+"28",
+"g/L",
+"(20 - 35)"
+]
+},
+{
+"file": "038.jpg",
+"condition": "photo",
+"seconds": 5.99,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+14,
+14
+],
+"decimal value": [
+7,
+7
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+14,
+14
+],
+"range": [
+15,
+15
+],
+"test name": [
+15,
+15
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"Name Priya Mockford",
+"DOB20/05/1939",
+"MRN TEST-2182",
+"Sample taken 15/11/2026 12:45",
+"Platelet count",
+"174",
+"10^9/L",
+"150 -400)",
+"White cell count",
+"H",
+"11.4",
+"10^9/L",
+"(4.0-11.0)",
+"Bicarbonate",
+"L",
+"14",
+"mmol/L",
+"(22-28)",
+"Amylase",
+"61",
+"U/L",
+"(28-100)",
+"Creatinine",
+"L",
+"0.21",
+"mg/dL",
+"(0.70 - 1.30)",
+"Globulin",
+"28",
+"g/L",
+"20-35",
+"Albumin",
+"3.8",
+"g/dL",
+"(3.5-5.0)",
+"Calcium",
+"L",
+"8.0",
+"mg/dL",
+"(8.5-10.5)",
+"Bilirubin",
+"<8",
+"umol/L",
+"2-21)",
+"Hb",
+"L",
+"82",
+"g/L",
+"120 -160)",
+"Lactate",
+"1.6",
+"mmol/L",
+"(0.5-2.0)",
+"Lymphocytes",
+"1.9",
+"10^9/L",
+"(1.0 - 4.0)",
+"Serum sodium",
+"145",
+"mmol/L",
+"135-145)",
+"Serum potassium",
+"4.9",
+"(3.5-5.0)",
+"Chloride",
+"L",
+"95",
+"mmol/L",
+"(98-106)"
+]
+},
+{
+"file": "040.jpg",
+"condition": "poor",
+"seconds": 5.8,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+11,
+11
+],
+"range": [
+11,
+11
+],
+"test name": [
+11,
+11
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"DOB 23/04/1955",
+"Sample taken 24/10/2026 21:05",
+"Name Mina Testley",
+"MRN TEST-3740",
+"2-21",
+"15",
+"umol/L",
+"(0.0-0.1)",
+"Bilirubin",
+"10^9/L",
+"0.04",
+"150-400",
+"Basophils",
+"272",
+"10^9/L",
+"28-100)",
+"U/L",
+"Platelet count",
+"61",
+"(1.0-4.0)",
+"Amylase",
+"2.1",
+"x10^9/L",
+"(98-106)",
+"112",
+"mmol/L",
+"Lymphocytes",
+"H",
+"(2.12-2.62)",
+"Chloride",
+"mmol/L",
+"<2.48",
+"(0-5",
+"52",
+"mg/L",
+"Total calcium",
+"H",
+"70-140)",
+"137",
+"mg/dL",
+"C-reactive protein",
+"(3.5-5.0)",
+"mmol/L",
+"Random glucose",
+"3.0",
+"L",
+"(40-130)",
+"U/L",
+"Serum potassium",
+"140",
+"H",
+"ALP"
+]
+},
+{
+"file": "042.jpg",
+"condition": "poor",
+"seconds": 5.84,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+14,
+14
+],
+"range": [
+15,
+15
+],
+"test name": [
+15,
+15
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"Name Lena Fakenham",
+"MRN TEST-8150",
+"DOB 21 May 1980",
+"Sample taken 16 Sep 202600:35",
+"Magnesium",
+"H",
+"1.17",
+"Globulin",
+"mmol/L",
+"(0.70-1.00)",
+"28",
+"Albumin",
+"g/L",
+"20-35",
+"3.9",
+"Alkaline phosphatase",
+"g/dL",
+"(3.5-5.0)",
+"Creatinine",
+"42",
+"U/L",
+"(40-130)",
+"H",
+"1.87",
+"MCV",
+"mg/dL",
+"(0.70-1.30)",
+"Clotted",
+"Neutrophils",
+"fL",
+"(80-100)",
+"H",
+"Lymphocytes",
+"10.9",
+"x10^9/L",
+"(2.0-7.5)",
+"L",
+"Serum sodium",
+"0.9",
+"10^9/L",
+"(1.0-4.0)",
+"Total bilirubin",
+"137",
+"135-145)",
+"H",
+"Total protein",
+"24",
+"umol/L",
+"2-21",
+"Random glucose",
+"68",
+"g/L",
+"(60-80)",
+"-",
+"ALT(SGPT)",
+"2.7",
+"mmol/L",
+"(3.9-7.8)",
+"H",
+"Bicarbonate",
+"71",
+"U/L",
+"(7-56)",
+"H",
+"Calcium",
+"30",
+"mmol/L",
+"(22-28)",
+"L",
+"2.08",
+"2.70",
+"mmol/L",
+"2.12-2.62)"
+]
+},
+{
+"file": "044.jpg",
+"condition": "poor",
+"seconds": 5.19,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+12,
+12
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+12,
+13
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"TESTLEY PATHOLOGY",
+"Name Asha Fakenham",
+"MRN TEST-7328",
+"DOB 09 Sep 1954",
+"Sample taken 03 Dec2026 23:10",
+"Creatinine",
+"Potassium",
+"H",
+"127",
+"umol/L",
+"Platelets",
+"60-115",
+"4.3",
+"mmol/L",
+"Amylase",
+"L",
+"(3.5-5.0)",
+"134",
+"x10~9/L",
+"WBC",
+"150-400)",
+"61",
+"U/L",
+"Calcium",
+"28-100",
+"4.3",
+"10^9/L",
+"Haemoglobin",
+"(4.0-11.0)",
+"2.33",
+"mmol/L",
+"Lactate",
+"L",
+"(2.12-2.62)",
+"62",
+"g/L",
+"Total protein",
+"120-160",
+"2.0",
+"mmol/L",
+"Serum sodium",
+"(0.5-2.0)",
+"68",
+"g/L",
+"Lymphocytes",
+"60-80",
+"136",
+"mmol/L",
+"ALP",
+"135-145)",
+"2.8",
+"10^9/L",
+"Total bilirubin",
+"Haemolysed",
+"1.0-4.0)",
+"U/L",
+"Albumin",
+"40-130)",
+"0.7",
+"L",
+"(0.1-1.2)",
+"34",
+"g/L",
+"(35-50)"
+]
+},
+{
+"file": "046.jpg",
+"condition": "poor",
+"seconds": 7.05,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+7,
+7
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+12
+],
+"range": [
+13,
+13
+],
+"test name": [
+13,
+13
+]
+},
+"lines": [
+"MOCKFORD GENERALLABORATORY",
+"DOB 20 Jul 1943",
+"Sample taken 16 Oct 2026 23:45",
+"Name Mina Testley",
+"(2.0-7.5)",
+"MRN TEST-1454",
+"10^9/L",
+"0.6",
+"L",
+"0-5",
+"mg/L",
+"86",
+"Neutrophils",
+"H",
+"2.12-2.62)",
+"mmol/L",
+"2.12",
+"CRP",
+"2-21",
+"23",
+"umol/L",
+"Calcium",
+"H",
+"(0.0-0.1)",
+"10^9/L",
+"0.04",
+"Total bilirubin",
+"135-145",
+"mmol/L",
+"129",
+"Basophils",
+"L",
+"(3.9-7.8)",
+"mmol/L",
+"8.4",
+"10.9",
+"Serum sodium",
+"H",
+"(1.0-4.0)",
+"x10^9/L",
+"1.5",
+"Random glucose",
+"(3.5-5.0)",
+"mmol/L",
+"4.4",
+"Lymphocytes",
+"28-100)",
+"U/L",
+"61",
+"Potassium",
+"(0.70-1.00)",
+"mmol/L",
+"0.72",
+"Amylase",
+"(0.70-1.30)",
+"2.40",
+"Magnesium",
+"H",
+"7-56",
+"U/L",
+"H",
+"11",
+"Serum creatinine",
+"ALT"
+]
+},
+{
+"file": "048.jpg",
+"condition": "clean",
+"seconds": 6.0,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+8,
+8
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient: Lena Dummett Hosp No: TEST-3069",
+"DOB:12/06/1941",
+"Specimen collected 17/09/2026 03:05",
+"Magnesium",
+"0.56",
+"mmol/L *L*",
+"[0.70-1.00]",
+"C-reactive protein",
+"31",
+"mg/L *H*",
+"[0-5]",
+"Lymphocytes",
+"1.8",
+"10^9/L",
+"[1.0-4.0]",
+"Neutrophils",
+"1.6",
+"x10^9/L *L*",
+"[2.0-7.5]",
+"Total calcium",
+"2.17",
+"mmol/L",
+"[2.12-2.62]",
+"Albumin",
+"2.7",
+"*L*",
+"[3.5-5.0]",
+"Basophils",
+"0.04",
+"10^9/L",
+"[0.0-0.1]",
+"MCV",
+"84",
+"fL",
+"[80-100]",
+"Amylase",
+"61",
+"U/L",
+"[28-100]",
+"Lactate",
+"0.7",
+"mmol/L",
+"[0.5-2.0]",
+"Random glucose",
+"9.0",
+"mmoI/L *H*",
+"[3.9-7.8]",
+"K",
+"3.6",
+"mmol/L",
+"[3.5-5.0]"
+]
+},
+{
+"file": "050.jpg",
+"condition": "clean",
+"seconds": 6.24,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+9,
+9
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+12,
+12
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Testley Pathology",
+"Patient: Priya Fakenham Hosp No: TEST-4397 DOB: 14/10/1974",
+"Specimen collected 17/11/2026 15:20",
+"Bilirubin",
+"1.6",
+"mg/dL *H*",
+"[0.1-1.2]",
+"Magnesium",
+"0.71",
+"mmol/L",
+"[0.70-1.00]",
+"Chloride",
+"mmol/L",
+"[98-106]",
+"98",
+"Lymphocytes",
+"3.6",
+"x10^9/L",
+"[1.0-4.0]",
+"Hemoglobin",
+"<13.5",
+"g/dL",
+"[12.0-16.0]",
+"White cell count",
+"Insufficient",
+"x10^9/L",
+"[4.0-11.0]",
+"Random glucose",
+"10.4",
+"mmoI/L *H*",
+"[3.9-7.8]",
+"Platelet count",
+"205",
+"10^9/L",
+"[150-400]",
+"Basophils",
+"0.04",
+"10^9/L",
+"[0.0-0.1]",
+"ALT",
+"52",
+"U/L",
+"[7-56]",
+"Amylase",
+"61",
+"U/L",
+"[28-100]",
+"Na",
+"139",
+"mmol/L",
+"[135-145]"
+]
+},
+{
+"file": "052.jpg",
+"condition": "clean",
+"seconds": 7.23,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+3,
+3
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+15,
+15
+],
+"range": [
+15,
+15
+],
+"test name": [
+15,
+15
+]
+},
+"lines": [
+"Testley Pathology",
+"Patient: Lena Testley Hosp No: TEST-5984 DOB: 08/02/1961",
+"Specimen collected 21/10/2026 14:10",
+"Total protein",
+"68",
+"g/L",
+"[60-80]",
+"Na",
+"148",
+"mmol/L *H*",
+"[135-145]",
+"Chloride",
+"104",
+"mmol/L",
+"[98-106]",
+"Calcium",
+"8.9",
+"mg/dL",
+"[8.5-10.5]",
+"Bicarbonate",
+"<21",
+"mmol/L",
+"[22-28]",
+"Lymphocytes",
+"3.8",
+"10^9/L",
+"[1.0-4.0]",
+"Glucose",
+"5.3",
+"6.9",
+"mmol/L",
+"[3.9-7.8]",
+"ALT (SGPT)",
+"54",
+"U/L",
+"[7-56]",
+"Albumin",
+"37",
+"g/L",
+"[35-50]",
+"Platelets",
+"202",
+"10^9/L",
+"[150-400]",
+"Hemoglobin",
+"126",
+"g/L",
+"[120-160]",
+"Lactate",
+"1.9",
+"mmol/L",
+"[0.5-2.0]",
+"MCV",
+"87",
+"fL",
+"[80-100]",
+"Creatinine",
+"147",
+"umol/L *H*",
+"[60-115]",
+"Amylase",
+"61",
+"U/L",
+"[28-100]"
+]
+},
+{
+"file": "054.jpg",
+"condition": "clean",
+"seconds": 6.36,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+13,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient: Hugo Mockford Hosp No: TEST-5497 DOB: 18/01/1955",
+"Specimen collected 17/11/2026 00:35",
+"Albumin",
+"33",
+"g/L *L*",
+"[35-50]",
+"Platelets",
+"210",
+"x10^9/L",
+"[150-400]",
+"Total protein",
+"68",
+"g/L",
+"[60-80]",
+"Hemoglobin",
+"120",
+"g/L",
+"[120-160]",
+"Bicarbonate",
+"26",
+"mmol/L",
+"[22-28]",
+"Calcium",
+"2.63",
+"mmoI/L *H*",
+"[2.12-2.62]",
+"Chloride",
+"99",
+"mmol/L",
+"[98-106]",
+"Alkaline phosphatase",
+"53",
+"U/L",
+"[40-130]",
+"Magnesium",
+"0.81",
+"mmol/L",
+"[0.70-1.00]",
+"K",
+"5.1",
+"mmoI/L *H*",
+"[3.5-5.0]",
+"Serum creatinine",
+"1.40",
+"mg/dL *H*",
+"[0.70-1.30]",
+"Bilirubin",
+"29",
+"umoI/L *H*",
+"[2-21]",
+"WBC",
+"<10.7",
+"10^9/L",
+"[4.0-11.0]",
+"Globulin",
+"28",
+"g/L",
+"[20-35]"
+]
+},
+{
+"file": "056.jpg",
+"condition": "photo",
+"seconds": 5.03,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient: Hugo Fakenham Hosp No:TEST-3492DOB:21/12/1965",
+"Specimen collected 25/12/2026 15:20",
+"Total protein",
+"68",
+"g/L",
+"[60-80]",
+"Bicarbonate",
+"19",
+"mmol/L *L*",
+"[22-28]",
+"MCV",
+"99",
+"fL",
+"[80-100]",
+"White cell count",
+"9.3",
+"10^9/L",
+"[4.0-11.0]",
+"Serum sodium",
+"133",
+"*L*",
+"[135-145]",
+"Albumin",
+"22",
+"g/L*L*",
+"[35-50]",
+"Calcium",
+"2.53",
+"mmol/L",
+"[2.12-2.62]",
+"CRP",
+"57",
+"mg/L *H*",
+"[0-5]",
+"Basophils",
+"0.04",
+"10^9/L",
+"[0.0-0.1]",
+"Glucose",
+"8.2",
+"mmol/L *H*",
+"[3.9-7.8]",
+"ALT (SGPT)",
+"64",
+"83",
+"U/L *H*",
+"[7-56]",
+"Chloride",
+"113",
+"mmol/L *H*",
+"[98-106]"
+]
+},
+{
+"file": "058.jpg",
+"condition": "photo",
+"seconds": 5.06,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+11
+],
+"range": [
+11,
+11
+],
+"test name": [
+11,
+11
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient: Mina Testley Hosp No:TEST-8091 DOB:17 May 1975",
+"Specimen collected 05 Oct 2026 06:20",
+"mg/L *H*",
+"[0-5]",
+"6078",
+"CRP",
+"[0.0-0.1]",
+"0.04",
+"10^9/L",
+"Basophils",
+"[20-35]",
+"28",
+"g/L",
+"Globulin",
+"[8.5-10.5]",
+"9.7",
+"mg/dL",
+"Calcium",
+"[1.0-4.0]",
+"3.5",
+"x10^9/L",
+"Lymphocytes",
+"[98-106]",
+"98",
+"mmol/L",
+"Chloride",
+"[70-140]",
+"108",
+"mg/dL",
+"Glucose",
+"[2.0-7.5]",
+"8.2",
+"10^9/L *H*",
+"Neutrophils",
+"[40-130]",
+"U/L",
+"125",
+"ALP",
+"[60-115]",
+"134",
+"umol/L *H*",
+"Creatinine",
+"[3.5-5.0]",
+"4.8",
+"mmol/L",
+"K"
+]
+},
+{
+"file": "060.jpg",
+"condition": "photo",
+"seconds": 5.37,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+10,
+10
+],
+"decimal value": [
+5,
+5
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+12
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient:Tomas Testley Hosp No:TEST-3310 DOB:12 Nov 1984",
+"Specimen collected 16 Oct 2026 05:50",
+"Magnesium",
+"0.91",
+"mmol/L",
+"[0.70-1.00]",
+"MCV",
+"104",
+"fL*H*",
+"[80-100]",
+"Albumin",
+"33",
+"g/L*L*",
+"[35-50]",
+"Calcium",
+"2.21",
+"mmol/L",
+"[2.12-2.62]",
+"Bilirubin",
+"Clotted",
+"mol/L",
+"[2-21]",
+"Creatinine",
+"1.10",
+"mg/dL",
+"[0.70-1.30]",
+"ALT",
+"45",
+"U/L",
+"[7-56]",
+"Globulin",
+"28",
+"g/L",
+"[20-35]",
+"White cell count",
+"2.7",
+"10^9/L*L*",
+"[4.0-11.0]",
+"CRP",
+"45",
+"58",
+"mg/L *H*",
+"[0-5]",
+"K",
+"4.0",
+"mmol/L",
+"[3.5-5.0]",
+"Amylase",
+"61",
+"U/L",
+"[28-100]"
+]
+},
+{
+"file": "062.jpg",
+"condition": "photo",
+"seconds": 5.59,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+14,
+14
+],
+"range": [
+15,
+15
+],
+"test name": [
+15,
+15
+]
+},
+"lines": [
+"Testley Pathology",
+"Patient:Priya Fakenham Hosp No:TEST-4744 DOB:23 Jul 1960",
+"Specimen collected 19 Oct 202622:45",
+"Bicarbonate",
+"23",
+"mmol/L",
+"[22-28]",
+"Hemoglobin",
+"107",
+"g/L*L*",
+"[120-160]",
+"Lactate",
+"2.7",
+"mmol/L *H*",
+"[0.5-2.0]",
+"Na",
+"138",
+"mmol/L",
+"[135-145]",
+"Potassium",
+"mmol/L",
+"[3.5-5.0]",
+"4.4",
+"Total WBC count",
+"24.6",
+"10^9/L*H*",
+"[4.0-11.0]",
+"Globulin",
+"28",
+"g/L",
+"[20-35]",
+"Creatinine",
+"1.20",
+"mg/dL",
+"[0.70-1.30]",
+"381",
+"10^9/L",
+"[150-400]",
+"Platelets",
+"68",
+"g/L",
+"[60-80]",
+"Total protein",
+"ALT",
+"86",
+"U/L*H*",
+"[7-56]",
+"12.2",
+"mmol/L *H*",
+"[3.9-7.8]",
+"Glucose",
+"9.6",
+"[8.5-10.5]",
+"Calcium",
+"Insufficient g/dL",
+"[3.5-5.0]",
+"Albumin",
+"3.5",
+"x10^9/L",
+"[1.0-4.0]",
+"Lymphocytes"
+]
+},
+{
+"file": "064.jpg",
+"condition": "poor",
+"seconds": 4.98,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+1,
+1
+],
+"unit": [
+10,
+11
+],
+"range": [
+12,
+12
+],
+"test name": [
+11,
+12
+]
+},
+"lines": [
+"Testley Pathology",
+"Patient:Hugo Fakenham Hosp No:TEST-6718DOB:06/03/1968",
+"Specimen collected 16/11/202613:10",
+"[80-100]",
+"77",
+"fL*L*",
+"MCV",
+"[3.5-5.0]",
+"*L*",
+"2.8",
+"Albumin",
+"[1.0-4.0]",
+"2.4",
+"x109/L",
+"Lymphocytes",
+"[20-35]",
+"28",
+"g/L",
+"Globulin",
+"[120-160]",
+"123",
+"g/L",
+"Hemoglobin",
+"[40-130]",
+"75",
+"U/L",
+"ALP",
+"[0.5-2.0]",
+"0.9",
+"mmol/L",
+"Lactate",
+"[0.1-1.2]",
+"<0.9",
+"mg/dL",
+"Bilirubin",
+"[60-80]",
+"68",
+"g/L",
+"Total protein",
+"[98-106]",
+"98",
+"mmol/L",
+"Chloride",
+"[8.5-10.5]",
+"9.7",
+"mg/dL",
+"Total.calcium",
+"[70-140]",
+"120",
+"mg/dL",
+"Glucose"
+]
+},
+{
+"file": "066.jpg",
+"condition": "poor",
+"seconds": 6.0,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+0,
+1
+],
+"unit": [
+12,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Mockford General Laboratory",
+"Patient:Priya Mockford Hosp No:TEST-6631 DOB14 Dec 1975",
+"Specimen collected 14Dec 202607:35",
+"Albumin",
+"38",
+"B/L",
+"[35-50]",
+"Magnesium",
+"0.99",
+"mmol/L",
+"[0.70-1.00]",
+"Globulin",
+"28",
+"g/L",
+"[20-35]",
+"Bilirubin",
+"26",
+"umol/L*H",
+"[2-21]",
+"Platelets",
+"264",
+"10^9/L",
+"[150-400]",
+"ALP",
+"125",
+"U/L",
+"[40-130]",
+"Amylase",
+"61",
+"U/L",
+"[28-100]",
+"Chloride",
+"10S",
+"mmol/L",
+"[98-106]",
+"Lactate",
+"1.3",
+"mmol/L",
+"[0.5-2.0]",
+"Neutrophils",
+"5.8",
+"10^9/L",
+"[2.0-7.5]",
+"Potassium",
+"4.5",
+"mmol/L",
+"[3.5-5.0]",
+"Serum creatinine",
+"146",
+"190",
+"mol/LH*",
+"[60-115]",
+"Lymphocytes",
+"1.4",
+"10^9/L",
+"[1.0-4.0]",
+"MCV",
+"76",
+"fL'L'",
+"[80-100]"
+]
+},
+{
+"file": "068.jpg",
+"condition": "poor",
+"seconds": 5.01,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+11,
+11
+],
+"decimal value": [
+4,
+4
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+11,
+12
+],
+"range": [
+12,
+12
+],
+"test name": [
+12,
+12
+]
+},
+"lines": [
+"Testley Pathology",
+"Patient:Asha Testley Hosp No:TEST-1234 DOB:06/11/1952",
+"Specimen collected 11/12/202615:05",
+"Platelets",
+"CRP",
+"255",
+"10^9/L",
+"0",
+"[150-400]",
+"Total protein",
+"mg/L",
+"68",
+"[0-5]",
+"Random glucose",
+"g/L",
+"4.8",
+"[60-80]",
+"Magnesium",
+"mmol/L",
+"0.75",
+"[3.9-7.8]",
+"ALT(SGPT)",
+"mmol/L",
+"Chloride",
+"33",
+"[0.70-1.00]",
+"U/L",
+"94",
+"[7-56]",
+"Globulin",
+"mmol/LL",
+"28",
+"[98-106]",
+"Calcium",
+"g/L",
+"2.57",
+"[20-35]",
+"Bicarbonate",
+"mmol/L",
+"23",
+"[2.12-2.62]",
+"Bilirubin",
+"mmol/L",
+"1.1",
+"[22-28]",
+"Lymphocytes",
+"mg/dL",
+"Haemolysed10^9/L",
+"[0.1-1.2]",
+"[1.0-4.0]"
+]
+},
+{
+"file": "070.jpg",
+"condition": "poor",
+"seconds": 6.83,
+"fields": {
+"name": [
+1,
+1
+],
+"record number": [
+1,
+1
+],
+"value": [
+13,
+13
+],
+"decimal value": [
+6,
+6
+],
+"less-than value": [
+0,
+0
+],
+"unit": [
+9,
+14
+],
+"range": [
+14,
+14
+],
+"test name": [
+14,
+14
+]
+},
+"lines": [
+"Testley Pathology",
+"PatientAsha Fakenham Hosp No:TEST-5776 DOB:14/07/1957",
+"Specimen collected 22/12/202606:10",
+"[3.9-7.8]",
+"8.2",
+"mmoVL*H*",
+"Random glucose",
+"[28-100]",
+"U/L",
+"61",
+"Amylase",
+"[12.0-16.0]",
+"8.5",
+"g/dL*L*",
+"Haemoglobin",
+"[40-130]",
+"U/L",
+"Alkaline phosphatase",
+"74",
+"[22-28]",
+"20",
+"mmoVL*L*",
+"Bicarbonate",
+"[80-100]",
+"81",
+"fL",
+"MCV",
+"[3.5-5.0]",
+"3.4",
+"mmoVL*L*",
+"Serum potassium",
+"[0.70-1.30]",
+"1.24",
+"mg/dL",
+"Serum creatinine",
+"[0.0-0.1]",
+"0.04",
+"10^9/L",
+"Basophils",
+"[7-56]",
+"68",
+"U/L*H*",
+"ALT(SGPT)",
+"[0.1-1.2]",
+"0.7",
+"mg/dL",
+"Bilirubin",
+"[150-400]",
+"137",
+"x10^9/L*L*",
+"Platelets",
+"[98-106]",
+"99",
+"mmolL",
+"Chloride",
+"mmoVL*L*",
+"[135-145]",
+"Sodium",
+"132"
+]
+}
+]
+}

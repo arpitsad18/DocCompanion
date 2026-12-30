@@ -25,6 +25,9 @@ extension type Patient(Rec r) implements Object {
   PatientStatus get status => PatientStatus.values.byName(r['status'] as String);
   Severity get severity => Severity.values.byName(r['severity'] as String);
 
+  /// When this field last changed or was confirmed; null if nobody knows.
+  DateTime? reviewed(String field) => r['${field}_at'] == null ? null : _d(r['${field}_at']);
+
   String get initials {
     final p = name.trim().split(RegExp(r'\s+')).where((s) => s.isNotEmpty).toList();
     if (p.isEmpty) return '?';
@@ -248,6 +251,35 @@ extension type Task(Rec r) implements Object {
   DateTime? get due => r['due'] == null ? null : _d(r['due']);
   bool get urgent => r['urgent'] == 1;
   bool get done => r['done'] != null;
+  DateTime? get doneAt => r['done'] == null ? null : _d(r['done']);
+  DateTime get created => _d(r['created']);
+
+  /// Whose job it is. Null: nobody has said.
+  String? get owner => r['owner'] as String?;
+
+  /// When the owner said they had it.
+  DateTime? get ack => r['ack'] == null ? null : _d(r['ack']);
+
+  /// The result this job is waiting for, as a lab test key.
+  String? get test => r['test'] as String?;
+
+  /// `sent` or `notdone`. Null: nobody has said either way.
+  String? get state => r['state'] as String?;
+  DateTime? get stateAt => r['state_at'] == null ? null : _d(r['state_at']);
+  String? get reason => r['reason'] as String?;
+}
+
+enum HandoverStatus { draft, given, accepted }
+
+extension type Handover(Rec r) implements Object {
+  String get id => r['id'] as String;
+  String? get giver => r['giver'] as String?;
+  String? get receiver => r['receiver'] as String?;
+  HandoverStatus get status => HandoverStatus.values.byName(r['status'] as String);
+  DateTime? get given => r['given'] == null ? null : _d(r['given']);
+  DateTime? get accepted => r['accepted'] == null ? null : _d(r['accepted']);
+  DateTime get created => _d(r['created']);
+  DateTime get updated => _d(r['updated']);
 }
 
 enum Urgency {

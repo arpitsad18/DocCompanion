@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/forms.dart';
+import '../../core/session.dart';
 import '../../data/db.dart';
 import '../../data/models.dart';
+import '../ward/ward_model.dart';
 
 const specialties = [
   'Cardiology', 'Respiratory', 'Gastroenterology', 'Neurology', 'Nephrology', 'Endocrinology', 'Infectious disease', 'Haematology', //
@@ -39,7 +41,7 @@ Future<String?> editTask(BuildContext context, {Task? t, String? patientId}) => 
       table: 'tasks',
       title: t == null ? 'New job' : 'Edit job',
       deleteNoun: 'job',
-      initial: t?.r ?? {'patient_id': patientId, 'urgent': 0},
+      initial: t?.r ?? {'patient_id': patientId, 'urgent': 0, 'owner': context.session.settings.me},
       fields: const [
         F.text('title', 'What needs doing', required: true, suggestions: [
           'Chase bloods', 'Chase imaging report', 'Repeat potassium', 'Take blood cultures', 'Discharge summary', 'Update family', 'Review after fluids', 'Prescribe usual medicines', //
@@ -47,7 +49,18 @@ Future<String?> editTask(BuildContext context, {Task? t, String? patientId}) => 
         F.patient(),
         F.toggle('urgent', 'Urgent'),
         F.moment('due', 'Due', optional: true),
+        F.text('owner', 'Whose job'),
       ],
+      beforeSave: (v) {
+        final who = (v['owner'] as String?)?.trim() ?? '';
+        final me = context.session.settings;
+        return {
+          ...v,
+          // An edited title may be waiting for a different test, or none.
+          'test': testIn(v['title'] as String? ?? '')?.key,
+          if (who != (t?.owner ?? '')) 'ack': who.isNotEmpty && me.isMe(who) ? DateTime.now() : null,
+        };
+      },
     );
 
 Future<String?> editConsult(BuildContext context, {Consult? c, String? patientId}) => editRecord(

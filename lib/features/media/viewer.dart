@@ -9,6 +9,7 @@ import '../../core/share.dart';
 import '../../core/ui.dart';
 import '../../data/db.dart';
 import '../../data/models.dart';
+import '../scan/scan_page.dart';
 import 'image_tools.dart';
 import 'vault_image.dart';
 
@@ -162,7 +163,10 @@ class _ViewerPageState extends State<ViewerPage> {
                         if (_window) _windowPanel(context),
                         Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
                           for (final (icon, label, act) in [
-                            (Icons.tonality, 'Window', () => setState(() => _window = !_window)),
+                            if (m.category == Category.bloods || m.category == Category.document)
+                              (Icons.document_scanner_outlined, 'Read', () => push(context, ScanPage(mediaId: m.id, kind: m.category == Category.bloods ? SheetKind.lab : SheetKind.history, patientId: m.patientId)))
+                            else
+                              (Icons.tonality, 'Window', () => setState(() => _window = !_window)),
                             (Icons.edit_outlined, 'Details', () => editMedia(context, m)),
                             (Icons.format_paint_outlined, 'Redact', () => push(context, RedactPage(media: m))),
                             (Icons.ios_share, 'Share', () => _share(m)),

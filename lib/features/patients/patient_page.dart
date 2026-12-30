@@ -18,6 +18,8 @@ import '../notes/note_editor.dart';
 import '../voice/record_page.dart';
 import '../voice/recording_page.dart';
 import '../work/tiles.dart';
+import '../ward/job_sheet.dart';
+import '../ward/ward_tab.dart' show addResults;
 import 'labs_view.dart';
 import 'patient_forms.dart';
 
@@ -121,7 +123,10 @@ Future<void> deletePatient(Session s, String id, {required bool everything}) asy
     for (final t in [...linked, 'recordings', 'media']) {
       db.run(everything ? 'DELETE FROM $t WHERE patient_id = ?' : 'UPDATE $t SET patient_id = NULL WHERE patient_id = ?', [id], table: t);
     }
+    // Results and handovers mean nothing without the patient, so neither is ever kept.
     db.run('DELETE FROM labs WHERE patient_id = ?', [id], table: 'labs');
+    db.run('DELETE FROM handover_items WHERE patient_id = ?', [id], table: 'handover_items');
+    db.run('DELETE FROM handovers WHERE id NOT IN (SELECT handover_id FROM handover_items)', const [], table: 'handovers');
     db.run('DELETE FROM kv WHERE id = ?', ['handover.$id'], table: 'kv');
     db.delete('patients', id);
   });
@@ -185,8 +190,8 @@ class _Header extends StatelessWidget {
               (Icons.mic_none, 'Record', () => push(context, RecordPage(patientId: p.id))),
               (Icons.assignment_outlined, 'History', () => startHistory(context, patientId: p.id)),
               (Icons.edit_note, 'Note', () => openNote(context, patientId: p.id, kind: NoteKind.soap)),
-              (Icons.bloodtype_outlined, 'Results', () => push(context, LabEntryPage(patient: p), dialog: true)),
-              (Icons.check_box_outlined, 'Job', () => editTask(context, patientId: p.id)),
+              (Icons.bloodtype_outlined, 'Results', () => addResults(context, p)),
+              (Icons.check_box_outlined, 'Job', () => addJob(context, patient: p)),
               (Icons.forum_outlined, 'Consult', () => editConsult(context, patientId: p.id)),
             ])
               Padding(

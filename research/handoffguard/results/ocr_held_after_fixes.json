@@ -1,0 +1,2629 @@
+{
+ "tally": {
+  "upright": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "name": {
+   "clean": {
+    "right": 31,
+    "wrong": 1
+   },
+   "all": {
+    "right": 95,
+    "wrong": 1
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "record number": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 95,
+    "missed": 1
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 31,
+    "missed": 1
+   }
+  },
+  "date of birth": {
+   "clean": {
+    "right": 30,
+    "missed": 2
+   },
+   "all": {
+    "right": 93,
+    "missed": 3
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 31,
+    "missed": 1
+   }
+  },
+  "collected": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 94,
+    "missed": 2
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 30,
+    "missed": 2
+   }
+  },
+  "result: plain": {
+   "clean": {
+    "right": 193,
+    "held": 17,
+    "missed": 4
+   },
+   "all": {
+    "right": 519,
+    "held": 114,
+    "missed": 7
+   },
+   "photo": {
+    "right": 201,
+    "held": 12,
+    "missed": 3
+   },
+   "poor": {
+    "right": 125,
+    "held": 85
+   }
+  },
+  "result: unsupported": {
+   "clean": {
+    "listed": 39,
+    "not listed": 9
+   },
+   "all": {
+    "listed": 114,
+    "not listed": 30
+   },
+   "photo": {
+    "listed": 39,
+    "not listed": 9
+   },
+   "poor": {
+    "listed": 36,
+    "not listed": 12
+   }
+  },
+  "result: lessthan": {
+   "clean": {
+    "held": 6,
+    "missed": 1
+   },
+   "all": {
+    "held": 28,
+    "missed": 1
+   },
+   "photo": {
+    "held": 12
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: comment": {
+   "clean": {
+    "held": 13
+   },
+   "all": {
+    "held": 32
+   },
+   "photo": {
+    "held": 8
+   },
+   "poor": {
+    "held": 11
+   }
+  },
+  "result: hand": {
+   "clean": {
+    "held": 7
+   },
+   "all": {
+    "held": 28
+   },
+   "photo": {
+    "held": 11
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: nounit": {
+   "clean": {
+    "held": 10
+   },
+   "all": {
+    "held": 28
+   },
+   "photo": {
+    "held": 8
+   },
+   "poor": {
+    "held": 10
+   }
+  },
+  "result: struck": {
+   "clean": {
+    "held": 11
+   },
+   "all": {
+    "held": 28,
+    "missed": 1
+   },
+   "photo": {
+    "held": 9,
+    "missed": 1
+   },
+   "poor": {
+    "held": 8
+   }
+  },
+  "extra rows": {
+   "photo": {
+    "held": 1
+   },
+   "all": {
+    "held": 1
+   }
+  },
+  "history: handwritten": {
+   "clean": {
+    "held": 16
+   },
+   "all": {
+    "held": 50
+   },
+   "photo": {
+    "held": 17
+   },
+   "poor": {
+    "held": 17
+   }
+  },
+  "history: printed": {
+   "clean": {
+    "right": 39,
+    "held": 4
+   },
+   "all": {
+    "right": 75,
+    "held": 48,
+    "missed": 1
+   },
+   "photo": {
+    "held": 5,
+    "right": 35
+   },
+   "poor": {
+    "held": 39,
+    "missed": 1,
+    "right": 1
+   }
+  },
+  "history: blank": {
+   "clean": {
+    "right": 5
+   },
+   "all": {
+    "right": 17,
+    "held": 1
+   },
+   "photo": {
+    "held": 1,
+    "right": 6
+   },
+   "poor": {
+    "right": 6
+   }
+  }
+ },
+ "ms": [
+  2776,
+  2890,
+  2918,
+  2921,
+  2928,
+  2979,
+  2980,
+  3006,
+  3008,
+  3014,
+  3018,
+  3031,
+  3053,
+  3058,
+  3065,
+  3086,
+  3092,
+  3134,
+  3155,
+  3161,
+  3165,
+  3166,
+  3172,
+  3172,
+  3208,
+  3240,
+  3247,
+  3254,
+  3298,
+  3300,
+  3310,
+  3321,
+  3323,
+  3330,
+  3341,
+  3346,
+  3350,
+  3352,
+  3365,
+  3367,
+  3416,
+  3424,
+  3426,
+  3442,
+  3445,
+  3488,
+  3498,
+  3499,
+  3511,
+  3516,
+  3579,
+  3584,
+  3606,
+  3632,
+  3657,
+  3668,
+  3678,
+  3682,
+  3692,
+  3723,
+  3739,
+  3766,
+  3855,
+  3904,
+  3951,
+  3967,
+  3973,
+  3997,
+  4052,
+  4072,
+  4081,
+  4084,
+  4086,
+  4139,
+  4207,
+  4312,
+  4327,
+  4561,
+  4659,
+  4704,
+  4720,
+  4769,
+  4842,
+  4934,
+  5102,
+  5206,
+  5349,
+  5366,
+  5386,
+  5502,
+  5514,
+  5564,
+  5587,
+  5689,
+  5888,
+  6058
+ ],
+ "pages": [
+  {
+   "file": "000.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 4312,
+   "notes": [
+    "name\tright\tFarah Placeholder → Farah Placeholder",
+    "record number\tright\tTEST-8243 → TEST-8243",
+    "date of birth\tright\t1960-12-14 → 1960-12-14",
+    "collected\tright\t2026-09-21T08:35 → 2026-09-21T08:35",
+    "result: plain\tright\tNa 144 mmol/L → 144 mmol/L",
+    "result: plain\tright\tMagnesium 0.73 mmol/L → 0.73 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: lessthan\theld\tBicarbonate <19 mmol/L → <19 mmol/L bound",
+    "result: plain\tright\tHaemoglobin 61 g/L → 61 g/L",
+    "result: plain\theld\tC-reactive protein 1 mg/L → 1 mg/L decimal",
+    "result: plain\tright\tALT 35 U/L → 35 U/L",
+    "result: plain\tright\tMCV 94 fL → 94 fL",
+    "result: comment\theld\tWBC Haemolysed x10^9/L →  - noValue+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L"
+   ]
+  },
+  {
+   "file": "001.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 4081,
+   "notes": [
+    "name\tright\tNoor Notreal → Noor Notreal",
+    "record number\tright\tTEST-2018 → TEST-2018",
+    "date of birth\tright\t1957-05-19 → 1957-05-19",
+    "collected\tright\t2026-10-01T09:05 → 2026-10-01T09:05",
+    "result: plain\tright\tWhite cell count 14.8 10^9/L → 14.8 10^9/L",
+    "result: plain\tright\tMCV 91 fL → 91 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMagnesium 0.39 mmol/L → 0.39 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tTotal bilirubin 39 umol/L → 39 umol/L",
+    "result: hand\theld\tNeutrophils 10.7 x10^9/L → 10.7 10^9/L pen",
+    "result: plain\tright\tLactate 1.6 mmol/L → 1.6 mmol/L",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: plain\tright\tALP 106 U/L → 106 U/L",
+    "result: plain\tright\tHaemoglobin 137 g/L → 137 g/L",
+    "result: comment\theld\tNa Haemolysed mmol/L →  - noValue+noUnit"
+   ]
+  },
+  {
+   "file": "002.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 3973,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-3300 → TEST-3300",
+    "date of birth\tright\t1994-10-09 → 1994-10-09",
+    "collected\tright\t2026-10-11T07:35 → 2026-10-11T07:35",
+    "result: plain\theld\tC-reactive protein 12 mg/L → 12 mg/L decimal",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tK 4.7 mmol/L → 4.7 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.53 mg/dL → 1.53 mg/dL",
+    "result: plain\tright\tAlkaline phosphatase 90 U/L → 90 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tMagnesium 0.59  → 0.59 - noUnit",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: plain\tright\tLymphocytes 1.4 10^9/L → 1.4 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tPlatelet count 189 x10^9/L → 189 10^9/L",
+    "result: plain\tright\tAlbumin 4.2 g/dL → 4.2 g/dL",
+    "result: plain\tright\tTotal calcium 10.3 mg/dL → 10.3 mg/dL",
+    "result: plain\tright\tNeutrophils 5.3 10^9/L → 5.3 10^9/L",
+    "result: plain\tright\tNa 138 mmol/L → 138 mmol/L"
+   ]
+  },
+  {
+   "file": "003.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 5206,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-5172 → TEST-5172",
+    "date of birth\tright\t1968-02-26 → 1968-02-26",
+    "collected\tright\t2026-09-18T16:45 → 2026-09-18T16:45",
+    "result: plain\tright\tTotal bilirubin 0.1 mg/dL → 0.1 mg/dL",
+    "result: nounit\theld\tK 3.2  → 3.2 - noUnit",
+    "result: plain\tright\tAlbumin 32 g/L → 32 g/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSodium 138 mmol/L → 138 mmol/L",
+    "result: comment\theld\tChloride Haemolysed mmol/L →  - noValue+noUnit",
+    "result: plain\theld\tTotal WBC count 8.3 x10^9/L → 8.3 - noValue+noUnit",
+    "result: plain\tright\tALT 48 U/L → 48 U/L",
+    "result: lessthan\theld\tMagnesium <0.84 mmol/L → <0.84 mmol/L bound",
+    "result: plain\tright\tHemoglobin 14.3 g/dL → 14.3 g/dL",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\tright\tLactate 2.0 mmol/L → 2.0 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMCV 65 fL → 65 fL",
+    "result: plain\tright\tTotal calcium 8.8 mg/dL → 8.8 mg/dL"
+   ]
+  },
+  {
+   "file": "004.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 3240,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-1940 → TEST-1940",
+    "date of birth\tright\t1938-10-14 → 1938-10-14",
+    "collected\tright\t2026-10-19T22:20 → 2026-10-19T22:20",
+    "result: plain\tright\tK 2.3 mmol/L → 2.3 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tNeutrophils 13.6 x10^9/L → 13.6 10^9/L",
+    "result: plain\tright\tTotal WBC count 11.1 10^9/L → 11.1 10^9/L",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 12 U/L → 12 U/L",
+    "result: plain\tright\tLymphocytes 1.1 x10^9/L → 1.1 10^9/L",
+    "result: plain\tright\tPlatelets 211 10^9/L → 211 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tCreatinine 2.55 mg/dL → 2.55 mg/dL",
+    "result: struck\theld\tBicarbonate 22 mmol/L → 22  29 mmol/L twoNumbers+pen",
+    "result: plain\tright\tAlbumin 3.0 g/dL → 3.0 g/dL",
+    "result: plain\tright\tALT (SGPT) 22 U/L → 22 U/L"
+   ]
+  },
+  {
+   "file": "005.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 3341,
+   "notes": [
+    "name\tright\tFarah Placeholder → Farah Placeholder",
+    "record number\tright\tTEST-9867 → TEST-9867",
+    "date of birth\tright\t1979-02-06 → 1979-02-06",
+    "collected\tright\t2026-11-01T07:10 → 2026-11-01T07:10",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCalcium 9.1 mg/dL → 9.1 mg/dL",
+    "result: plain\theld\tCRP 21 mg/L → 21 mg/L decimal",
+    "result: plain\tright\tRandom glucose 205 mg/dL → 205 mg/dL",
+    "result: nounit\theld\tPlatelets 104  → 104 - noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWBC 5.9 10^9/L → 5.9 10^9/L",
+    "result: struck\theld\tALT (SGPT) 80 U/L → 80  104 U/L twoNumbers+pen",
+    "result: plain\tright\tSerum sodium 135 mmol/L → 135 mmol/L",
+    "result: plain\tright\tSerum creatinine 0.39 mg/dL → 0.39 mg/dL",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tLactate 2.6 mmol/L → 2.6 mmol/L",
+    "result: plain\tright\tMCV 90 fL → 90 fL"
+   ]
+  },
+  {
+   "file": "006.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 3172,
+   "notes": [
+    "name\tright\tSamir Placeholder → Samir Placeholder",
+    "record number\tright\tTEST-5914 → TEST-5914",
+    "date of birth\tright\t1976-02-12 → 1976-02-12",
+    "collected\tright\t2026-10-05T05:20 → 2026-10-05T05:20",
+    "result: nounit\theld\tHemoglobin 123  → 123 - noUnit",
+    "result: plain\tright\tLactate 2.5 mmol/L → 2.5 mmol/L",
+    "result: plain\tright\tPlatelets 335 10^9/L → 335 10^9/L",
+    "result: plain\tright\tMagnesium 0.94 mmol/L → 0.94 mmol/L",
+    "result: plain\tright\tALT 22 U/L → 22 U/L",
+    "result: comment\theld\tAlbumin Clotted g/dL →  g/dL noValue",
+    "result: plain\tright\tCreatinine 2.15 mg/dL → 2.15 mg/dL",
+    "result: plain\tright\tMCV 102 fL → 102 fL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLymphocytes 3.4 10^9/L → 3.4 10^9/L",
+    "result: plain\tright\tCalcium 8.2 mg/dL → 8.2 mg/dL",
+    "result: plain\tright\tNeutrophils 12.4 x10^9/L → 12.4 10^9/L",
+    "result: plain\tright\tSodium 139 mmol/L → 139 mmol/L",
+    "result: plain\tright\tALP 100 U/L → 100 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L"
+   ]
+  },
+  {
+   "file": "007.jpg",
+   "layout": "twocolumn",
+   "condition": "clean",
+   "ms": 3352,
+   "notes": [
+    "name\tright\tIngrid Specimen → Ingrid Specimen",
+    "record number\tright\tTEST-6885 → TEST-6885",
+    "date of birth\tright\t1999-03-02 → 1999-03-02",
+    "collected\tright\t2026-12-19T06:05 → 2026-12-19T06:05",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: hand\theld\tK 4.0 mmol/L → 4.0 mmol/L pen",
+    "result: lessthan\theld\tMagnesium <0.87 mmol/L → <0.87 mmol/L bound",
+    "result: plain\tright\tALT 61 U/L → 61 U/L",
+    "result: plain\tright\tBicarbonate 14 mmol/L → 14 mmol/L",
+    "result: plain\theld\tCRP 51 mg/L → 51 mg/L decimal",
+    "result: plain\tright\tSerum creatinine 64 µmol/L → 64 umol/L",
+    "result: plain\tright\tMCV 92 fL → 92 fL",
+    "result: plain\tright\tGlucose 99 mg/dL → 99 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALP 113 U/L → 113 U/L",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L"
+   ]
+  },
+  {
+   "file": "008.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3442,
+   "notes": [
+    "name\tright\tIngrid Fictiva → Ingrid Fictiva",
+    "record number\tright\tTEST-2785 → TEST-2785",
+    "date of birth\tright\t1993-08-04 → 1993-08-04",
+    "collected\tright\t2026-12-01T18:35 → 2026-12-01T18:35",
+    "result: plain\tright\tALP 136 U/L → 136 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tCreatinine 1.19 mg/dL → 1.19 mg/dL",
+    "result: plain\tright\tMCV 92 fL → 92 fL",
+    "result: plain\tright\tBicarbonate 17 mmol/L → 17 mmol/L",
+    "result: plain\tright\tLactate 1.6 mmol/L → 1.6 mmol/L",
+    "result: hand\theld\tTotal WBC count 12.9 x10^9/L → 12.9 10^9/L pen",
+    "result: plain\tright\tChloride 100 mmol/L → 100 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHb 99 g/L → 99 g/L",
+    "result: plain\tright\tGlucose 9.4 mmol/L → 9.4 mmol/L"
+   ]
+  },
+  {
+   "file": "009.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3350,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-6588 → TEST-6588",
+    "date of birth\tright\t1982-05-05 → 1982-05-05",
+    "collected\tright\t2026-11-05T12:05 → 2026-11-05T12:05",
+    "result: plain\tright\tTotal WBC count 11.9 x10^9/L → 11.9 10^9/L",
+    "result: plain\tright\tSerum creatinine 139 umol/L → 139 umol/L",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L",
+    "result: struck\theld\tK 4.2 mmol/L → 4.2 mmol/L pen",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: plain\tright\tBicarbonate 27 mmol/L → 27 mmol/L",
+    "result: plain\tright\tNa 136 mmol/L → 136 mmol/L",
+    "result: plain\tright\tAlbumin 39 g/L → 39 g/L",
+    "result: plain\tright\tTotal calcium 9.2 mg/dL → 9.2 mg/dL",
+    "result: hand\theld\tBilirubin 0.4 mg/dL → 0.4 mg/dL pen",
+    "result: plain\tright\tALT (SGPT) 71 U/L → 71 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNeutrophils 0.6 10^9/L → 0.6 10^9/L"
+   ]
+  },
+  {
+   "file": "010.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 5102,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-6778 → TEST-6778",
+    "date of birth\tright\t1995-06-16 → 1995-06-16",
+    "collected\tright\t2026-11-17T13:10 → 2026-11-17T13:10",
+    "result: hand\theld\tRandom glucose 34 mg/dL →  mg/dL noValue",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tMCV 92 fL → 92 fL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: lessthan\theld\tTotal bilirubin <1.3 mg/dL → <1.3 mg/dL bound",
+    "result: plain\tright\tNa 149 mmol/L → 149 mmol/L",
+    "result: plain\tright\tLymphocytes 0.9 x10^9/L → 0.9 10^9/L",
+    "result: plain\tright\tHb 107 g/L → 107 g/L",
+    "result: struck\theld\tMagnesium 0.81 mmol/L → 0.81 mmol/L pen",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tALT (SGPT) 48 U/L → 48 U/L"
+   ]
+  },
+  {
+   "file": "011.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 5587,
+   "notes": [
+    "name\tright\tNoor Notreal → Noor Notreal",
+    "record number\tright\tTEST-3865 → TEST-3865",
+    "date of birth\tright\t1988-09-20 → 1988-09-20",
+    "collected\tright\t2026-12-22T11:45 → 2026-12-22T11:45",
+    "result: nounit\theld\tPlatelets 273  → 273 - noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tPotassium 4.2 mmol/L → 4.2 mmol/L",
+    "result: plain\tright\tCalcium 2.33 mmol/L → 2.33 mmol/L",
+    "result: plain\tright\tSerum creatinine 2.39 mg/dL → 2.39 mg/dL",
+    "result: plain\tright\tHemoglobin 13.2 g/dL → 13.2 g/dL",
+    "result: plain\tright\tMagnesium 0.94 mmol/L → 0.94 mmol/L",
+    "result: hand\theld\tChloride 95 mmol/L →  mmol/L noValue",
+    "result: plain\tright\tALT 88 U/L → 88 U/L",
+    "result: plain\tright\tLymphocytes 1.8 x10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tAlbumin 29 g/L → 29 g/L",
+    "result: plain\tright\tNeutrophils 2.7 10^9/L → 2.7 10^9/L",
+    "result: plain\tright\tLactate 0.1 mmol/L → 0.1 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "012.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3904,
+   "notes": [
+    "name\tright\tNoor Placeholder → Noor Placeholder",
+    "record number\tright\tTEST-9123 → TEST-9123",
+    "date of birth\tright\t1980-01-16 → 1980-01-16",
+    "collected\tright\t2026-12-06T09:05 → 2026-12-06T09:05",
+    "result: plain\tright\tALT 51 U/L → 51 U/L",
+    "result: nounit\theld\tNeutrophils 5.6  → 5.6 - noUnit",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: comment\theld\tChloride Clotted mmol/L →  mmol/L noValue",
+    "result: plain\tright\tSerum creatinine 1.09 mg/dL → 1.09 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNa 145 mmol/L → 145 mmol/L",
+    "result: plain\tright\tMagnesium 0.86 mmol/L → 0.86 mmol/L",
+    "result: plain\tright\tLactate 2.5 mmol/L → 2.5 mmol/L",
+    "result: plain\tright\tGlucose 8.3 mmol/L → 8.3 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 98 U/L → 98 U/L"
+   ]
+  },
+  {
+   "file": "013.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3321,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-3229 → TEST-3229",
+    "date of birth\tright\t1996-11-08 → 1996-11-08",
+    "collected\tright\t2026-10-14T10:50 → 2026-10-14T10:50",
+    "result: plain\tright\tAlbumin 38 g/L → 38 g/L",
+    "result: plain\tright\tNeutrophils 11.1 x10^9/L → 11.1 10^9/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tCreatinine 1.42 mg/dL → 1.42 mg/dL",
+    "result: plain\tright\tMCV 96 fL → 96 fL",
+    "result: plain\tright\tLymphocytes 0.8 x10^9/L → 0.8 10^9/L",
+    "result: plain\tright\tSerum sodium 152 mmol/L → 152 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWhite cell count 11.8 10^9/L → 11.8 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: lessthan\theld\tCRP <0 mg/L → <0 mg/L bound+decimal",
+    "result: struck\theld\tCalcium 9.2 mg/dL → 9.2  12.0 mg/dL twoNumbers",
+    "result: nounit\theld\tBilirubin 23  → 23 - noUnit"
+   ]
+  },
+  {
+   "file": "014.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3584,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-6440 → TEST-6440",
+    "date of birth\tright\t1957-04-26 → 1957-04-26",
+    "collected\tright\t2026-10-07T15:20 → 2026-10-07T15:20",
+    "result: plain\tright\tRandom glucose 8.1 mmol/L → 8.1 mmol/L",
+    "result: lessthan\theld\tCalcium <8.8 mg/dL → <8.8 mg/dL bound",
+    "result: plain\tright\tPotassium 4.2 mmol/L → 4.2 mmol/L",
+    "result: plain\tright\tAlbumin 3.3 g/dL → 3.3 g/dL",
+    "result: comment\theld\tChloride Haemolysed mmol/L →  - noValue+noUnit",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: plain\tright\tWhite cell count 8.9 x10^9/L → 8.9 10^9/L",
+    "result: plain\tright\tALP 145 U/L → 145 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum creatinine 117 umol/L → 117 umol/L",
+    "result: plain\tright\tNeutrophils 7.1 10^9/L → 7.1 10^9/L",
+    "result: plain\tright\tHemoglobin 98 g/L → 98 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "015.jpg",
+   "layout": "twocolumn",
+   "condition": "photo",
+   "ms": 3346,
+   "notes": [
+    "name\tright\tBeatriz Notreal → Beatriz Notreal",
+    "record number\tright\tTEST-3576 → TEST-3576",
+    "date of birth\tright\t1986-03-03 → 1986-03-03",
+    "collected\tright\t2026-09-26T23:20 → 2026-09-26T23:20",
+    "result: comment\theld\tNeutrophils Insufficient x10^9/L →  - noValue+noUnit",
+    "result: plain\tright\tTotal WBC count 13.3 10^9/L → 13.3 10^9/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal+pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tBicarbonate 20 mmol/L → 20 mmol/L",
+    "result: plain\tright\tAlbumin 4.0 g/dL → 4.0 g/dL",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tK 2.8 mmol/L → 2.8 mmol/L",
+    "result: plain\tright\tTotal calcium 9.1 mg/dL → 9.1 mg/dL",
+    "result: plain\tright\tRandom glucose 104 mg/dL → 104 mg/dL",
+    "result: lessthan\theld\tLactate <1.2 mmol/L → <1.2 mmol/L bound",
+    "result: hand\theld\tLymphocytes 2.6 x10^9/L → 2.6 10^9/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMCV 94 fL → 94 fL"
+   ]
+  },
+  {
+   "file": "016.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 2928,
+   "notes": [
+    "name\tright\tCallum Placeholder → Callum Placeholder",
+    "record number\tright\tTEST-5681 → TEST-5681",
+    "date of birth\tright\t1994-06-16 → 1994-06-16",
+    "collected\tright\t2026-10-14T08:35 → 2026-10-14T08:35",
+    "result: plain\tright\tChloride 97 mmol/L → 97 mmol/L",
+    "result: plain\theld\tSerum potassium 3.8 mmol/L → 3.8 mmol/L pen",
+    "result: plain\tright\tLactate 2.8 mmol/L → 2.8 mmol/L",
+    "result: plain\theld\tPlatelets 320 x10^9/L → 320 10^9/L pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tLymphocytes 1.4 10^9/L → 1.4 10^9/L faint",
+    "result: plain\theld\tTotal WBC count 7.8 10^9/L → 7.8 10^9/L pen",
+    "result: comment\theld\tSerum creatinine Insufficient mg/dL →  - noValue+noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tCRP 73 mg/L → 73 mg/L decimal",
+    "result: plain\tright\tMagnesium 0.75 mmol/L → 0.75 mmol/L"
+   ]
+  },
+  {
+   "file": "017.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 3008,
+   "notes": [
+    "name\tright\tBeatriz Specimen → Beatriz Specimen",
+    "record number\tmissed\tTEST-4276 → nothing",
+    "date of birth\tmissed\t1957-09-19 → nothing",
+    "collected\tright\t2026-09-23T06:35 → 2026-09-23T06:35",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: plain\tright\tPlatelets 179 x10^9/L → 179 10^9/L",
+    "result: nounit\theld\tWBC 14.6  → 14.6 - noUnit",
+    "result: plain\theld\tMCV 81 fL → 81 - noValue+noUnit",
+    "result: struck\theld\tBicarbonate 25 mmol/L → 25  32 mmol/L twoNumbers+pen",
+    "result: plain\theld\tAlkaline phosphatase 46 U/L → 46 - noValue+noUnit",
+    "result: plain\tright\tTotal calcium 1.99 mmol/L → 1.99 mmol/L",
+    "result: plain\tright\tBilirubin 24 umol/L → 24 umol/L",
+    "result: plain\theld\tC-reactive protein 39 mg/L → 39 mg/L decimal+pen",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\theld\tHb 82 g/L → 82 - noValue+noUnit",
+    "result: plain\tright\tMagnesium 0.66 mmol/L → 0.66 mmol/L"
+   ]
+  },
+  {
+   "file": "018.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 5888,
+   "notes": [
+    "name\tright\tNoor Notreal → Noor Notreal",
+    "record number\tright\tTEST-5864 → TEST-5864",
+    "date of birth\tright\t1997-01-14 → 1997-01-14",
+    "collected\tright\t2026-12-22T22:10 → 2026-12-22T22:10",
+    "result: plain\tright\tPlatelet count 353 10^9/L → 353 10^9/L",
+    "result: plain\theld\tCRP 61 mg/L → 61  68 mg/L twoNumbers+noValue",
+    "result: plain\tright\tSerum sodium 136 mmol/L → 136 mmol/L",
+    "result: plain\tright\tMagnesium 0.54 mmol/L → 0.54 mmol/L",
+    "result: plain\tright\tBilirubin 0.8 mg/dL → 0.8 mg/dL",
+    "result: plain\tright\tWBC 7.8 x10^9/L → 7.8 10^9/L",
+    "result: plain\theld\tChloride 101 mmol/L → 101 mmol/L noValue",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: comment\theld\tNeutrophils Insufficient x10^9/L →  - noValue+noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tALP 76 U/L → 76 U/L",
+    "result: plain\tright\tCalcium 2.33 mmol/L → 2.33 mmol/L"
+   ]
+  },
+  {
+   "file": "019.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 2890,
+   "notes": [
+    "name\tright\tIngrid Notreal → Ingrid Notreal",
+    "record number\tright\tTEST-7183 → TEST-7183",
+    "date of birth\tright\t1943-12-15 → 1943-12-15",
+    "collected\tright\t2026-10-07T00:05 → 2026-10-07T00:05",
+    "result: plain\theld\tMCV 78 fL → 78 - pen+noValue+noUnit",
+    "result: plain\theld\tALT 46 U/L → 46 U/L pen",
+    "result: plain\tright\tAlbumin 35 g/L → 35 g/L",
+    "result: plain\theld\tTotal bilirubin 0.7 mg/dL → 0.7 mg/dL rangeUnit",
+    "result: plain\tright\tCreatinine 163 umol/L → 163 umol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tC-reactive protein 6 mg/L → 6 mg/L decimal",
+    "result: plain\tright\tRandom glucose 132 mg/dL → 132 mg/dL",
+    "result: comment\theld\tLymphocytes Insufficient x10^9/L →  - noValue+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tLactate 1.3 mmol/L → 1.3 mmol/L pen"
+   ]
+  },
+  {
+   "file": "020.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 4207,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-8335 → TEST-8335",
+    "date of birth\tright\t1997-04-12 → 1997-04-12",
+    "collected\tright\t2026-09-05T06:35 → 2026-09-05T06:35",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCalcium 2.16 mmol/L → 2.16 mmol/L",
+    "result: plain\tright\tWhite cell count 15.2 10^9/L → 15.2 10^9/L",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: plain\tright\tHaemoglobin 14.3 g/dL → 14.3 g/dL",
+    "result: plain\theld\tLymphocytes 0.3 x10^9/L → 0.3 - noValue+noUnit",
+    "result: plain\tright\tChloride 109 mmol/L → 109 mmol/L",
+    "result: nounit\theld\tAlbumin 39  → 39 - noUnit",
+    "result: plain\tright\tPlatelets 113 10^9/L → 113 10^9/L",
+    "result: lessthan\theld\tBicarbonate <24 mmol/L → <24 mmol/L bound+noValue",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "021.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 3053,
+   "notes": [
+    "name\tright\tFarah Placeholder → Farah Placeholder",
+    "record number\tright\tTEST-8111 → TEST-8111",
+    "date of birth\tright\t1961-09-16 → 1961-09-16",
+    "collected\tright\t2026-11-25T05:45 → 2026-11-25T05:45",
+    "result: plain\tright\tPlatelet count 253 10^9/L → 253 10^9/L",
+    "result: plain\theld\tAlbumin 3.3 g/dL → 3.3 g/dL pen",
+    "result: hand\theld\tMagnesium 0.80 mmol/L → 61 mmol/L decimal+noValue+range",
+    "result: plain\theld\tMCV 106 fL → 106  0.04 - twoNumbers+noValue+noUnit",
+    "result: plain\tright\tChloride 97 mmol/L → 97 mmol/L",
+    "result: struck\theld\tALT 125 U/L → 2  162 U/L twoNumbers+pen",
+    "result: lessthan\theld\tCRP <127 mg/L → <127 mg/L bound+decimal",
+    "result: plain\theld\tNeutrophils 9.5 x10^9/L → 9.5 10^9/L pen",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: unsupported\tnot listed\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tSodium 136 mmol/L → 136 mmol/L"
+   ]
+  },
+  {
+   "file": "022.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 4720,
+   "notes": [
+    "name\tright\tBeatriz Fictiva → Beatriz Fictiva",
+    "record number\tright\tTEST-8962 → TEST-8962",
+    "date of birth\tright\t1997-11-02 → 1997-11-02",
+    "collected\tright\t2026-09-16T15:45 → 2026-09-16T15:45",
+    "result: plain\theld\tTotal bilirubin 31 µmol/L → 31  28 umol/L twoNumbers+noValue",
+    "result: plain\theld\tMCV 75 fL → 75 - pen+noUnit",
+    "result: hand\theld\tC-reactive protein 119 mg/L → 119 mg/L decimal+pen",
+    "result: plain\tright\tPlatelet count 165 10^9/L → 165 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tMagnesium 0.87 mmol/L → 0.87 mmol/L pen",
+    "result: plain\theld\tLactate 0.6 mmol/L → 0.6 mmol/L pen",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\theld\tPotassium 5.5 mmol/L → 5.5 mmol/L pen",
+    "result: plain\theld\tLymphocytes 2.3 10^9/L → 2.3 10^9/L pen",
+    "result: plain\theld\tWBC 19.8 x10^9/L → 19.8 10^9/L pen",
+    "result: comment\theld\tChloride Clotted mmol/L →  mmol/L noValue",
+    "result: plain\tright\tALP 117 U/L → 117 U/L"
+   ]
+  },
+  {
+   "file": "023.jpg",
+   "layout": "twocolumn",
+   "condition": "poor",
+   "ms": 3424,
+   "notes": [
+    "name\tright\tFarah Notreal → Farah Notreal",
+    "record number\tright\tTEST-8143 → TEST-8143",
+    "date of birth\tright\t1999-07-25 → 1999-07-25",
+    "collected\tmissed\t2026-12-03T18:20 → nothing",
+    "result: nounit\theld\tPlatelet count 219  → 219 - noUnit",
+    "result: plain\tright\tSodium 132 mmol/L → 132 mmol/L",
+    "result: plain\tright\tCreatinine 1.34 mg/dL → 1.34 mg/dL",
+    "result: plain\theld\tNeutrophils 1.5 x10^9/L → 1.5 10^9/L pen",
+    "result: plain\theld\tTotal calcium 2.45 mmol/L → 2.45 mmol/L pen",
+    "result: plain\theld\tK 6.1 mmol/L → 6.1 mmol/L pen",
+    "result: plain\theld\tC-reactive protein 102 mg/L → 102 mg/L decimal",
+    "result: plain\theld\tBilirubin 1.3 mg/dL → 1.3 mg/dL pen+flag+rangeUnit",
+    "result: plain\theld\tMagnesium 0.85 mmol/L → 0.85 mmol/L pen+rangeUnit",
+    "result: plain\theld\tAlbumin 3.4 g/dL → 3.4 g/dL pen",
+    "result: plain\tright\tHb 121 g/L → 121 g/L",
+    "result: plain\theld\tMCV 82 fL → 82 - pen+noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "024.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3498,
+   "notes": [
+    "name\tright\tCallum Notreal → CALLUM NOTREAL",
+    "record number\tright\tTEST-4919 → TEST-4919",
+    "date of birth\tright\t1958-09-16 → 1958-09-16",
+    "collected\tright\t2026-09-19T07:50 → 2026-09-19T07:50",
+    "result: plain\tright\tMagnesium 0.69 mmol/L → 0.69 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tWBC 17.1 10^9/L → 17.1 10^9/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\tright\tLymphocytes 1.9 10^9/L → 1.9 10^9/L",
+    "result: plain\tright\tNeutrophils 6.2 x10^9/L → 6.2 10^9/L",
+    "result: nounit\theld\tNa 139  → 139 - noUnit",
+    "result: plain\tright\tSerum potassium 4.8 mmol/L → 4.8 mmol/L",
+    "result: plain\tright\tRandom glucose 10.6 mmol/L → 10.6 mmol/L",
+    "result: plain\tright\tHaemoglobin 107 g/L → 107 g/L",
+    "result: struck\theld\tLactate 2.2 mmol/L → 2.2  2.9 mmol/L twoNumbers+pen",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: plain\tright\tALT (SGPT) 70 U/L → 70 U/L",
+    "result: lessthan\theld\tCalcium <9.0 mg/dL → <9.0 mg/dL bound",
+    "result: plain\tright\tAlbumin 36 g/L → 36 g/L"
+   ]
+  },
+  {
+   "file": "025.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3166,
+   "notes": [
+    "name\tright\tNoor Notreal → NOOR NOTREAL",
+    "record number\tright\tTEST-5225 → TEST-5225",
+    "date of birth\tright\t1946-01-04 → 1946-01-04",
+    "collected\tright\t2026-11-09T20:45 → 2026-11-09T20:45",
+    "result: plain\tright\tGlucose 10.4 mmol/L → 10.4 mmol/L",
+    "result: plain\tright\tBilirubin 22 umol/L → 22 umol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHemoglobin 11.5 g/dL → 11.5 g/dL",
+    "result: plain\tmissed\tMCV 88 fL",
+    "result: plain\tright\tSerum creatinine 1.66 mg/dL → 1.66 mg/dL",
+    "result: plain\theld\tCRP 0 mg/L → 0 mg/L decimal+faint+pen",
+    "result: plain\tright\tLymphocytes 0.6 10^9/L → 0.6 10^9/L",
+    "result: nounit\theld\tPlatelets 405  → 405 - noUnit",
+    "result: plain\tright\tChloride 107 mmol/L → 107 mmol/L",
+    "result: plain\tmissed\tWBC 7.1 10^9/L",
+    "result: plain\tright\tAlbumin 4.2 g/dL → 4.2 g/dL",
+    "result: plain\tright\tSerum potassium 5.9 mmol/L → 5.9 mmol/L",
+    "result: unsupported\tnot listed\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "026.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3766,
+   "notes": [
+    "name\tright\tCallum Fictiva → CALLUM FICTIVA",
+    "record number\tright\tTEST-2484 → TEST-2484",
+    "date of birth\tright\t1971-10-12 → 1971-10-12",
+    "collected\tright\t2026-12-24T12:35 → 2026-12-24T12:35",
+    "result: comment\theld\tChloride Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tTotal WBC count 18.8 x10^9/L → 18.8 10^9/L",
+    "result: plain\tright\tCreatinine 68 umol/L → 68 umol/L",
+    "result: plain\tright\tLactate 1.5 mmol/L → 1.5 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tMagnesium 0.89 mmol/L → 0.89 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tTotal calcium 9.3 mg/dL → 9.3 mg/dL",
+    "result: plain\theld\tCRP 113 mg/L → 113 mg/L decimal",
+    "result: plain\tright\tMCV 90 fL → 90 fL",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: plain\tright\tALP 49 U/L → 49 U/L",
+    "result: plain\tright\tALT (SGPT) 44 U/L → 44 U/L",
+    "result: plain\tright\tK 3.5 mmol/L → 3.5 mmol/L",
+    "result: plain\tright\tAlbumin 3.0 g/dL → 3.0 g/dL"
+   ]
+  },
+  {
+   "file": "027.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3416,
+   "notes": [
+    "name\tright\tIngrid Specimen → INGRID SPECIMEN",
+    "record number\tright\tTEST-6759 → TEST-6759",
+    "date of birth\tright\t1989-12-22 → 1989-12-22",
+    "collected\tright\t2026-10-26T06:50 → 2026-10-26T06:50",
+    "result: plain\tright\tPotassium 6.3 mmol/L → 6.3 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: nounit\theld\tBilirubin 1.0  → 1.0 - noUnit",
+    "result: comment\theld\tLactate Clotted mmol/L →  mmol/L noValue",
+    "result: plain\tright\tCalcium 2.57 mmol/L → 2.57 mmol/L",
+    "result: struck\theld\tWhite cell count 15.9 x10^9/L → 15.9  20.7 10^9/L twoNumbers+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNeutrophils 8.0 10^9/L → 8.0 10^9/L",
+    "result: plain\theld\tC-reactive protein 154 mg/L → 154 mg/L decimal",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: plain\tright\tGlucose 228 mg/dL → 228 mg/dL"
+   ]
+  },
+  {
+   "file": "028.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3092,
+   "notes": [
+    "name\tright\tBeatriz Specimen → BEATRIZ SPECIMEN",
+    "record number\tright\tTEST-6220 → TEST-6220",
+    "date of birth\tright\t1996-10-23 → 1996-10-23",
+    "collected\tright\t2026-10-19T04:45 → 2026-10-19T04:45",
+    "result: plain\tmissed\tMCV 88 fL",
+    "result: comment\theld\tPotassium Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tALT (SGPT) 33 U/L → 33 U/L",
+    "result: plain\tright\tTotal calcium 2.50 mmol/L → 2.50 mmol/L",
+    "result: plain\tright\tLymphocytes 1.4 x10^9/L → 1.4 10^9/L",
+    "result: plain\tright\tNeutrophils 6.8 x10^9/L → 6.8 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tGlucose 120 mg/dL → 120 mg/dL",
+    "result: hand\theld\tPlatelet count 165 x10^9/L → 165 10^9/L pen",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: lessthan\tmissed\tSodium <137 mmol/L",
+    "result: plain\tright\tTotal bilirubin 2.8 mg/dL → 2.8 mg/dL"
+   ]
+  },
+  {
+   "file": "029.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3006,
+   "notes": [
+    "name\tright\tYusuf Specimen → YUSUF SPECIMEN",
+    "record number\tright\tTEST-9074 → TEST-9074",
+    "date of birth\tright\t1953-03-16 → 1953-03-16",
+    "collected\tright\t2026-10-06T23:05 → 2026-10-06T23:05",
+    "result: plain\tright\tK 5.0 mmol/L → 5.0 mmol/L",
+    "result: plain\tright\tHaemoglobin 120 g/L → 120 g/L",
+    "result: plain\tright\tBilirubin 31 umol/L → 31 umol/L",
+    "result: plain\tright\tWhite cell count 9.2 10^9/L → 9.2 10^9/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: hand\theld\tLactate 2.5 mmol/L → 2.5 mmol/L pen",
+    "result: plain\tright\tSerum sodium 131 mmol/L → 131 mmol/L",
+    "result: plain\tright\tNeutrophils 9.9 10^9/L → 9.9 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "030.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 2918,
+   "notes": [
+    "name\tright\tSamir Fictiva → SAMIR FICTIVA",
+    "record number\tright\tTEST-2659 → TEST-2659",
+    "date of birth\tright\t2004-05-18 → 2004-05-18",
+    "collected\tright\t2026-09-22T11:50 → 2026-09-22T11:50",
+    "result: plain\tright\tHemoglobin 130 g/L → 130 g/L",
+    "result: plain\tright\tPlatelets 280 10^9/L → 280 10^9/L",
+    "result: plain\tright\tTotal calcium 2.45 mmol/L → 2.45 mmol/L",
+    "result: plain\theld\tMCV 92 fL → 92 fL pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBicarbonate 13 mmol/L → 13 mmol/L",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: comment\theld\tGlucose Insufficient mg/dL →  mg/dL noValue",
+    "result: hand\theld\tBilirubin 19 umol/L →  umol/L noValue",
+    "result: plain\tright\tLactate 2.0 mmol/L → 2.0 mmol/L"
+   ]
+  },
+  {
+   "file": "031.jpg",
+   "layout": "leaders",
+   "condition": "clean",
+   "ms": 3367,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → BEATRIZ PLACEHOLDER",
+    "record number\tright\tTEST-4578 → TEST-4578",
+    "date of birth\tright\t1970-10-05 → 1970-10-05",
+    "collected\tright\t2026-11-18T10:20 → 2026-11-18T10:20",
+    "result: plain\tright\tAlkaline phosphatase 93 U/L → 93 U/L",
+    "result: plain\tright\tPlatelet count 122 10^9/L → 122 10^9/L",
+    "result: struck\theld\tLymphocytes 1.9 10^9/L → 2.5 10^9/L pen",
+    "result: plain\tmissed\tChloride 100 mmol/L",
+    "result: plain\tright\tMagnesium 0.84 mmol/L → 0.84 mmol/L",
+    "result: plain\tright\tWBC 1.2 10^9/L → 1.2 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLactate 3.7 mmol/L → 3.7 mmol/L",
+    "result: lessthan\theld\tAlbumin <36 g/L → <36 g/L bound",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: plain\tright\tHemoglobin 14.2 g/dL → 14.2 g/dL",
+    "result: plain\tright\tSerum creatinine 80 umol/L → 80 umol/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal+faint",
+    "result: comment\theld\tALT (SGPT) Insufficient U/L →  U/L noValue",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "032.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3330,
+   "notes": [
+    "name\tright\tDiego Specimen → DIEGO SPECIMEN",
+    "record number\tright\tTEST-5184 → TEST-5184",
+    "date of birth\tright\t1988-06-20 → 1988-06-20",
+    "collected\tright\t2026-10-20T00:35 → 2026-10-20T00:35",
+    "result: plain\tright\tGlucose 200 mg/dL → 200 mg/dL",
+    "result: plain\tright\tLymphocytes 2.1 x10^9/L → 2.1 10^9/L",
+    "result: plain\tright\tNeutrophils 3.0 10^9/L → 3.0 10^9/L",
+    "result: plain\theld\tALT (SGPT) 15 U/L → 15 U/L noValue",
+    "result: plain\tright\tMagnesium 0.70 mmol/L → 0.70 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHb 8.0 g/dL → 8.0 g/dL",
+    "result: plain\tright\tSerum creatinine 0.21 mg/dL → 0.21 mg/dL",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: lessthan\theld\tCRP <42 mg/L → <42 mg/L bound+decimal",
+    "result: struck\tmissed\tTotal calcium 9.1 mg/dL",
+    "result: plain\tright\tLactate 2.7 mmol/L → 2.7 mmol/L",
+    "extra rows\theld\tPH 118"
+   ]
+  },
+  {
+   "file": "033.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 5689,
+   "notes": [
+    "name\tright\tNoor Specimen → NOOR SPECIMEN",
+    "record number\tright\tTEST-4361 → TEST-4361",
+    "date of birth\tright\t1960-10-12 → 1960-10-12",
+    "collected\tright\t2026-11-07T02:35 → 2026-11-07T02:35",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlkaline phosphatase 16 U/L → 16 U/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\tright\tGlucose 173 mg/dL → 173 mg/dL",
+    "result: plain\tright\tTotal bilirubin 28 µmol/L → 28 umol/L",
+    "result: lessthan\theld\tPlatelets <332 10^9/L → <332 10^9/L bound",
+    "result: plain\tright\tCreatinine 2.39 mg/dL → 2.39 mg/dL",
+    "result: plain\tright\tCalcium 9.0 mg/dL → 9.0 mg/dL",
+    "result: plain\theld\tLactate 1.9 mmol/L → 19 mmol/L decimal",
+    "result: plain\tright\tK 4.9 mmol/L → 4.9 mmol/L",
+    "result: plain\tright\tALT (SGPT) 77 U/L → 77 U/L",
+    "result: plain\tright\tMCV 103 fL → 103 fL",
+    "result: plain\tright\tNeutrophils 6.3 x10^9/L → 6.3 10^9/L"
+   ]
+  },
+  {
+   "file": "034.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3310,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → BEATRIZ PLACEHOLDER",
+    "record number\tright\tTEST-1600 → TEST-1600",
+    "date of birth\tright\t1990-08-21 → 1990-08-21",
+    "collected\tright\t2026-12-16T02:05 → 2026-12-16T02:05",
+    "result: plain\tright\tAlbumin 2.2 g/dL → 2.2 g/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: comment\theld\tTotal bilirubin Insufficient umol/L →  umol/L noValue",
+    "result: plain\tright\tLymphocytes 1.8 x10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tWhite cell count 1.2 10^9/L → 1.2 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tChloride 102 mmol/L → 102 mmol/L",
+    "result: plain\tright\tNa 135 mmol/L → 135 mmol/L",
+    "result: plain\tright\tPlatelet count 247 10^9/L → 247 10^9/L",
+    "result: plain\tright\tHemoglobin 16.1 g/dL → 16.1 g/dL",
+    "result: plain\tright\tSerum potassium 5.4 mmol/L → 5.4 mmol/L",
+    "result: plain\theld\tC-reactive protein 64 mg/L → 64 mg/L decimal"
+   ]
+  },
+  {
+   "file": "035.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3300,
+   "notes": [
+    "name\tright\tIngrid Notreal → INGRID NOTREAL",
+    "record number\tright\tTEST-4070 → TEST-4070",
+    "date of birth\tright\t2000-12-21 → 2000-12-21",
+    "collected\tright\t2026-11-26T09:35 → 2026-11-26T09:35",
+    "result: plain\tright\tSerum creatinine 0.21 mg/dL → 0.21 mg/dL",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: lessthan\theld\tHaemoglobin <7.5 g/dL → <7.5 g/dL bound",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tPlatelet count 249 10^9/L → 249 10^9/L",
+    "result: nounit\theld\tAlkaline phosphatase 61  → 61 - noUnit",
+    "result: plain\tmissed\tWBC 1.6 x10^9/L",
+    "result: plain\theld\tCRP 52 mg/L → 52 mg/L decimal",
+    "result: plain\theld\tNeutrophils 1.6 10^9/L → 1.6 10^9/L faint",
+    "result: plain\tright\tAlbumin 36 g/L → 36 g/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNa 122 mmol/L → 122 mmol/L",
+    "result: plain\tright\tRandom glucose 11.0 mmol/L → 11.0 mmol/L",
+    "result: plain\tright\tMCV 89 fL → 89 fL",
+    "result: comment\theld\tTotal calcium Clotted mmol/L →  mmol/L noValue"
+   ]
+  },
+  {
+   "file": "036.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 5366,
+   "notes": [
+    "name\tright\tCallum Notreal → CALLUM NOTREAL",
+    "record number\tright\tTEST-6121 → TEST-6121",
+    "date of birth\tright\t1995-03-15 → 1995-03-15",
+    "collected\tright\t2026-10-01T22:50 → 2026-10-01T22:50",
+    "result: hand\theld\tMCV 103 fL → 103 fL pen",
+    "result: plain\tright\tHemoglobin 7.9 g/dL → 7.9 g/dL",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: plain\tright\tNeutrophils 13.9 x10^9/L → 13.9 10^9/L",
+    "result: plain\tright\tSerum potassium 3.7 mmol/L → 3.7 mmol/L",
+    "result: plain\tmissed\tAlbumin 40 g/L",
+    "result: plain\tright\tLactate 0.4 mmol/L → 0.4 mmol/L",
+    "result: plain\tright\tWhite cell count 16.5 10^9/L → 16.5 10^9/L",
+    "result: plain\tright\tLymphocytes 2.2 10^9/L → 2.2 10^9/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\theld\tBilirubin 1.0 mg/dL → 10 mg/dL decimal",
+    "result: nounit\theld\tMagnesium 0.87  → 0.87 - noUnit",
+    "result: plain\tright\tSodium 130 mmol/L → 130 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tPlatelet count 152 x10^9/L → 152 10^9/L"
+   ]
+  },
+  {
+   "file": "037.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3632,
+   "notes": [
+    "name\tright\tDiego Notreal → DIEGO NOTREAL",
+    "record number\tright\tTEST-5577 → TEST-5577",
+    "date of birth\tright\t1996-04-04 → 1996-04-04",
+    "collected\tright\t2026-10-10T01:20 → 2026-10-10T01:20",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tWhite cell count 8.8 x10^9/L → 8.8 10^9/L",
+    "result: comment\theld\tHaemoglobin Insufficient g/dL →  g/dL noValue",
+    "result: plain\tright\tMCV 85 fL → 85 fL",
+    "result: lessthan\theld\tSerum potassium <5.1 mmol/L → <5.1 mmol/L bound",
+    "result: plain\tright\tALP 118 U/L → 118 U/L",
+    "result: plain\tright\tCreatinine 2.10 mg/dL → 2.10 mg/dL",
+    "result: plain\tmissed\tLactate 3.0 mmol/L",
+    "result: plain\tright\tMagnesium 0.72 mmol/L → 0.72 mmol/L",
+    "result: plain\tright\tGlucose 73 mg/dL → 73 mg/dL",
+    "result: struck\theld\tALT (SGPT) 37 U/L → 27  48 U/L twoNumbers+pen",
+    "result: plain\theld\tC-reactive protein 114 mg/L → 114 mg/L decimal",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "038.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3678,
+   "notes": [
+    "name\tright\tCallum Fictiva → CALLUM FICTIVA",
+    "record number\tright\tTEST-7577 → TEST-7577",
+    "date of birth\tright\t1970-12-26 → 1970-12-26",
+    "collected\tright\t2026-11-07T07:10 → 2026-11-07T07:10",
+    "result: struck\theld\tPlatelet count 215 x10^9/L → 215280 10^9/L pen+range",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tTotal calcium 9.5 mg/dL → 9.5 mg/dL",
+    "result: plain\tright\tWBC 14.2 x10^9/L → 14.2 10^9/L",
+    "result: plain\tright\tAlbumin 3.6 g/dL → 3.6 g/dL",
+    "result: plain\tright\tMCV 95 fL → 95 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum creatinine 1.27 mg/dL → 1.27 mg/dL",
+    "result: plain\tright\tPotassium 4.2 mmol/L → 4.2 mmol/L",
+    "result: plain\theld\tCRP 20 mg/L → 20 mg/L decimal",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: plain\tright\tHb 118 g/L → 118 g/L"
+   ]
+  },
+  {
+   "file": "039.jpg",
+   "layout": "leaders",
+   "condition": "photo",
+   "ms": 3855,
+   "notes": [
+    "name\tright\tBeatriz Specimen → BEATRIZ SPECIMEN",
+    "record number\tright\tTEST-3542 → TEST-3542",
+    "date of birth\tright\t1985-08-14 → 1985-08-14",
+    "collected\tright\t2026-11-21T21:05 → 2026-11-21T21:05",
+    "result: nounit\theld\tAlkaline phosphatase 115  → 115 - noUnit",
+    "result: plain\tright\tNeutrophils 6.9 x10^9/L → 6.9 10^9/L",
+    "result: unsupported\tnot listed\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLymphocytes 1.8 x10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tALT 34 U/L → 34 U/L",
+    "result: plain\tright\tLactate 0.8 mmol/L → 0.8 mmol/L",
+    "result: plain\tright\tPotassium 4.0 mmol/L → 4.0 mmol/L",
+    "result: plain\tright\tTotal calcium 8.6 mg/dL → 8.6 mg/dL",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\tright\tTotal bilirubin 2.4 mg/dL → 2.4 mg/dL",
+    "result: hand\theld\tHaemoglobin 11.9 g/dL →  g/dL noValue",
+    "result: plain\tright\tSerum sodium 140 mmol/L → 140 mmol/L",
+    "result: plain\tright\tMCV 78 fL → 78 fL"
+   ]
+  },
+  {
+   "file": "040.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3682,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → BEATRIZ PLACEHOLDER",
+    "record number\tright\tTEST-5018 → TEST-5018",
+    "date of birth\tright\t1939-02-03 → 1939-02-03",
+    "collected\tright\t2026-11-18T00:35 → 2026-11-18T00:35",
+    "result: plain\theld\tWhite cell count 4.4 x10^9/L → 4.4 10^9/L pen",
+    "result: plain\theld\tALP 135 U/L → 135 U/L pen",
+    "result: comment\theld\tALT Clotted U/L →  U/L noValue",
+    "result: plain\theld\tPlatelets 160 10^9/L → 160 10^9/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tNa 128 mmol/L → 128 mmol/L pen",
+    "result: plain\theld\tAlbumin 3.9 g/dL → 3.9 g/dL faint+pen",
+    "result: plain\tright\tNeutrophils 7.7 10^9/L → 7.7 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tCalcium 8.6 mg/dL → 8.6 mg/dL pen",
+    "result: plain\theld\tLactate 1.8 mmol/L → 1.8 mmol/L faint"
+   ]
+  },
+  {
+   "file": "041.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3426,
+   "notes": [
+    "name\tright\tCallum Placeholder → CALLUM PLACEHOLDER",
+    "record number\tright\tTEST-5138 → TEST-5138",
+    "date of birth\tright\t1976-09-26 → 1976-09-26",
+    "collected\tmissed\t2026-10-16T11:50 → nothing",
+    "result: plain\theld\tAlbumin 30 g/L → 30 - noValue+noUnit",
+    "result: plain\tright\tChloride 108 mmol/L → 108 mmol/L",
+    "result: nounit\theld\tWBC 6.7  → 6.7 - noUnit",
+    "result: plain\theld\tLactate 2.3 mmol/L → 23 mmol/L decimal+pen",
+    "result: plain\tright\tMagnesium 0.67 mmol/L → 0.67 mmol/L",
+    "result: plain\theld\tCreatinine 1.09 mg/dL → 1.09 mg/dL faint+pen",
+    "result: struck\theld\tPlatelet count 264 10^9/L → 264  543 10^9/L twoNumbers+pen",
+    "result: plain\theld\tNeutrophils 12.4 x10^9/L → 12.4 10^9/L pen",
+    "result: lessthan\theld\tTotal calcium <8.1 mg/dL → <8.1 mg/dL bound+pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tK 5.5 mmol/L → 5.5 mmol/L pen",
+    "result: plain\theld\tMCV 96 fL → 96 - pen+noValue+noUnit"
+   ]
+  },
+  {
+   "file": "042.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3155,
+   "notes": [
+    "name\tright\tCallum Notreal → CALLUM NOTREAL",
+    "record number\tright\tTEST-4059 → TEST-4059",
+    "date of birth\tright\t1947-03-22 → 1947-03-22",
+    "collected\tright\t2026-12-07T00:45 → 2026-12-07T00:45",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tTotal calcium 2.52 mmol/L → 2.52 mmol/L pen",
+    "result: plain\theld\tSodium 137 mmol/L → 137 mmol/L pen",
+    "result: plain\theld\tAlbumin 39 g/L → 39 - noValue+noUnit",
+    "result: comment\theld\tAlkaline phosphatase Clotted U/L →  U/L noValue",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tGlucose 143 mg/dL → 143 mg/dL",
+    "result: nounit\theld\tK 5.0  → 5.0 - pen+noUnit",
+    "result: plain\theld\tBicarbonate 20 mmol/L → 20 mmol/L pen",
+    "result: struck\theld\tCRP 28 mg/L → 56 mg/L decimal+faint+pen",
+    "result: plain\theld\tWhite cell count 7.8 x10^9/L → 7.8 10^9/L pen"
+   ]
+  },
+  {
+   "file": "043.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3579,
+   "notes": [
+    "name\tright\tDiego Specimen → DIEGO SPECIMEN",
+    "record number\tright\tTEST-9314 → TEST-9314",
+    "date of birth\tright\t1975-10-07 → 1975-10-07",
+    "collected\tright\t2026-09-05T22:50 → 2026-09-05T22:50",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tSerum potassium 4.1 mmol/L → 4.1 mmol/L",
+    "result: plain\tright\tALT 2 U/L → 2 U/L",
+    "result: plain\tright\tGlucose 3.9 mmol/L → 3.9 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWhite cell count 6.3 x10^9/L → 6.3 10^9/L",
+    "result: lessthan\theld\tPlatelets <302 x10^9/L → <302 10^9/L bound",
+    "result: plain\tright\tBilirubin 1.4 mg/dL → 1.4 mg/dL",
+    "result: plain\tright\tHemoglobin 13.0 g/dL → 13.0 g/dL",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: comment\theld\tAlbumin Haemolysed g/L →  g/L noValue",
+    "result: nounit\theld\tCreatinine 0.76  → 0.76 - noUnit"
+   ]
+  },
+  {
+   "file": "044.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3488,
+   "notes": [
+    "name\tright\tNoor Fictiva → NOOR FICTIVA",
+    "record number\tright\tTEST-7882 → TEST-7882",
+    "date of birth\tright\t1974-01-25 → 1974-01-25",
+    "collected\tright\t2026-12-06T14:45 → 2026-12-06T14:45",
+    "result: plain\theld\tLactate 0.2 mmol/L → 02 mmol/L decimal+faint+rangeUnit",
+    "result: plain\theld\tALP 111 U/L →  mIU/L noValue+oddUnit",
+    "result: plain\theld\tMCV 87 fL → 87 - noValue+noUnit",
+    "result: plain\theld\tBilirubin 1.3 mg/dL → 13 mg/dL decimal+pen+rangeUnit",
+    "result: plain\theld\tNeutrophils 11.4 x10^9/L → 11.4 10^9/L faint",
+    "result: hand\theld\tLymphocytes 2.9 x10^9/L →  10^9/L noValue",
+    "result: plain\theld\tK 5.6 mmol/L → 5.6 mmol/L pen",
+    "result: plain\theld\tPlatelets 339 x10^9/L → 339 10^9/L pen",
+    "result: plain\tright\tTotal calcium 9.8 mg/dL → 9.8 mg/dL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: lessthan\theld\tMagnesium <0.93 mmol/L → <0.93 mmol/L bound+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tHemoglobin 145 g/L → 145 g/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal",
+    "result: struck\theld\tTotal WBC count 10.7 x10^9/L → 13.9 10^9/L faint+pen"
+   ]
+  },
+  {
+   "file": "045.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 4704,
+   "notes": [
+    "name\tright\tDiego Specimen → DIEGO SPECIMEN",
+    "record number\tright\tTEST-2895 → TEST-2895",
+    "date of birth\tright\t1943-02-02 → 1943-02-02",
+    "collected\tright\t2026-10-17T17:05 → 2026-10-17T17:05",
+    "result: plain\theld\tAlbumin 17 g/L → 17 - noValue+noUnit",
+    "result: plain\theld\tWBC 8.7 10^9/L → 8.7 10^9/L pen",
+    "result: plain\theld\tPlatelet count 289 x10^9/L → 289 10^9/L pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tTotal bilirubin 1 umol/L → 1 umol/L pen",
+    "result: nounit\theld\tNeutrophils 10.9  → 10.9 - noUnit",
+    "result: plain\tright\tRandom glucose 4.9 mmol/L → 4.9 mmol/L",
+    "result: hand\theld\tLactate 2.7 mmol/L →  mmol/L noValue",
+    "result: plain\theld\tSerum creatinine 1.13 mg/dL → 1.13  2 mg/dL twoNumbers+pen",
+    "result: plain\theld\tMCV 90 fL → 90 fL pen"
+   ]
+  },
+  {
+   "file": "046.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 3323,
+   "notes": [
+    "name\tright\tSamir Placeholder → SAMIR PLACEHOLDER",
+    "record number\tright\tTEST-7307 → TEST-7307",
+    "date of birth\tright\t1982-02-20 → 1982-02-20",
+    "collected\tright\t2026-09-03T19:35 → 2026-09-03T19:35",
+    "result: plain\tright\tWBC 19.7 10^9/L → 19.7 10^9/L",
+    "result: plain\theld\tC-reactive protein 59 mg/L → 59 mg/L decimal",
+    "result: plain\tright\tAlkaline phosphatase 84 U/L → 84 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tRandom glucose 11.4 mmol/L → 11.4 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHaemoglobin 145 g/L → 145 g/L",
+    "result: hand\theld\tMCV 84 fL → 84 fL pen",
+    "result: plain\tright\tCalcium 10.0 mg/dL → 10.0 mg/dL",
+    "result: plain\tright\tBicarbonate 20 mmol/L → 20 mmol/L",
+    "result: plain\tright\tALT 79 U/L → 79 U/L",
+    "result: plain\tright\tMagnesium 0.80 mmol/L → 0.80 mmol/L",
+    "result: plain\theld\tBilirubin 9 umol/L → 9 umol/L pen",
+    "result: plain\tright\tNeutrophils 6.6 x10^9/L → 6.6 10^9/L"
+   ]
+  },
+  {
+   "file": "047.jpg",
+   "layout": "leaders",
+   "condition": "poor",
+   "ms": 5386,
+   "notes": [
+    "name\tright\tDiego Specimen → DIEGO SPECIMEN",
+    "record number\tright\tTEST-6777 → TEST-6777",
+    "date of birth\tright\t1998-09-05 → 1998-09-05",
+    "collected\tright\t2026-12-18T16:45 → 2026-12-18T16:45",
+    "result: hand\theld\tSerum sodium 130 mmol/L → 150 mmol/L faint+pen",
+    "result: plain\theld\tC-reactive protein 66 mg/L → 66 mg/L decimal",
+    "result: comment\theld\tRandom glucose Insufficient mmol/L →  - noValue+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlkaline phosphatase 98 U/L → 98 U/L",
+    "result: plain\tright\tLactate 1.0 mmol/L → 1.0 mmol/L",
+    "result: struck\theld\tALT 75 U/L → 79 U/L faint+pen",
+    "result: plain\tright\tTotal WBC count 14.1 10^9/L → 14.1 10^9/L",
+    "result: plain\tright\tNeutrophils 7.7 10^9/L → 7.7 10^9/L",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tTotal calcium 2.00 mmol/L → 2.00 mmol/L"
+   ]
+  },
+  {
+   "file": "048.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3065,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → Beatriz Placeholder",
+    "record number\tright\tTEST-7622 → TEST-7622",
+    "date of birth\tright\t1971-08-22 → 1971-08-22",
+    "collected\tright\t2026-09-13T22:20 → 2026-09-13T22:20",
+    "result: struck\theld\tCreatinine 2.32 mg/dL → 2.32  3.02 mg/dL twoNumbers+pen",
+    "result: plain\theld\tK 4.0 mmol/L → 4.0 mmol/L pen",
+    "result: plain\tright\tRandom glucose 6.9 mmol/L → 6.9 mmol/L",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: comment\theld\tBicarbonate Clotted mmol/L →  mmol/L noValue",
+    "result: plain\tright\tTotal WBC count 3.8 10^9/L → 3.8 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tLymphocytes 2.7 x10^9/L → 2.7 10^9/L",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: plain\tright\tALT (SGPT) 79 U/L → 79 U/L",
+    "result: plain\tright\tNeutrophils 6.7 x10^9/L → 6.7 10^9/L",
+    "result: nounit\theld\tMagnesium 0.86  → 0.86 - noUnit",
+    "result: plain\tright\tCalcium 2.30 mmol/L → 2.30 mmol/L",
+    "result: plain\tright\tPlatelets 392 10^9/L → 392 10^9/L",
+    "result: plain\tright\tLactate 2.6 mmol/L → 2.6 mmol/L"
+   ]
+  },
+  {
+   "file": "049.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3668,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → Beatriz Placeholder",
+    "record number\tright\tTEST-6245 → TEST-6245",
+    "date of birth\tright\t1999-02-08 → 1999-02-08",
+    "collected\tright\t2026-10-02T05:05 → 2026-10-02T05:05",
+    "result: nounit\theld\tSerum sodium 130  → 130 - pen+noUnit",
+    "result: plain\tright\tAlbumin 28 g/L → 28 g/L",
+    "result: plain\tright\tAlkaline phosphatase 66 U/L → 66 U/L",
+    "result: plain\tright\tMCV 82 fL → 82 fL",
+    "result: plain\tright\tPlatelet count 448 10^9/L → 448 10^9/L",
+    "result: plain\tright\tALT (SGPT) 72 U/L → 72 U/L",
+    "result: comment\theld\tChloride Insufficient mmol/L →  mmol/L noValue",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: struck\theld\tTotal calcium 9.5 mg/dL → 9.5  12.3 mg/dL twoNumbers+pen",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: plain\tright\tLactate 1.7 mmol/L → 1.7 mmol/L",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\tright\tWBC 6.1 x10^9/L → 6.1 10^9/L"
+   ]
+  },
+  {
+   "file": "050.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3247,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-3318 → TEST-3318",
+    "date of birth\tright\t1941-11-18 → 1941-11-18",
+    "collected\tright\t2026-12-03T04:10 → 2026-12-03T04:10",
+    "result: plain\tright\tLymphocytes 0.3 x10^9/L → 0.3 10^9/L",
+    "result: struck\theld\tCalcium 10.9 mg/dL → 10.9  14.2 mg/dL twoNumbers+pen",
+    "result: plain\tright\tMCV 73 fL → 73 fL",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tTotal bilirubin 20 umol/L → 20 umol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tAlbumin 35 g/L → 35 g/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMagnesium 0.94 mmol/L → 0.94 mmol/L",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.20 mg/dL → 1.20 mg/dL",
+    "result: plain\tright\tAlkaline phosphatase 123 U/L → 123 U/L",
+    "result: plain\tright\tRandom glucose 7.4 mmol/L → 7.4 mmol/L",
+    "result: plain\tright\tLactate 1.5 mmol/L → 1.5 mmol/L"
+   ]
+  },
+  {
+   "file": "051.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 2921,
+   "notes": [
+    "name\tright\tNoor Placeholder → Noor Placeholder",
+    "record number\tright\tTEST-7674 → TEST-7674",
+    "date of birth\tright\t1954-06-10 → 1954-06-10",
+    "collected\tright\t2026-10-19T10:10 → 2026-10-19T10:10",
+    "result: plain\tright\tBilirubin 1.4 mg/dL → 1.4 mg/dL",
+    "result: plain\tright\tLactate 2.9 mmol/L → 2.9 mmol/L",
+    "result: plain\tright\tCreatinine 92 umol/L → 92 umol/L",
+    "result: hand\theld\tCalcium 2.09 mmol/L →  mmol/L noValue+pen",
+    "result: plain\tright\tSerum potassium 2.3 mmol/L → 2.3 mmol/L",
+    "result: comment\theld\tLymphocytes Haemolysed 10^9/L →  10^9/L noValue",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\tright\tWhite cell count 5.0 x10^9/L → 5.0 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tPlatelets 389 10^9/L → 389 10^9/L",
+    "result: plain\tright\tMagnesium 0.82 mmol/L → 0.82 mmol/L"
+   ]
+  },
+  {
+   "file": "052.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3511,
+   "notes": [
+    "name\tright\tBeatriz Notreal → Beatriz Notreal",
+    "record number\tright\tTEST-8939 → TEST-8939",
+    "date of birth\tright\t2001-03-18 → 2001-03-18",
+    "collected\tright\t2026-12-23T10:20 → 2026-12-23T10:20",
+    "result: plain\tright\tAlkaline phosphatase 90 U/L → 90 U/L",
+    "result: plain\tright\tMagnesium 1.11 mmol/L → 1.11 mmol/L",
+    "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWhite cell count 20.5 10^9/L → 20.5 10^9/L",
+    "result: plain\tright\tLactate 2.6 mmol/L → 2.6 mmol/L",
+    "result: plain\tright\tRandom glucose 170 mg/dL → 170 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tAlbumin 34 g/L → 34 g/L",
+    "result: plain\theld\tCRP 0 mg/L →  mg/L noValue",
+    "result: plain\tright\tTotal bilirubin 0.3 mg/dL → 0.3 mg/dL",
+    "result: struck\theld\tMCV 65 fL → 84 fL pen+noValue+flag"
+   ]
+  },
+  {
+   "file": "053.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3172,
+   "notes": [
+    "name\tright\tCallum Fictiva → Callum Fictiva",
+    "record number\tright\tTEST-2961 → TEST-2961",
+    "date of birth\tright\t1991-07-27 → 1991-07-27",
+    "collected\tright\t2026-09-12T21:35 → 2026-09-12T21:35",
+    "result: lessthan\theld\tChloride <92 mmol/L → <92 mmol/L bound",
+    "result: plain\tright\tBicarbonate 27 mmol/L → 27 mmol/L",
+    "result: plain\tright\tSodium 135 mmol/L → 135 mmol/L",
+    "result: plain\tright\tLactate 2.4 mmol/L → 2.4 mmol/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\tright\tLymphocytes 2.3 x10^9/L → 2.3 10^9/L",
+    "result: plain\theld\tCRP 66 mg/L → 66 mg/L decimal",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: struck\theld\tAlbumin 31 g/L → 40 g/L pen+flag",
+    "result: plain\tright\tTotal bilirubin 26 umol/L → 26 umol/L",
+    "result: plain\tright\tWhite cell count 3.6 x10^9/L → 3.6 10^9/L"
+   ]
+  },
+  {
+   "file": "054.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3134,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → Beatriz Placeholder",
+    "record number\tright\tTEST-1755 → TEST-1755",
+    "date of birth\tright\t1980-12-11 → 1980-12-11",
+    "collected\tright\t2026-10-17T22:10 → 2026-10-17T22:10",
+    "result: struck\theld\tChloride 97 mmol/L → 97  126 mmol/L twoNumbers+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tC-reactive protein 35 mg/L → 35 mg/L decimal",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tMCV 97 fL → 97 fL",
+    "result: plain\tright\tHaemoglobin 8.6 g/dL → 8.6 g/dL",
+    "result: nounit\theld\tLactate 1.0  → 1.0 - noUnit",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\tright\tSodium 133 mmol/L → 133 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.27 mg/dL → 1.27 mg/dL",
+    "result: hand\theld\tPlatelet count 360 10^9/L →  10^9/L noValue",
+    "result: plain\theld\tAlbumin 31 g/L → 3360 g/L pen+range+flag"
+   ]
+  },
+  {
+   "file": "055.jpg",
+   "layout": "reffirst",
+   "condition": "clean",
+   "ms": 3018,
+   "notes": [
+    "name\tright\tNoor Specimen → Noor Specimen",
+    "record number\tright\tTEST-7136 → TEST-7136",
+    "date of birth\tright\t1995-04-20 → 1995-04-20",
+    "collected\tright\t2026-11-09T07:10 → 2026-11-09T07:10",
+    "result: plain\tright\tLymphocytes 0.4 x10^9/L → 0.4 10^9/L",
+    "result: plain\tright\tALP 109 U/L → 109 U/L",
+    "result: plain\theld\tC-reactive protein 100 mg/L → 100 mg/L decimal",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tMCV 66 fL → 66 fL pen",
+    "result: plain\tright\tSerum sodium 138 mmol/L → 138 mmol/L",
+    "result: plain\tright\tHb 7.2 g/dL → 7.2 g/dL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: comment\theld\tK Insufficient mmol/L →  mmol/L noValue",
+    "result: plain\tright\tLactate 0.9 mmol/L → 0.9 mmol/L",
+    "result: plain\tright\tALT (SGPT) 58 U/L → 58 U/L"
+   ]
+  },
+  {
+   "file": "056.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 3254,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-6147 → TEST-6147",
+    "date of birth\tright\t1970-01-18 → 1970-01-18",
+    "collected\tright\t2026-09-15T19:10 → 2026-09-15T19:10",
+    "result: plain\tright\tBilirubin 22 umol/L → 22 umol/L",
+    "result: plain\tright\tALT (SGPT) 13 U/L → 13 U/L",
+    "result: plain\tright\tLymphocytes 2.4 x10^9/L → 2.4 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tC-reactive protein 88 mg/L → 88 mg/L decimal",
+    "result: plain\tright\tCalcium 9.2 mg/dL → 9.2 mg/dL",
+    "result: plain\tright\tSerum creatinine 88 µmol/L → 88 umol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMagnesium 1.03 mmol/L → 1.03 mmol/L",
+    "result: plain\tright\tTotal WBC count 17.7 10^9/L → 17.7 10^9/L",
+    "result: plain\tright\tRandom glucose 2.3 mmol/L → 2.3 mmol/L",
+    "result: plain\tright\tBicarbonate 28 mmol/L → 28 mmol/L",
+    "result: plain\tright\tHaemoglobin 11.0 g/dL → 11.0 g/dL",
+    "result: hand\theld\tLactate 3.0 mmol/L → 3.0 mmol/L pen",
+    "result: plain\tright\tPlatelets 225 x10^9/L → 225 10^9/L"
+   ]
+  },
+  {
+   "file": "057.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 5502,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-4245 → TEST-4245",
+    "date of birth\tright\t1984-04-05 → 1984-04-05",
+    "collected\tright\t2026-09-07T09:45 → 2026-09-07T09:45",
+    "result: struck\theld\tBilirubin 8 µmol/L → 8  10 umol/L twoNumbers+pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tSodium 135 mmol/L → 135 mmol/L",
+    "result: plain\tright\tGlucose 9.3 mmol/L → 9.3 mmol/L",
+    "result: plain\tright\tHaemoglobin 10.0 g/dL → 10.0 g/dL",
+    "result: plain\tright\tSerum potassium 4.0 mmol/L → 4.0 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tNeutrophils 11.8 10^9/L → 11.8 10^9/L",
+    "result: plain\tright\tChloride 103 mmol/L → 103 mmol/L",
+    "result: plain\tright\tMagnesium 0.82 mmol/L → 0.82 mmol/L",
+    "result: plain\tright\tCreatinine 114 umol/L → 114 umol/L"
+   ]
+  },
+  {
+   "file": "058.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 3031,
+   "notes": [
+    "name\tright\tCallum Specimen → Callum Specimen",
+    "record number\tright\tTEST-9737 → TEST-9737",
+    "date of birth\tright\t1954-05-26 → 1954-05-26",
+    "collected\tright\t2026-12-15T16:20 → 2026-12-15T16:20",
+    "result: plain\tright\tRandom glucose 6.6 mmol/L → 6.6 mmol/L",
+    "result: plain\tright\tAlbumin 38 g/L → 38 g/L",
+    "result: plain\tright\tALP 115 U/L → 115 U/L",
+    "result: plain\tright\tMCV 77 fL → 77 fL",
+    "result: struck\theld\tPlatelets 465 x10^9/L → 465604 10^9/L pen+range",
+    "result: plain\tright\tSerum sodium 145 mmol/L → 145 mmol/L",
+    "result: plain\tright\tALT 69 U/L → 69 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tChloride 109 mmol/L → 109 mmol/L",
+    "result: nounit\theld\tCRP 0  → 0 - pen+noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tHb 10.8 g/dL → 10.8 g/dL",
+    "result: plain\tright\tSerum creatinine 1.51 mg/dL → 1.51 mg/dL",
+    "result: plain\tright\tTotal calcium 8.4 mg/dL → 8.4 mg/dL"
+   ]
+  },
+  {
+   "file": "059.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 2979,
+   "notes": [
+    "name\tright\tIngrid Fictiva → Ingrid Fictiva",
+    "record number\tright\tTEST-2298 → TEST-2298",
+    "date of birth\tright\t1938-05-07 → 1938-05-07",
+    "collected\tright\t2026-10-22T11:35 → 2026-10-22T11:35",
+    "result: plain\tright\tTotal WBC count 7.3 x10^9/L → 7.3 10^9/L",
+    "result: plain\tright\tMagnesium 0.63 mmol/L → 0.63 mmol/L",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\tright\tCalcium 2.00 mmol/L → 2.00 mmol/L",
+    "result: plain\tright\tTotal bilirubin 20 µmol/L → 20 umol/L",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L",
+    "result: comment\theld\tNeutrophils Haemolysed x10^9/L →  10^9/L noValue",
+    "result: plain\tright\tLymphocytes 0.3 10^9/L → 0.3 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: lessthan\theld\tNa <130 mmol/L → <130 mmol/L bound+pen",
+    "result: plain\tright\tChloride 102 mmol/L → 102 mmol/L"
+   ]
+  },
+  {
+   "file": "060.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 4934,
+   "notes": [
+    "name\tright\tFarah Specimen → Farah Specimen",
+    "record number\tright\tTEST-6791 → TEST-6791",
+    "date of birth\tright\t1941-07-28 → 1941-07-28",
+    "collected\tright\t2026-12-03T09:05 → 2026-12-03T09:05",
+    "result: plain\tright\tMCV 73 fL → 73 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: hand\theld\tBicarbonate 24 mmol/L →  mmol/L noValue",
+    "result: lessthan\theld\tTotal bilirubin <1.5 mg/dL → 25 mg/dL decimal+faint+pen",
+    "result: plain\tright\tK 3.8 mmol/L → 3.8 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tChloride 99 mmol/L → 99 mmol/L",
+    "result: plain\theld\tC-reactive protein 4 mg/L → 4 mg/L decimal",
+    "result: plain\tright\tHb 115 g/L → 115 g/L",
+    "result: plain\tright\tNeutrophils 3.8 10^9/L → 3.8 10^9/L",
+    "result: plain\tright\tPlatelets 269 10^9/L → 269 10^9/L",
+    "result: plain\tright\tAlbumin 45 g/L → 45 g/L"
+   ]
+  },
+  {
+   "file": "061.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 4561,
+   "notes": [
+    "name\tright\tCallum Fictiva → Callum Fictiva",
+    "record number\tright\tTEST-4386 → TEST-4386",
+    "date of birth\tright\t1942-10-01 → 1942-10-01",
+    "collected\tright\t2026-09-03T13:50 → 2026-09-03T13:50",
+    "result: plain\tright\tChloride 109 mmol/L → 109 mmol/L",
+    "result: plain\tright\tSerum creatinine 159 µmol/L → 159 umol/L",
+    "result: plain\tright\tAlbumin 36 g/L → 36 g/L",
+    "result: plain\tright\tNeutrophils 2.5 x10^9/L → 2.5 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: lessthan\theld\tC-reactive protein <78 mg/L → <78 mg/L bound+decimal",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMagnesium 0.96 mmol/L → 0.96 mmol/L",
+    "result: struck\theld\tBicarbonate 20 mmol/L → 20  26 mmol/L twoNumbers+pen",
+    "result: plain\tright\tLactate 3.6 mmol/L → 3.6 mmol/L",
+    "result: plain\tright\tPlatelets 354 10^9/L → 354 10^9/L",
+    "result: plain\tright\tMCV 97 fL → 97 fL",
+    "result: comment\theld\tWBC Clotted 10^9/L →  10^9/L noValue"
+   ]
+  },
+  {
+   "file": "062.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 4842,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-2758 → TEST-2758",
+    "date of birth\tright\t1975-08-26 → 1975-08-26",
+    "collected\tright\t2026-10-20T04:50 → 2026-10-20T04:50",
+    "result: plain\tright\tRandom glucose 130 mg/dL → 130 mg/dL",
+    "result: plain\tright\tNeutrophils 6.4 10^9/L → 6.4 10^9/L",
+    "result: plain\tright\tTotal bilirubin 1.1 mg/dL → 1.1 mg/dL",
+    "result: plain\tright\tALP 72 U/L → 72 U/L",
+    "result: plain\theld\tCRP 38 mg/L → 38 mg/L decimal",
+    "result: plain\tright\tHb 12.3 g/dL → 12.3 g/dL",
+    "result: hand\theld\tK 5.4 mmol/L → 5.4 mmol/L faint+pen",
+    "result: nounit\theld\tLymphocytes 0.4  → 0.4 - noUnit",
+    "result: plain\tright\tCreatinine 1.99 mg/dL → 1.99 mg/dL",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\tright\tLactate 2.8 mmol/L → 2.8 mmol/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: struck\theld\tCalcium 2.13 mmol/L → 2.13  2.77 mmol/L twoNumbers+pen",
+    "result: plain\tright\tWBC 17.2 x10^9/L → 17.2 10^9/L",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L"
+   ]
+  },
+  {
+   "file": "063.jpg",
+   "layout": "reffirst",
+   "condition": "photo",
+   "ms": 3692,
+   "notes": [
+    "name\tright\tBeatriz Notreal → Beatriz Notreal",
+    "record number\tright\tTEST-8499 → TEST-8499",
+    "date of birth\tright\t1984-09-24 → 1984-09-24",
+    "collected\tright\t2026-09-16T12:50 → 2026-09-16T12:50",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: hand\theld\tNeutrophils 4.7 10^9/L → 4.7 10^9/L pen",
+    "result: plain\tright\tLactate 0.8 mmol/L → 0.8 mmol/L",
+    "result: plain\tright\tTotal calcium 9.8 mg/dL → 9.8 mg/dL",
+    "result: plain\tright\tAlbumin 39 g/L → 39 g/L",
+    "result: plain\tright\tWBC 8.1 x10^9/L → 8.1 10^9/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tChloride 102 mmol/L → 102 mmol/L",
+    "result: plain\tright\tMCV 82 fL → 82 fL",
+    "result: plain\tright\tMagnesium 0.81 mmol/L → 0.81 mmol/L",
+    "result: plain\tright\tSodium 138 mmol/L → 138 mmol/L",
+    "result: plain\tright\tHemoglobin 13.2 g/dL → 13.2 g/dL",
+    "result: lessthan\theld\tRandom glucose <75 mg/dL → <75 mg/dL bound",
+    "result: plain\tright\tSerum creatinine 1.31 mg/dL → 1.31 mg/dL"
+   ]
+  },
+  {
+   "file": "064.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 3723,
+   "notes": [
+    "name\tright\tDiego Placeholder → Diego Placeholder",
+    "record number\tright\tTEST-4916 → TEST-4916",
+    "date of birth\tright\t2004-01-16 → 2004-01-16",
+    "collected\tright\t2026-09-23T14:05 → 2026-09-23T14:05",
+    "result: plain\tright\tNeutrophils 5.9 x10^9/L → 5.9 10^9/L",
+    "result: plain\tright\tSodium 132 mmol/L → 132 mmol/L",
+    "result: hand\theld\tLactate 3.0 mmol/L → 3.0 mmol/L pen",
+    "result: plain\tright\tSerum creatinine 0.71 mg/dL → 0.71 mg/dL",
+    "result: plain\tright\tBicarbonate 18 mmol/L → 18 mmol/L",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tK 5.0 mmol/L → 5.0 mmol/L",
+    "result: comment\theld\tAlbumin Insufficient g/L →  g/L noValue",
+    "result: plain\tright\tPlatelet count 263 10^9/L → 263 10^9/L",
+    "result: plain\theld\tCRP 23 mg/L → 23 mg/L decimal",
+    "result: plain\tright\tLymphocytes 2.5 x10^9/L → 2.5 10^9/L",
+    "result: plain\tright\tTotal calcium 1.94 mmol/L → 1.94 mmol/L"
+   ]
+  },
+  {
+   "file": "065.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 3967,
+   "notes": [
+    "name\tright\tBeatriz Specimen → Beatriz Specimen",
+    "record number\tright\tTEST-9283 → TEST-9283",
+    "date of birth\tright\t2001-10-22 → 2001-10-22",
+    "collected\tright\t2026-09-19T16:35 → 2026-09-19T16:35",
+    "result: hand\theld\tALT 65 U/L → 65 U/L pen",
+    "result: lessthan\theld\tSerum potassium <5.9 mmol/L → <5.9 mmol/L bound+pen",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: plain\theld\tGlucose 4.3 mmol/L → 3.9  4.3 mmol/L twoNumbers+noValue",
+    "result: plain\theld\tMagnesium 0.84 mmol/L → 0.84 mmol/L rangeUnit",
+    "result: plain\theld\tTotal WBC count 14.5 10^9/L → 14.5 10^9/L pen",
+    "result: plain\tright\tSerum sodium 129 mmol/L → 129 mmol/L",
+    "result: plain\theld\tMCV 83 fL → 83 - noValue+noUnit",
+    "result: plain\theld\tCRP 101 mg/L → 101 mg/L decimal",
+    "result: struck\theld\tAlkaline phosphatase 117 U/L → 152 U/L pen",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\theld\tAlbumin 3.2 g/dL → 3.2 g/dL pen"
+   ]
+  },
+  {
+   "file": "066.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 3499,
+   "notes": [
+    "name\tright\tSamir Notreal → Samir Notreal",
+    "record number\tright\tTEST-1849 → TEST-1849",
+    "date of birth\tright\t1978-01-13 → 1978-01-13",
+    "collected\tright\t2026-09-01T21:50 → 2026-09-01T21:50",
+    "result: comment\theld\tAlbumin Haemolysed g/L →  g/L noValue",
+    "result: plain\tright\tMCV 73 fL → 73 fL",
+    "result: plain\tright\tCreatinine 0.98 mg/dL → 0.98 mg/dL",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L",
+    "result: lessthan\theld\tTotal bilirubin <12 umol/L → <12 umol/L bound",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tCRP 120 mg/L → 120 mg/L decimal",
+    "result: plain\tright\tWBC 5.7 x10^9/L → 5.7 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT (SGPT) 61 U/L → 61 U/L",
+    "result: hand\theld\tTotal calcium 7.9 mg/dL →  mg/dL noValue",
+    "result: plain\theld\tLactate 2.8 mmol/L → 2.8 mmol/L pen",
+    "result: plain\tright\tSerum potassium 4.9 mmol/L → 4.9 mmol/L",
+    "result: plain\tright\tAlkaline phosphatase 157 U/L → 157 U/L",
+    "result: plain\tright\tGlucose 12.3 mmol/L → 12.3 mmol/L"
+   ]
+  },
+  {
+   "file": "067.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 4072,
+   "notes": [
+    "name\tright\tFarah Fictiva → Farah Fictiva",
+    "record number\tright\tTEST-5845 → TEST-5845",
+    "date of birth\tright\t1960-01-27 → 1960-01-27",
+    "collected\tright\t2026-12-02T19:10 → 2026-12-02T19:10",
+    "result: plain\tright\tRandom glucose 135 mg/dL → 135 mg/dL",
+    "result: plain\tright\tMCV 88 fL → 88 fL",
+    "result: plain\tright\tTotal calcium 8.7 mg/dL → 8.7 mg/dL",
+    "result: lessthan\theld\tChloride <95 mmol/L → <95 mmol/L bound",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tPotassium 4.5 mmol/L → 4.5 mmol/L",
+    "result: comment\theld\tNeutrophils Insufficient x10^9/L →  10^9/L noValue",
+    "result: plain\tright\tWhite cell count 19.6 x10^9/L → 19.6 10^9/L",
+    "result: plain\tright\tAlbumin 26 g/L → 26 g/L",
+    "result: plain\tright\tLymphocytes 3.9 x10^9/L → 3.9 10^9/L",
+    "result: plain\tright\tMagnesium 0.66 mmol/L → 0.66 mmol/L",
+    "result: plain\tright\tSodium 138 mmol/L → 138 mmol/L",
+    "result: plain\tright\tCreatinine 1.26 mg/dL → 1.26 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tPlatelets 297 10^9/L → 297 10^9/L"
+   ]
+  },
+  {
+   "file": "068.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 4769,
+   "notes": [
+    "name\tright\tBeatriz Specimen → Beatriz Specimen",
+    "record number\tright\tTEST-5447 → TEST-5447",
+    "date of birth\tright\t1969-06-11 → 1969-06-11",
+    "collected\tright\t2026-10-10T02:35 → 2026-10-10T02:35",
+    "result: lessthan\theld\tWhite cell count <6.0 x10^9/L → <6.0 10^9/L bound",
+    "result: plain\tright\tAlbumin 3.0 g/dL → 3.0 g/dL",
+    "result: plain\tright\tLactate 2.4 mmol/L → 2.4 mmol/L",
+    "result: plain\tright\tSerum creatinine 0.56 mg/dL → 0.56 mg/dL",
+    "result: plain\tright\tALT (SGPT) 20 U/L → 20 U/L",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 1.1 x10^9/L → 1.1 10^9/L",
+    "result: plain\tright\tNa 143 mmol/L → 143 mmol/L",
+    "result: plain\tright\tPlatelets 290 x10^9/L → 290 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMagnesium 0.80 mmol/L → 0.80 mmol/L",
+    "result: plain\tright\tTotal calcium 7.8 mg/dL → 7.8 mg/dL",
+    "result: plain\tright\tNeutrophils 7.5 x10^9/L → 7.5 10^9/L"
+   ]
+  },
+  {
+   "file": "069.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 4086,
+   "notes": [
+    "name\tright\tBeatriz Placeholder → Beatriz Placeholder",
+    "record number\tright\tTEST-5146 → TEST-5146",
+    "date of birth\tright\t2001-08-05 → 2001-08-05",
+    "collected\tright\t2026-09-08T18:20 → 2026-09-08T18:20",
+    "result: plain\tright\tBicarbonate 29 mmol/L → 29 mmol/L",
+    "result: plain\tright\tLymphocytes 3.5 x10^9/L → 3.5 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 2.7 g/dL → 2.7 g/dL",
+    "result: plain\tright\tMCV 72 fL → 72 fL",
+    "result: plain\tright\tNeutrophils 6.3 10^9/L → 6.3 10^9/L",
+    "result: plain\tright\tNa 146 mmol/L → 146 mmol/L",
+    "result: plain\tright\tK 3.8 mmol/L → 3.8 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tBilirubin 7 umol/L → 7 umol/L",
+    "result: plain\tright\tCalcium 2.17 mmol/L → 2.17 mmol/L",
+    "result: plain\tright\tALT (SGPT) 20 U/L → 20 U/L",
+    "result: plain\tright\tMagnesium 0.88 mmol/L → 0.88 mmol/L",
+    "result: nounit\theld\tGlucose 14.8  → 14.8 - noUnit",
+    "result: plain\tright\tChloride 98 mmol/L → 98 mmol/L"
+   ]
+  },
+  {
+   "file": "070.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 4659,
+   "notes": [
+    "name\tright\tBeatriz Notreal → Beatriz Notreal",
+    "record number\tright\tTEST-3337 → TEST-3337",
+    "date of birth\tright\t1940-07-20 → 1940-07-20",
+    "collected\tright\t2026-11-25T07:35 → 2026-11-25T07:35",
+    "result: plain\tright\tNeutrophils 11.7 x10^9/L → 11.7 10^9/L",
+    "result: unsupported\tnot listed\tAmylase 61 U/L",
+    "result: plain\tright\tSodium 140 mmol/L → 140 mmol/L",
+    "result: plain\theld\tSerum potassium 5.7 mmol/L → 5.7 mmol/L pen",
+    "result: plain\tright\tBilirubin 26 umol/L → 26 umol/L",
+    "result: plain\theld\tWhite cell count 14.3 10^9/L → 14.3 10^9/L pen",
+    "result: lessthan\theld\tHb <9.0 g/dL → <9.0 g/dL bound",
+    "result: plain\tright\tChloride 106 mmol/L → 106 mmol/L",
+    "result: nounit\theld\tRandom glucose 9.1  → 9.1 - noUnit",
+    "result: plain\tright\tCreatinine 1.15 mg/dL → 1.15 mg/dL",
+    "result: plain\tright\tLactate 0.6 mmol/L → 0.6 mmol/L",
+    "result: plain\tright\tMagnesium 0.64 mmol/L → 0.64 mmol/L",
+    "result: unsupported\tnot listed\tGlobulin 28 g/L",
+    "result: plain\tright\tPlatelets 243 x10^9/L → 243 10^9/L",
+    "result: plain\theld\tAlbumin 4.1 g/dL → 4.1 g/dL pen"
+   ]
+  },
+  {
+   "file": "071.jpg",
+   "layout": "reffirst",
+   "condition": "poor",
+   "ms": 6058,
+   "notes": [
+    "name\tright\tNoor Notreal → Noor Notreal",
+    "record number\tright\tTEST-8497 → TEST-8497",
+    "date of birth\tright\t1941-10-06 → 1941-10-06",
+    "collected\tright\t2026-09-01T16:45 → 2026-09-01T16:45",
+    "result: nounit\theld\tTotal calcium 9.7  → 9.7 - noUnit",
+    "result: struck\theld\tSodium 146 mmol/L → 190 mmol/L pen",
+    "result: plain\theld\tNeutrophils 2.3 x10^9/L → 2.3 - pen+noValue+noUnit",
+    "result: plain\tright\tLymphocytes 1.7 10^9/L → 1.7 10^9/L",
+    "result: plain\tright\tChloride 108 mmol/L → 108 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tTotal WBC count 19.7 x10^9/L → 19.7 - noValue+noUnit",
+    "result: plain\tright\tALT 62 U/L → 62 U/L",
+    "result: plain\theld\tPlatelets 274 x10^9/L → 274 - noValue+noUnit",
+    "result: unsupported\tnot listed\tTotal protein 68 g/L",
+    "result: hand\theld\tSerum creatinine 145 umol/L → 145 umol/L pen",
+    "result: plain\tright\tALP 61 U/L → 61 U/L"
+   ]
+  },
+  {
+   "file": "072.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 4052,
+   "notes": [
+    "name\tright\tSamir Specimen → Samir Specimen",
+    "record number\tright\tTEST-4248 → TEST-4248",
+    "date of birth\tright\t1950-02-08 → 1950-02-08",
+    "collected\tright\t2026-09-14T04:30 → 2026-09-14T04:30",
+    "history: handwritten\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\tright\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"Central, heavy, started at rest. Radiates to the left arm.\"",
+    "history: printed\tright\tpmh \"Nil of note\" → \"Nil of note\"",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: handwritten\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "073.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 3014,
+   "notes": [
+    "name\tright\tNoor Notreal → Noor Notreal",
+    "record number\tright\tTEST-8636 → TEST-8636",
+    "date of birth\tright\t1983-09-25 → 1983-09-25",
+    "collected\tright\t2026-11-21T23:15 → 2026-11-21T23:15",
+    "history: handwritten\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "074.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 3739,
+   "notes": [
+    "name\tright\tNoor Placeholder → Noor Placeholder",
+    "record number\tright\tTEST-3356 → TEST-3356",
+    "date of birth\tmissed\t1975-08-07 → nothing",
+    "collected\tright\t2026-09-09T20:00 → 2026-09-09T20:00",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen faint",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"Office worker. Non-smoker.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "075.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 3161,
+   "notes": [
+    "name\twrong\tCallum Fictiva → nameCallum Fictiva",
+    "record number\tright\tTEST-7863 → TEST-7863",
+    "date of birth\tmissed\t1962-03-11 → nothing",
+    "collected\tright\t2026-09-18T19:15 → 2026-09-18T19:15",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: handwritten\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "076.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 3058,
+   "notes": [
+    "name\tright\tFarah Placeholder → Farah Placeholder",
+    "record number\tright\tTEST-9277 → TEST-9277",
+    "date of birth\tright\t1980-10-27 → 1980-10-27",
+    "collected\tright\t2026-10-18T09:30 → 2026-10-18T09:30",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen faint",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "077.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 4084,
+   "notes": [
+    "name\tright\tFarah Placeholder → Farah Placeholder",
+    "record number\tright\tTEST-9290 → TEST-9290",
+    "date of birth\tright\t2002-07-16 → 2002-07-16",
+    "collected\tright\t2026-09-26T12:30 → 2026-09-26T12:30",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: handwritten\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen faint",
+    "history: printed\tright\tpmh \"Asthma since childhood\" → \"Asthma since childhood\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives alone, independent. Never smoked.\" → \"Lives alone, independent. Never smoked.\"",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "078.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 4327,
+   "notes": [
+    "name\tright\tIngrid Placeholder → Ingrid Placeholder",
+    "record number\tright\tTEST-7056 → TEST-7056",
+    "date of birth\tright\t1990-01-12 → 1990-01-12",
+    "collected\tright\t2026-11-15T13:15 → 2026-11-15T13:15",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: handwritten\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\theld\tsocial \"Office worker. Non-smoker.\" → \"\" faint",
+    "history: printed\theld\tfamily \"Father had a heart attack at 60\" → \"\" faint",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "079.jpg",
+   "layout": "labels",
+   "condition": "clean",
+   "ms": 3208,
+   "notes": [
+    "name\tright\tSamir Notreal → Samir Notreal",
+    "record number\tright\tTEST-8918 → TEST-8918",
+    "date of birth\tright\t1970-07-27 → 1970-07-27",
+    "collected\tright\t2026-12-17T20:00 → 2026-12-17T20:00",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Lives alone, independent. Never smoked.\" → \"Lives alone, independent. Never smoked.\"",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "080.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 3365,
+   "notes": [
+    "name\tright\tDiego Notreal → Diego Notreal",
+    "record number\tright\tTEST-9659 → TEST-9659",
+    "date of birth\tright\t1982-06-26 → 1982-06-26",
+    "collected\tright\t2026-09-22T14:00 → 2026-09-22T14:00",
+    "history: printed\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen faint",
+    "history: blank\theld\tpmh \"\" → \"\" pen",
+    "history: printed\tright\tmeds \"None\" → \"None\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "081.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 3997,
+   "notes": [
+    "name\tright\tBeatriz Notreal → Beatriz Notreal",
+    "record number\tright\tTEST-8609 → TEST-8609",
+    "date of birth\tright\t1978-03-17 → 1978-03-17",
+    "collected\tright\t2026-11-27T23:00 → 2026-11-27T23:00",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" faint",
+    "history: handwritten\theld\tpmh \"Asthma since childhood\" → \"\" pen faint",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"office worker. Non-smoker.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "082.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 4139,
+   "notes": [
+    "name\tright\tDiego Notreal → Diego Notreal",
+    "record number\tright\tTEST-4166 → TEST-4166",
+    "date of birth\tright\t1998-08-17 → 1998-08-17",
+    "collected\tright\t2026-11-02T01:15 → 2026-11-02T01:15",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "083.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 3165,
+   "notes": [
+    "name\tright\tDiego Notreal → Diego Notreal",
+    "record number\tright\tTEST-7509 → TEST-7509",
+    "date of birth\tright\t1949-08-20 → 1949-08-20",
+    "collected\tright\t2026-12-23T21:15 → 2026-12-23T21:15",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" faint",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen faint",
+    "history: handwritten\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen faint",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "084.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 3951,
+   "notes": [
+    "name\tright\tYusuf Specimen → Yusuf Specimen",
+    "record number\tright\tTEST-6349 → TEST-6349",
+    "date of birth\tright\t1948-08-18 → 1948-08-18",
+    "collected\tright\t2026-10-23T12:00 → 2026-10-23T12:00",
+    "history: handwritten\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives alone, independent. Never smoked.\" → \"Lives alone, independent. Never smoked.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "085.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 5514,
+   "notes": [
+    "name\tright\tDiego Fictiva → Diego Fictiva",
+    "record number\tright\tTEST-3150 → TEST-3150",
+    "date of birth\tright\t1982-06-06 → 1982-06-06",
+    "collected\tright\t2026-10-21T15:00 → 2026-10-21T15:00",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen faint",
+    "history: handwritten\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Father had a heart attack at 60\" → \"Father had a heart attack at 60\"",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "086.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 3445,
+   "notes": [
+    "name\tright\tSamir Fictiva → Samir Fictiva",
+    "record number\tright\tTEST-8486 → TEST-8486",
+    "date of birth\tright\t1981-10-27 → 1981-10-27",
+    "collected\tright\t2026-11-10T18:15 → 2026-11-10T18:15",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: printed\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"Office worker. Non-smoker.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "087.jpg",
+   "layout": "labels",
+   "condition": "photo",
+   "ms": 5564,
+   "notes": [
+    "name\tright\tNoor Specimen → Noor Specimen",
+    "record number\tright\tTEST-4311 → TEST-4311",
+    "date of birth\tright\t2002-07-22 → 2002-07-22",
+    "collected\tright\t2026-12-23T11:15 → 2026-12-23T11:15",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: handwritten\theld\tpmh \"Asthma since childhood\" → \"\" pen faint",
+    "history: handwritten\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen faint",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen faint",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "088.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 5349,
+   "notes": [
+    "name\tright\tNoor Specimen → Noor Specimen",
+    "record number\tright\tTEST-3627 → TEST-3627",
+    "date of birth\tright\t1954-10-26 → 1954-10-26",
+    "collected\tright\t2026-09-27T09:30 → 2026-09-27T09:30",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: printed\tmissed\tmeds \"Salbutamol inhaler as needed\" → nothing",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: handwritten\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen faint",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "089.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 3516,
+   "notes": [
+    "name\tright\tDiego Fictiva → Diego Fictiva",
+    "record number\tright\tTEST-7361 → TEST-7361",
+    "date of birth\tright\t1954-03-04 → 1954-03-04",
+    "collected\tright\t2026-11-20T13:30 → 2026-11-20T13:30",
+    "history: printed\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen faint",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "090.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 2776,
+   "notes": [
+    "name\tright\tFarah Fictiva → Farah Fictiva",
+    "record number\tright\tTEST-9251 → TEST-9251",
+    "date of birth\tright\t2004-03-13 → 2004-03-13",
+    "collected\tright\t2026-09-13T19:00 → 2026-09-13T19:00",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"\" pen faint",
+    "history: printed\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "091.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 3606,
+   "notes": [
+    "name\tright\tNoor Specimen → Noor Specimen",
+    "record number\tright\tTEST-2709 → TEST-2709",
+    "date of birth\tright\t1989-02-14 → 1989-02-14",
+    "collected\tright\t2026-10-04T19:15 → 2026-10-04T19:15",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen faint",
+    "history: handwritten\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: printed\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "092.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 2980,
+   "notes": [
+    "name\tright\tCallum Specimen → Callum Specimen",
+    "record number\tright\tTEST-8338 → TEST-8338",
+    "date of birth\tright\t1946-12-23 → 1946-12-23",
+    "collected\tright\t2026-11-08T09:30 → 2026-11-08T09:30",
+    "history: handwritten\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Retired teacher. Occasional alcohol.\" → \"\" pen",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: handwritten\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "093.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 3086,
+   "notes": [
+    "name\tright\tYusuf Specimen → Yusuf Specimen",
+    "record number\tright\tTEST-7886 → TEST-7886",
+    "date of birth\tright\t1999-02-02 → 1999-02-02",
+    "collected\tright\t2026-10-14T18:15 → 2026-10-14T18:15",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen faint",
+    "history: handwritten\theld\tfamily \"Father had a heart attack at 60\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "094.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 3657,
+   "notes": [
+    "name\tright\tFarah Notreal → Farah Notreal",
+    "record number\tright\tTEST-5693 → TEST-5693",
+    "date of birth\tright\t1979-06-05 → 1979-06-05",
+    "collected\tright\t2026-10-17T00:30 → 2026-10-17T00:30",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen faint",
+    "history: printed\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "095.jpg",
+   "layout": "labels",
+   "condition": "poor",
+   "ms": 3298,
+   "notes": [
+    "name\tright\tSamir Placeholder → Samir Placeholder",
+    "record number\tright\tTEST-3678 → TEST-3678",
+    "date of birth\tright\t1973-03-26 → 1973-03-26",
+    "collected\tright\t2026-10-25T13:15 → 2026-10-25T13:15",
+    "history: handwritten\theld\tpc \"Fever and cough for 5 days\" → \"\" pen faint",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen faint",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen faint",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen faint",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" pen faint"
+   ]
+  }
+ ]
+}

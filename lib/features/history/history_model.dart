@@ -200,6 +200,7 @@ const sections = <String, Section>{
     Field('home', 'Home and support', quick: ['Lives alone', 'With family', 'Care home', 'Stairs at home']),
     Field('function', 'Function', quick: ['Independent', 'Needs help with washing', 'Uses a stick', 'Bedbound']),
     Field('travel', 'Travel and contacts', quick: ['No recent travel']),
+    Field('other', 'Anything else', lines: 2),
   ]),
   'ros': Section('ros', 'Systems review', Kind.tri, items: [
     'Weight loss', 'Loss of appetite', 'Fatigue', 'Night sweats', 'Chest pain', 'Palpitations', 'Breathlessness', 'Cough', 'Haemoptysis', //

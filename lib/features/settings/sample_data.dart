@@ -30,18 +30,27 @@ abstract final class SampleData {
     final db = s.db, now = DateTime.now(), today = dayOf(now);
     DateTime at(int day, int h, [int m = 0]) => DateTime(today.year, today.month, today.day + day, h, m);
 
+    int ago(num hours) => now.subtract(Duration(minutes: (hours * 60).round())).millisecondsSinceEpoch;
+    Rec seen(num plan, [num rest = 20]) => {'plan_at': ago(plan), 'severity_at': ago(plan), 'diagnosis_at': ago(rest), 'allergies_at': ago(rest)};
+    // Never in the future, whatever time of day this is tried.
+    final bloods = at(0, 6, 30).isAfter(now) ? now.subtract(const Duration(hours: 1)) : at(0, 6, 30);
+
+    final born = DateTime(today.year - 58, 1, 14);
     db.put('patients', {
-      'id': 'demo-1', 'name': 'Meera Sample', 'mrn': 'TEST-0412', 'age': '58 y', 'sex': 'female', 'ward': '4B', 'bed': '12', //
+      ...seen(3),
+      'id': 'demo-1', 'name': 'Meera Sample', 'mrn': 'TEST-0412', 'dob': born.toIso8601String().substring(0, 10), 'sex': 'female', 'ward': '4B', 'bed': '12', //
       'diagnosis': 'Community-acquired pneumonia, AKI', 'problems': 'Right lower lobe pneumonia\nAKI stage 2 on CKD 3\nType 2 diabetes',
       'allergies': 'Penicillin (rash)', 'meds': 'Levofloxacin 750 mg IV every 48 h\nInsulin glargine 12 units at night\nParacetamol 1 g four times a day',
       'plan': 'Repeat renal function this evening\nChase blood cultures\nChest X-ray in the morning', 'severity': 'watcher',
     });
     db.put('patients', {
+      ...seen(31, 40),
       'id': 'demo-2', 'name': 'Daniel Sample', 'mrn': 'TEST-0398', 'age': '71 y', 'sex': 'male', 'ward': '4B', 'bed': '3', //
       'diagnosis': 'Inferior STEMI, day 2 after PCI', 'problems': 'Inferior STEMI, stent to RCA\nHypertension', 'allergies': 'None known',
       'meds': 'Aspirin 75 mg\nTicagrelor 90 mg twice a day\nAtorvastatin 80 mg\nBisoprolol 2.5 mg', 'plan': 'Echo today\nCardiac rehab referral', 'severity': 'stable',
     });
     db.put('patients', {
+      ...seen(1),
       'id': 'demo-3', 'name': 'Ruth Sample', 'mrn': 'TEST-0425', 'age': '34 y', 'sex': 'female', 'ward': 'HDU', 'bed': '2', //
       'diagnosis': 'Diabetic ketoacidosis', 'problems': 'DKA, severe\nType 1 diabetes\nUrinary infection', 'allergies': 'None known',
       'plan': 'Hourly glucose and ketones\nPotassium every 4 hours', 'severity': 'unstable',
@@ -53,7 +62,7 @@ abstract final class SampleData {
 
     void lab(String p, String test, List<double> v, {int stepH = 24}) {
       for (final (i, x) in v.indexed) {
-        db.put('labs', {'patient_id': p, 'test': test, 'value': x, 'taken': at(0, 6, 30).subtract(Duration(hours: stepH * (v.length - 1 - i)))});
+        db.put('labs', {'patient_id': p, 'test': test, 'value': x, 'taken': bloods.subtract(Duration(hours: stepH * (v.length - 1 - i)))});
       }
     }
 
@@ -76,13 +85,17 @@ abstract final class SampleData {
     ]) {
       db.put('events', {'id': id, 'kind': kind.name, 'title': title, 'starts': a, 'ends': b, 'location': loc});
     }
-    for (final (id, title, p, due, urgent) in [
-      ('demo-t1', 'Repeat potassium', 'demo-3', now.add(const Duration(minutes: 45)), true),
-      ('demo-t2', 'Chase blood cultures', 'demo-1', at(0, 15), false),
-      ('demo-t3', 'Book echo', 'demo-2', at(0, 12), false),
-      ('demo-t4', 'Discharge summary for bed 7', null, null, false),
+    final me = s.settings.me, early = bloods.subtract(const Duration(hours: 1)).millisecondsSinceEpoch;
+    for (final (id, title, p, due, more) in <(String, String, String?, DateTime?, Rec)>[
+      ('demo-t1', 'Repeat potassium', 'demo-3', now.add(const Duration(minutes: 45)), {'urgent': 1, 'test': 'k', 'owner': me, 'ack': ago(1)}),
+      ('demo-t2', 'Chase blood cultures', 'demo-1', now.subtract(const Duration(hours: 2)), {'owner': 'Lena Example'}),
+      ('demo-t3', 'Book echo', 'demo-2', now.subtract(const Duration(hours: 1)), {'owner': me, 'ack': ago(5), 'state': 'notdone', 'state_at': ago(1), 'reason': 'Echo list full'}),
+      ('demo-t4', 'Discharge summary for bed 7', null, null, {'owner': me, 'ack': ago(2)}),
+      ('demo-t5', 'Repeat creatinine', 'demo-1', now.add(const Duration(hours: 2)), {'test': 'cr', 'owner': me, 'ack': ago(3), 'state': 'sent', 'state_at': ago(.5)}),
+      ('demo-t6', 'Update family', 'demo-1', null, {'owner': me, 'ack': ago(4), 'done': ago(.7)}),
+      ('demo-t7', 'Check glucose', 'demo-3', now.add(const Duration(hours: 1)), {'test': 'glu', 'owner': me, 'ack': early}),
     ]) {
-      db.put('tasks', {'id': id, 'title': title, 'patient_id': p, 'due': due, 'urgent': urgent});
+      db.put('tasks', {'id': id, 'title': title, 'patient_id': p, 'due': due, 'urgent': 0, 'created': id == 'demo-t7' ? early : ago(6), ...more});
     }
     db.put('consults', {
       'id': 'demo-c1', 'patient_id': 'demo-1', 'direction': 'out', 'specialty': 'Nephrology', 'urgency': 'urgent', 'status': 'open', //
@@ -100,8 +113,9 @@ abstract final class SampleData {
 
     for (final (p, cat, title, day, w, h, paint) in <(String?, Category, String, int, int, int, void Function(Canvas, Size))>[
       ('demo-1', Category.xray, 'Chest X-ray, admission', -3, 900, 1000, paintChest),
-      ('demo-1', Category.bloods, 'Renal profile', -1, 900, 1200, paintReport),
+      ('demo-1', Category.bloods, 'Renal profile', -1, 1200, 1600, (c, z) => paintReport(c, z, taken: bloods.subtract(const Duration(days: 1)), dob: born)),
       ('demo-2', Category.ecg, '12-lead on arrival', -2, 1400, 900, paintEcg),
+      ('demo-4', Category.document, 'Clinic history sheet', -6, 1200, 1600, paintHistory),
       ('demo-4', Category.microscopy, 'Duodenal biopsy, H&E', -6, 1100, 1100, paintHisto),
       ('demo-3', Category.ct, 'CT head', 0, 1000, 1000, paintCt),
       (null, Category.ecg, 'Rhythm strip', 0, 1400, 700, paintEcg),
@@ -294,13 +308,19 @@ void paintHisto(Canvas c, Size s) {
   }
 }
 
-void paintReport(Canvas c, Size s) {
+String _day(DateTime d) => '${'${d.day}'.padLeft(2, '0')} ${const ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.month - 1]} ${d.year}';
+
+void paintReport(Canvas c, Size s, {required DateTime taken, required DateTime dob}) {
   final w = s.width;
   c.drawRect(Offset.zero & s, Paint()..color = const Color(0xFFFCFCFA));
   _text(c, 'SAMPLE HOSPITAL', Offset(w * .08, w * .07), w * .038, const Color(0xFF1B2A27));
   _text(c, 'Department of Clinical Biochemistry', Offset(w * .08, w * .125), w * .024, const Color(0xFF52625E));
   c.drawLine(Offset(w * .08, w * .18), Offset(w * .92, w * .18), Paint()..color = const Color(0xFF9BA8A4));
-  _text(c, 'Meera Sample    TEST-0412    58 F', Offset(w * .08, w * .205), w * .026, const Color(0xFF1B2A27), mono: true);
+  const ink = Color(0xFF1B2A27);
+  _text(c, 'Name: Meera Sample', Offset(w * .08, w * .205), w * .026, ink);
+  _text(c, 'Hospital No: TEST-0412', Offset(w * .55, w * .205), w * .026, ink);
+  _text(c, 'DOB: ${_day(dob)}', Offset(w * .08, w * .245), w * .026, ink);
+  _text(c, 'Collected: ${_day(taken)} ${'${taken.hour}'.padLeft(2, '0')}:${'${taken.minute}'.padLeft(2, '0')}', Offset(w * .55, w * .245), w * .026, ink);
   for (final (i, (a, b, d, f)) in const [
     ('Sodium', '136', '135-145 mmol/L', ''), ('Potassium', '5.4', '3.5-5.0 mmol/L', 'H'), ('Chloride', '104', '98-107 mmol/L', ''), //
     ('Bicarbonate', '19', '22-29 mmol/L', 'L'), ('Urea nitrogen', '48', '7-20 mg/dL', 'H'), ('Creatinine', '2.6', '0.5-1.1 mg/dL', 'H'), ('Glucose', '168', '70-140 mg/dL', 'H'),
@@ -308,8 +328,36 @@ void paintReport(Canvas c, Size s) {
     final y = w * (.31 + i * .075);
     _text(c, a, Offset(w * .08, y), w * .029, const Color(0xFF1B2A27));
     _text(c, b, Offset(w * .43, y), w * .031, const Color(0xFF1B2A27), mono: true);
-    _text(c, f, Offset(w * .55, y), w * .031, const Color(0xFFB3261E), mono: true);
+    _text(c, f, Offset(w * .55, y), w * .031, const Color(0xFF1B2A27), mono: true);
     _text(c, d, Offset(w * .62, y), w * .024, const Color(0xFF52625E), mono: true);
     c.drawLine(Offset(w * .08, y + w * .053), Offset(w * .92, y + w * .053), Paint()..color = const Color(0xFFE2E7E5));
+  }
+}
+
+/// A typed clinic sheet, with one heading left empty.
+void paintHistory(Canvas c, Size s) {
+  final w = s.width;
+  const ink = Color(0xFF1B2A27);
+  c.drawRect(Offset.zero & s, Paint()..color = const Color(0xFFFCFCFA));
+  _text(c, 'SAMPLE HOSPITAL', Offset(w * .08, w * .06), w * .036, ink);
+  _text(c, 'Name: Omar Sample', Offset(w * .08, w * .13), w * .026, ink);
+  _text(c, 'Hospital No: TEST-0377', Offset(w * .55, w * .13), w * .026, ink);
+  var y = w * .21;
+  for (final (h, l) in const [
+    ('Presenting complaint:', ['Bloating and loose stools for eight months']),
+    ('History of presenting complaint:', ['Symptoms settle when he avoids bread and pasta.', 'Has lost four kilograms without trying.']),
+    ('Past medical history:', ['Iron deficiency anaemia, treated last year']),
+    ('Allergies:', ['Latex, itchy rash']),
+    ('Drug history:', ['Ferrous fumarate 210 mg once a day']),
+    ('Family history:', <String>[]),
+    ('Social history:', ['Works as a baker. Never smoked.']),
+  ]) {
+    _text(c, h, Offset(w * .08, y), w * .027, ink);
+    y += w * .045;
+    for (final t in l) {
+      _text(c, t, Offset(w * .08, y), w * .027, ink);
+      y += w * .042;
+    }
+    y += w * .028;
   }
 }

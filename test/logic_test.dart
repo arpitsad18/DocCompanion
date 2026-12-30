@@ -69,7 +69,7 @@ void main() {
         expect((await guess(paintCt, 800, 800)).take(2), contains(Category.ct));
         expect((await guess(paintEcg, 1400, 900)).first, Category.ecg);
         expect((await guess(paintHisto, 900, 900)).take(2), contains(Category.microscopy));
-        expect((await guess(paintReport, 900, 1200)).take(2), contains(Category.bloods));
+        expect((await guess((c, z) => paintReport(c, z, taken: DateTime(2026, 3, 9), dob: DateTime(1968)), 900, 1200)).take(2), contains(Category.bloods));
       });
     });
   });

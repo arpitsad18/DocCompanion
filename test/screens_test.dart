@@ -15,12 +15,16 @@ import 'package:doc_companion/features/history/history_export.dart';
 import 'package:doc_companion/features/home/search_page.dart';
 import 'package:doc_companion/features/home/shell.dart';
 import 'package:doc_companion/features/lock/onboarding.dart';
+import 'package:doc_companion/features/media/image_tools.dart';
 import 'package:doc_companion/features/media/viewer.dart';
 import 'package:doc_companion/features/notes/note_editor.dart';
 import 'package:doc_companion/features/patients/labs_view.dart';
 import 'package:doc_companion/features/patients/patient_page.dart';
 import 'package:doc_companion/features/research/pubmed.dart';
 import 'package:doc_companion/features/research/research_page.dart';
+import 'package:doc_companion/features/scan/ocr.dart';
+import 'package:doc_companion/features/scan/reader.dart';
+import 'package:doc_companion/features/scan/scan_page.dart';
 import 'package:doc_companion/features/schedule/schedule_page.dart';
 import 'package:doc_companion/features/settings/backup_page.dart';
 import 'package:doc_companion/features/settings/sample_data.dart';
@@ -36,6 +40,7 @@ import 'package:doc_companion/features/voice/speech_ui.dart';
 import 'package:doc_companion/features/work/cme_page.dart';
 import 'package:doc_companion/features/work/handover_page.dart';
 import 'package:doc_companion/features/work/logbook_page.dart';
+import 'package:doc_companion/features/work/receive_page.dart';
 import 'package:doc_companion/features/work/tasks_page.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -106,6 +111,28 @@ Future<void> _data(Session s) async {
   await s.vault.write('r1', Uint8List(32000));
 }
 
+/// Hands back what the real reader made of the sample sheets (see
+/// scan_engine_test.dart), with the real photo.
+/// The sample report is always yesterday's; the recording was made once.
+String _now(String s) {
+  final d = DateTime.now().subtract(const Duration(days: 1)), b = DateTime.now().year - 58;
+  const m = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  return s.replaceAll('"t":"1968"', '"t":"$b"').replaceAll('"t":"09"', '"t":"${'${d.day}'.padLeft(2, '0')}"').replaceAll('"t":"Mar"', '"t":"${m[d.month - 1]}"').replaceAll('"t":"2026"', '"t":"${d.year}"');
+}
+
+class RecordedReader extends PageReader {
+  RecordedReader(this.name);
+  final String name;
+  @override
+  Future<ReadPage> read(Session s, String mediaId, {void Function(double)? onProgress}) async =>
+      ReadPage(PageText.fromJson(jsonDecode(_now(File('test/fixtures/$name.json').readAsStringSync())) as Map<String, dynamic>), await decodeBounded(await s.vault.readAll(mediaId)));
+}
+
+Widget _scan(Session s, String title, SheetKind k, {String? patient}) {
+  newReader = () => RecordedReader(k == SheetKind.lab ? 'scan_report' : 'scan_history');
+  return ScanPage(mediaId: _media(s, title), kind: k, patientId: patient);
+}
+
 typedef Stop = (String name, Widget Function(Session s), {double scroll});
 
 final fakeSearch = MockClient((r) async => r.url.path.contains('esearch')
@@ -135,6 +162,16 @@ final stops = <Stop>[
   ('tasks', (_) => const TasksPage(), scroll: 0),
   ('consults', (_) => const ConsultsPage(), scroll: 0),
   ('handover', (_) => const HandoverPage(), scroll: 0),
+  ('handover_more', (_) => const HandoverPage(), scroll: 520),
+  ('receive', (s) {
+    final id = startHandover(s);
+    s.db.put('handovers', {'id': id, 'receiver': 'Lena Example', 'status': 'given', 'given': DateTime.now()});
+    return ReceivePage(id: id);
+  }, scroll: 0),
+  ('scan_lab', (s) => _scan(s, 'Renal profile', SheetKind.lab, patient: 'demo-1'), scroll: 0),
+  ('scan_lab_rows', (s) => _scan(s, 'Renal profile', SheetKind.lab, patient: 'demo-1'), scroll: 620),
+  ('scan_wrong', (s) => _scan(s, 'Renal profile', SheetKind.lab, patient: 'demo-2'), scroll: 0),
+  ('scan_history', (s) => _scan(s, 'Clinic history sheet', SheetKind.history), scroll: 0),
   ('cme', (_) => const CmePage(), scroll: 0),
   ('logbook', (_) => const LogbookPage(), scroll: 0),
   ('calculators', (_) => const CalculatorsPage(), scroll: 0),
@@ -191,7 +228,7 @@ void main() {
       if (t.takeException() case final e?) broken.add('$where: ${'$e'.split('\n').first}');
     }
 
-    for (final (i, name) in ['today', 'patients', 'vault', 'toolkit'].indexed) {
+    for (final (i, name) in ['today', 'ward', 'vault', 'toolkit'].indexed) {
       t.state<ShellState>(find.byType(Shell)).go(i);
       await t.settle(shots != null ? 20 : 6);
       check(name);
@@ -200,7 +237,7 @@ void main() {
     final nav = t.state<DocCompanionAppState>(find.byType(DocCompanionApp)).navigator.currentState!;
     for (final (name, page, :scroll) in stops) {
       nav.push(MaterialPageRoute<void>(builder: (_) => page(s))).ignore();
-      await t.settle(shots != null && RegExp('^(viewer|compare|redact|patient)').hasMatch(name) ? 30 : 8);
+      await t.settle(shots != null && RegExp('^(viewer|compare|redact|patient|scan)').hasMatch(name) ? 30 : 8);
       if (scroll > 0) {
         await t.drag(find.byType(Scrollable).first, Offset(0, -scroll));
         await t.settle(2);
@@ -216,6 +253,39 @@ void main() {
     debugDisableShadows = true;
     expect(broken, isEmpty);
   }
+
+  // A field takes in the text around it unless something keeps them apart, and
+  // then a screen reader reads a whole card as one box.
+  testWidgets('a text box reads out only its own label', (t) async {
+    final h = t.ensureSemantics();
+    final s = await boot(t, dark: false, size: const Size(412, 892));
+    final nav = t.state<DocCompanionAppState>(find.byType(DocCompanionApp)).navigator.currentState!;
+    final bad = <String>[];
+    for (final (name, page, scroll: _) in stops) {
+      nav.push(MaterialPageRoute<void>(builder: (_) => page(s))).ignore();
+      await t.settle(8);
+      final fields = [
+        for (final e in find.byType(EditableText).evaluate()) t.getRect(find.byWidget(e.widget).first).height,
+      ];
+      final tallest = fields.isEmpty ? 0.0 : fields.reduce((a, b) => a > b ? a : b);
+      void look(SemanticsNode n) {
+        final d = n.getSemanticsData();
+        if (d.flagsCollection.isTextField && (d.rect.height > tallest + 70 || d.label.split('\n').length > 3)) bad.add('$name: ${d.label.replaceAll('\n', ' / ')} ${d.rect.height}');
+        n.visitChildren((c) {
+          look(c);
+          return true;
+        });
+      }
+
+      look(t.binding.renderViews.first.owner!.semanticsOwner!.rootSemanticsNode!);
+      nav.popUntil((r) => r.isFirst);
+      await t.settle(3);
+    }
+    h.dispose();
+    await t.pumpWidget(const SizedBox());
+    await t.settle(2);
+    expect(bad, isEmpty);
+  });
 
   testWidgets('light', (t) => walk(t, 'light', dark: false, size: const Size(412, 892)));
   testWidgets('dark', (t) => walk(t, 'dark', dark: true, size: const Size(412, 892)));

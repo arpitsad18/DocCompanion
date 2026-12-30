@@ -117,6 +117,17 @@ class Settings extends ChangeNotifier {
 
   set lastBackup(DateTime? v) => _w('lastBackup', v?.millisecondsSinceEpoch);
 
+  /// Hours after which a plan or severity counts as out of date at handover.
+  int get staleHours => int.parse(_s('staleHours', '24'));
+  set staleHours(int v) => _w('staleHours', v);
+  Duration get stale => Duration(hours: staleHours);
+
+  /// Your name on a job. Without one, "Me".
+  String get me => name.trim().isEmpty ? 'Me' : name.trim();
+
+  /// "Me" was written before a name was set, and still means you.
+  bool isMe(String? owner) => owner != null && (owner == me || owner == 'Me');
+
   String get speechPack => _s('speechPack', 'base.en');
   set speechPack(String v) => _w('speechPack', v);
 

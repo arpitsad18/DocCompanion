@@ -8,6 +8,7 @@ import '../../core/ui.dart';
 import '../../data/db.dart';
 import '../../data/labs.dart';
 import '../../data/models.dart';
+import '../ward/ward_tab.dart' show addResults;
 
 Color flagColor(BuildContext context, Flag f) => f.critical ? context.dc.danger : (f.abnormal ? context.dc.warn : context.dc.ink);
 
@@ -29,7 +30,7 @@ class LabsView extends StatelessWidget {
                 title: 'No results yet',
                 body: 'Enter the values you’re following and see them flagged and trended.',
                 action: 'Add results',
-                onAction: () => push(context, LabEntryPage(patient: patient), dialog: true),
+                onAction: () => addResults(context, patient),
               ),
             ]);
           }
@@ -55,7 +56,7 @@ class LabsView extends StatelessWidget {
                 style: FilledButton.styleFrom(minimumSize: const Size(64, 42)),
                 icon: const Icon(Icons.add, size: 20),
                 label: const Text('Add results'),
-                onPressed: () => push(context, LabEntryPage(patient: patient), dialog: true),
+                onPressed: () => addResults(context, patient),
               ),
             ]),
             const SizedBox(height: 12),

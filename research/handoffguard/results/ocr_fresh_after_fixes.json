@@ -1,0 +1,2639 @@
+{
+ "tally": {
+  "upright": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "name": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "record number": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "date of birth": {
+   "clean": {
+    "right": 30,
+    "missed": 2
+   },
+   "all": {
+    "right": 94,
+    "missed": 2
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "collected": {
+   "clean": {
+    "right": 32
+   },
+   "all": {
+    "right": 96
+   },
+   "photo": {
+    "right": 32
+   },
+   "poor": {
+    "right": 32
+   }
+  },
+  "result: plain": {
+   "clean": {
+    "right": 143,
+    "held": 18
+   },
+   "all": {
+    "right": 414,
+    "held": 89,
+    "missed": 3
+   },
+   "photo": {
+    "right": 148,
+    "held": 19,
+    "missed": 1
+   },
+   "poor": {
+    "right": 123,
+    "held": 52,
+    "missed": 2
+   }
+  },
+  "result: unsupported": {
+   "clean": {
+    "listed": 48
+   },
+   "all": {
+    "listed": 144
+   },
+   "photo": {
+    "listed": 48
+   },
+   "poor": {
+    "listed": 48
+   }
+  },
+  "result: hand": {
+   "clean": {
+    "held": 14
+   },
+   "all": {
+    "held": 31
+   },
+   "photo": {
+    "held": 9
+   },
+   "poor": {
+    "held": 8
+   }
+  },
+  "result: comment": {
+   "clean": {
+    "missed": 3,
+    "held": 4
+   },
+   "all": {
+    "missed": 7,
+    "held": 19
+   },
+   "photo": {
+    "missed": 3,
+    "held": 8
+   },
+   "poor": {
+    "missed": 1,
+    "held": 7
+   }
+  },
+  "result: nounit": {
+   "clean": {
+    "held": 11
+   },
+   "all": {
+    "held": 31
+   },
+   "photo": {
+    "held": 11
+   },
+   "poor": {
+    "held": 9
+   }
+  },
+  "result: lessthan": {
+   "clean": {
+    "held": 10
+   },
+   "all": {
+    "held": 28
+   },
+   "photo": {
+    "held": 10
+   },
+   "poor": {
+    "held": 8
+   }
+  },
+  "result: struck": {
+   "clean": {
+    "held": 12
+   },
+   "all": {
+    "held": 28,
+    "missed": 1
+   },
+   "photo": {
+    "held": 8,
+    "missed": 1
+   },
+   "poor": {
+    "held": 8
+   }
+  },
+  "result: twocolumns": {
+   "clean": {
+    "held": 54
+   },
+   "all": {
+    "held": 154
+   },
+   "photo": {
+    "held": 52
+   },
+   "poor": {
+    "held": 48
+   }
+  },
+  "history: printed": {
+   "clean": {
+    "right": 32,
+    "held": 9
+   },
+   "all": {
+    "right": 56,
+    "held": 71
+   },
+   "photo": {
+    "held": 21,
+    "right": 24
+   },
+   "poor": {
+    "held": 41
+   }
+  },
+  "history: handwritten": {
+   "clean": {
+    "held": 17
+   },
+   "all": {
+    "held": 49
+   },
+   "photo": {
+    "held": 14
+   },
+   "poor": {
+    "held": 18
+   }
+  },
+  "history: blank": {
+   "clean": {
+    "right": 6
+   },
+   "all": {
+    "right": 16
+   },
+   "photo": {
+    "right": 5
+   },
+   "poor": {
+    "right": 5
+   }
+  }
+ },
+ "ms": [
+  2978,
+  3019,
+  3115,
+  3137,
+  3143,
+  3169,
+  3204,
+  3206,
+  3258,
+  3272,
+  3289,
+  3294,
+  3307,
+  3343,
+  3359,
+  3362,
+  3386,
+  3402,
+  3449,
+  3455,
+  3472,
+  3477,
+  3487,
+  3492,
+  3494,
+  3494,
+  3496,
+  3502,
+  3517,
+  3540,
+  3547,
+  3582,
+  3588,
+  3595,
+  3614,
+  3658,
+  3714,
+  3722,
+  3743,
+  3837,
+  3886,
+  3890,
+  3909,
+  3916,
+  3938,
+  3962,
+  3973,
+  3989,
+  3989,
+  4036,
+  4050,
+  4083,
+  4111,
+  4186,
+  4196,
+  4258,
+  4288,
+  4318,
+  4324,
+  4342,
+  4342,
+  4444,
+  4445,
+  4445,
+  4461,
+  4469,
+  4540,
+  4542,
+  4604,
+  4615,
+  4633,
+  4684,
+  4690,
+  4761,
+  4787,
+  4837,
+  4860,
+  4889,
+  4942,
+  4983,
+  5018,
+  5034,
+  5071,
+  5139,
+  5156,
+  5199,
+  5531,
+  5703,
+  5781,
+  5843,
+  5974,
+  5993,
+  6826,
+  6965,
+  7200,
+  7678
+ ],
+ "pages": [
+  {
+   "file": "000.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 4461,
+   "notes": [
+    "name\tright\tAstrid Nobodi → Astrid Nobodi",
+    "record number\tright\tTEST-8231 → TEST-8231",
+    "date of birth\tright\t1991-11-04 → 1991-11-04",
+    "collected\tright\t2026-11-13T10:20 → 2026-11-13T10:20",
+    "result: plain\tright\tPlatelets 231 x10^9/L → 231 10^9/L",
+    "result: plain\tright\tCalcium 2.08 mmol/L → 2.08 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tALT (SGPT) 83 U/L → 83 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L",
+    "result: hand\theld\tAlbumin 3.6 g/dL → 3.4 g/dL faint+pen",
+    "result: plain\tright\tSerum sodium 145 mmol/L → 145 mmol/L",
+    "result: comment\tmissed\tWhite cell count Haemolysed 10^9/L",
+    "result: plain\tright\tChloride 109 mmol/L → 109 mmol/L",
+    "result: plain\theld\tC-reactive protein 115 mg/L → 115 mg/L decimal"
+   ]
+  },
+  {
+   "file": "001.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 3143,
+   "notes": [
+    "name\tright\tAstrid Nobodi → Astrid Nobodi",
+    "record number\tright\tTEST-9685 → TEST-9685",
+    "date of birth\tright\t2000-10-07 → 2000-10-07",
+    "collected\tright\t2026-12-23T12:50 → 2026-12-23T12:50",
+    "result: plain\tright\tMagnesium 0.66 mmol/L → 0.66 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tAlbumin 29 g/L → 29 g/L",
+    "result: plain\tright\tGlucose 93 mg/dL → 93 mg/dL",
+    "result: plain\tright\tALP 137 U/L → 137 U/L",
+    "result: plain\tright\tTotal calcium 2.13 mmol/L → 2.13 mmol/L",
+    "result: comment\tmissed\tLactate Clotted mmol/L",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: plain\tright\tLymphocytes 1.2 x10^9/L → 1.2 10^9/L",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: nounit\theld\tSodium 138  → 138 - noUnit"
+   ]
+  },
+  {
+   "file": "002.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 3204,
+   "notes": [
+    "name\tright\tAstrid Samplewala → Astrid Samplewala",
+    "record number\tright\tTEST-3925 → TEST-3925",
+    "date of birth\tright\t1956-07-23 → 1956-07-23",
+    "collected\tright\t2026-11-20T02:45 → 2026-11-20T02:45",
+    "result: plain\tright\tMagnesium 0.73 mmol/L → 0.73 mmol/L",
+    "result: plain\tright\tPlatelets 342 10^9/L → 342 10^9/L",
+    "result: plain\tright\tWBC 10.6 x10^9/L → 10.6 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALP 124 U/L → 124 U/L",
+    "result: lessthan\theld\tLactate <1.9 mmol/L → <1.9 mmol/L bound",
+    "result: hand\theld\tAlbumin 30 g/L → 30 g/L pen",
+    "result: plain\tright\tGlucose 174 mg/dL → 174 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 0.5 x10^9/L → 0.5 10^9/L",
+    "result: nounit\theld\tTotal bilirubin 1.7  → 1.7 - noUnit"
+   ]
+  },
+  {
+   "file": "003.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 4111,
+   "notes": [
+    "name\tright\tMarek Samplewala → Marek Samplewala",
+    "record number\tright\tTEST-2424 → TEST-2424",
+    "date of birth\tright\t1984-07-04 → 1984-07-04",
+    "collected\tright\t2026-10-11T02:50 → 2026-10-11T02:50",
+    "result: plain\tright\tLymphocytes 3.7 10^9/L → 3.7 10^9/L",
+    "result: plain\tright\tSerum potassium 5.5 mmol/L → 5.5 mmol/L",
+    "result: plain\theld\tCRP 116 mg/L → 116 mg/L decimal",
+    "result: lessthan\theld\tTotal bilirubin <19 umol/L → <19 umol/L bound",
+    "result: plain\tright\tWhite cell count 18.3 10^9/L → 18.3 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: plain\tright\tNeutrophils 9.5 10^9/L → 9.5 10^9/L",
+    "result: hand\theld\tCreatinine 1.45 mg/dL → 1.45 mg/dL pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tBicarbonate 27 mmol/L → 27 mmol/L"
+   ]
+  },
+  {
+   "file": "004.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 3658,
+   "notes": [
+    "name\tright\tWen Nobodi → Wen Nobodi",
+    "record number\tright\tTEST-6210 → TEST-6210",
+    "date of birth\tright\t1976-08-14 → 1976-08-14",
+    "collected\tright\t2026-11-15T18:05 → 2026-11-15T18:05",
+    "result: plain\tright\tAlkaline phosphatase 40 U/L → 40 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMagnesium 0.95 mmol/L → 0.95 mmol/L",
+    "result: nounit\theld\tCalcium 9.6  → 9.6 - noUnit",
+    "result: struck\theld\tBicarbonate 25 mmol/L →  mmol/L noValue",
+    "result: plain\tright\tPlatelets 217 10^9/L → 217 10^9/L",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: plain\theld\tC-reactive protein 66 mg/L → 66 mg/L decimal",
+    "result: plain\tright\tTotal WBC count 3.0 x10^9/L → 3.0 10^9/L",
+    "result: plain\tright\tNa 137 mmol/L → 137 mmol/L"
+   ]
+  },
+  {
+   "file": "005.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 3973,
+   "notes": [
+    "name\tright\tIdris Inventado → Idris Inventado",
+    "record number\tright\tTEST-3710 → TEST-3710",
+    "date of birth\tmissed\t1950-12-08 → nothing",
+    "collected\tright\t2026-11-12T02:10 → 2026-11-12T02:10",
+    "result: hand\theld\tALT 40 U/L → 40 U/L pen",
+    "result: plain\tright\tNa 136 mmol/L → 136 mmol/L",
+    "result: plain\tright\tALP 27 U/L → 27 U/L",
+    "result: plain\tright\tPlatelets 328 10^9/L → 328 10^9/L",
+    "result: plain\tright\tCreatinine 83 µmol/L → 83 umol/L",
+    "result: plain\tright\tNeutrophils 8.0 x10^9/L → 8.0 10^9/L",
+    "result: plain\tright\tChloride 97 mmol/L → 97 mmol/L",
+    "result: lessthan\theld\tLymphocytes <2.3 10^9/L → <2.3 10^9/L bound",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: nounit\theld\tPotassium 3.4  → 3.4 - noUnit",
+    "result: plain\tright\tCalcium 2.43 mmol/L → 2.43 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHaemoglobin 16.6 g/dL → 16.6 g/dL",
+    "result: plain\tright\tMCV 80 fL → 80 fL",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "006.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 4196,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-1422 → TEST-1422",
+    "date of birth\tright\t1996-04-28 → 1996-04-28",
+    "collected\tright\t2026-09-17T18:45 → 2026-09-17T18:45",
+    "result: plain\tright\tTotal calcium 9.1 mg/dL → 9.1 mg/dL",
+    "result: lessthan\theld\tHaemoglobin <101 g/L → <101 g/L bound",
+    "result: plain\tright\tAlkaline phosphatase 74 U/L → 74 U/L",
+    "result: hand\theld\tALT 69 U/L → 69 U/L faint+pen",
+    "result: plain\tright\tLymphocytes 1.3 x10^9/L → 1.3 10^9/L",
+    "result: plain\tright\tTotal bilirubin 6 umol/L → 6 umol/L",
+    "result: plain\tright\tGlucose 229 mg/dL → 229 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tChloride 97 mmol/L → 97 mmol/L",
+    "result: struck\theld\tAlbumin 39 g/L → 39  5 g/L twoNumbers",
+    "result: plain\tright\tLactate 0.6 mmol/L → 0.6 mmol/L",
+    "result: plain\tright\tMCV 83 fL → 83 fL",
+    "result: plain\tright\tPlatelet count 130 x10^9/L → 130 10^9/L"
+   ]
+  },
+  {
+   "file": "007.jpg",
+   "layout": "receipt",
+   "condition": "clean",
+   "ms": 4684,
+   "notes": [
+    "name\tright\tIdris Nobodi → Idris Nobodi",
+    "record number\tright\tTEST-7674 → TEST-7674",
+    "date of birth\tmissed\t1977-12-18 → nothing",
+    "collected\tright\t2026-10-09T10:05 → 2026-10-09T10:05",
+    "result: plain\tright\tWBC 6.6 x10^9/L → 6.6 10^9/L",
+    "result: plain\tright\tAlbumin 4.4 g/dL → 4.4 g/dL",
+    "result: plain\tright\tGlucose 6.2 mmol/L → 6.2 mmol/L",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: plain\tright\tCalcium 9.4 mg/dL → 9.4 mg/dL",
+    "result: plain\tright\tALT 58 U/L → 58 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: comment\tmissed\tNeutrophils Haemolysed 10^9/L",
+    "result: struck\theld\tMagnesium 0.66 mmol/L →  mmol/L noValue+pen",
+    "result: plain\tright\tPlatelets 78 10^9/L → 78 10^9/L",
+    "result: plain\tright\tSerum sodium 141 mmol/L → 141 mmol/L",
+    "result: plain\tright\tALP 44 U/L → 44 U/L"
+   ]
+  },
+  {
+   "file": "008.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 3547,
+   "notes": [
+    "name\tright\tAstrid Pretendson → Astrid Pretendson",
+    "record number\tright\tTEST-9422 → TEST-9422",
+    "date of birth\tright\t1948-06-17 → 1948-06-17",
+    "collected\tright\t2026-10-10T21:05 → 2026-10-10T21:05",
+    "result: plain\tright\tALP 95 U/L → 95 U/L",
+    "result: plain\tright\tCreatinine 1.95 mg/dL → 1.95 mg/dL",
+    "result: plain\tright\tTotal calcium 8.5 mg/dL → 8.5 mg/dL",
+    "result: lessthan\theld\tPlatelets <365 10^9/L → <365 10^9/L bound",
+    "result: plain\tright\tPotassium 4.6 mmol/L → 4.6 mmol/L",
+    "result: plain\tright\tBilirubin 0.1 mg/dL → 0.1 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tWBC 7.4 10^9/L → 7.4 10^9/L",
+    "result: plain\tright\tSerum sodium 137 mmol/L → 137 mmol/L",
+    "result: comment\tmissed\tNeutrophils Haemolysed 10^9/L",
+    "result: plain\tright\tMagnesium 0.70 mmol/L → 0.70 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tBicarbonate 30 mmol/L → 30 mmol/L"
+   ]
+  },
+  {
+   "file": "009.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 4083,
+   "notes": [
+    "name\tright\tMarek Nobodi → Marek Nobodi",
+    "record number\tright\tTEST-7310 → TEST-7310",
+    "date of birth\tright\t1999-02-06 → 1999-02-06",
+    "collected\tright\t2026-09-02T09:45 → 2026-09-02T09:45",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMCV 93 fL → 93 fL",
+    "result: plain\tright\tAlkaline phosphatase 103 U/L → 103 U/L",
+    "result: plain\tright\tNeutrophils 6.7 x10^9/L → 6.7 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tNa 130 mmol/L → 130 mmol/L",
+    "result: plain\tright\tCreatinine 0.83 mg/dL → 0.83 mg/dL",
+    "result: plain\tright\tWBC 13.0 10^9/L → 13.0 10^9/L",
+    "result: plain\theld\tCRP 21 mg/L → 21 mg/L decimal",
+    "result: struck\theld\tTotal bilirubin 0.8 mg/dL →  mg/dL noValue+pen",
+    "result: plain\tright\tLymphocytes 1.0 x10^9/L → 1.0 10^9/L",
+    "result: plain\tright\tPotassium 5.2 mmol/L → 5.2 mmol/L",
+    "result: plain\tright\tLactate 0.6 mmol/L → 0.6 mmol/L",
+    "result: lessthan\theld\tALT (SGPT) <54 U/L → <54 U/L bound",
+    "result: plain\tright\tPlatelets 246 10^9/L → 246 10^9/L"
+   ]
+  },
+  {
+   "file": "010.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 4837,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-8687 → TEST-8687",
+    "date of birth\tright\t1986-08-23 → 1986-08-23",
+    "collected\tright\t2026-10-09T07:20 → 2026-10-09T07:20",
+    "result: plain\tright\tALP 91 U/L → 91 U/L",
+    "result: plain\theld\tChloride 98 mmol/L → 98 mmol/L pen",
+    "result: lessthan\theld\tRandom glucose <78 mg/dL → <78 mg/dL bound",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 25 g/L → 25 g/L",
+    "result: plain\tright\tLymphocytes 1.8 x10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tWBC 18.2 x10^9/L → 18.2 10^9/L",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L",
+    "result: plain\tright\tALT 50 U/L → 50 U/L",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal+faint",
+    "result: plain\tright\tSerum creatinine 1.39 mg/dL → 1.39 mg/dL",
+    "result: plain\tright\tLactate 2.1 mmol/L → 2.1 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tK 4.6 mmol/L → 4.6 mmol/L faint"
+   ]
+  },
+  {
+   "file": "011.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 5531,
+   "notes": [
+    "name\tright\tPaolo Pretendson → Paolo Pretendson",
+    "record number\tright\tTEST-3697 → TEST-3697",
+    "date of birth\tright\t2000-06-03 → 2000-06-03",
+    "collected\tright\t2026-10-02T02:50 → 2026-10-02T02:50",
+    "result: plain\tright\tSerum creatinine 1.34 mg/dL → 1.34 mg/dL",
+    "result: plain\tright\tSodium 144 mmol/L → 144 mmol/L",
+    "result: struck\theld\tLactate 2.9 mmol/L → 3.8 mmol/L pen+noValue",
+    "result: plain\theld\tAlkaline phosphatase 111 U/L → 111 U/L faint+pen",
+    "result: comment\tmissed\tAlbumin Haemolysed g/dL",
+    "result: plain\tright\tNeutrophils 4.0 x10^9/L → 4.0 10^9/L",
+    "result: plain\theld\tChloride 98 mmol/L → 98 mmol/L pen",
+    "result: plain\theld\tTotal bilirubin 1.0 mg/dL → 1.0 mg/dL faint",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: nounit\theld\tC-reactive protein 36  → 36 - noUnit",
+    "result: plain\tright\tGlucose 7.8 mmol/L → 7.8 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tALT (SGPT) 67 U/L → 67 U/L",
+    "result: plain\tright\tTotal calcium 2.53 mmol/L → 2.53 mmol/L"
+   ]
+  },
+  {
+   "file": "012.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 3402,
+   "notes": [
+    "name\tright\tGreta Pretendson → Greta Pretendson",
+    "record number\tright\tTEST-2982 → TEST-2982",
+    "date of birth\tright\t1991-06-11 → 1991-06-11",
+    "collected\tright\t2026-10-27T08:05 → 2026-10-27T08:05",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tNa 138 mmol/L → 138 mmol/L",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tMCV 99 fL → 99 fL",
+    "result: plain\tright\tPotassium 4.1 mmol/L → 4.1 mmol/L",
+    "result: plain\tright\tTotal bilirubin 22 umol/L → 22 umol/L",
+    "result: hand\theld\tPlatelets 255 x10^9/L → 255 10^9/L pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tHb 90 g/L → 90 g/L",
+    "result: plain\tright\tAlbumin 3.2 g/dL → 3.2 g/dL",
+    "result: plain\tright\tALT (SGPT) 25 U/L → 25 U/L",
+    "result: plain\tright\tALP 41 U/L → 41 U/L"
+   ]
+  },
+  {
+   "file": "013.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 3343,
+   "notes": [
+    "name\tright\tGreta Nobodi → Greta Nobodi",
+    "record number\tright\tTEST-7290 → TEST-7290",
+    "date of birth\tright\t1981-06-16 → 1981-06-16",
+    "collected\tright\t2026-11-06T05:20 → 2026-11-06T05:20",
+    "result: plain\tright\tWhite cell count 11.5 x10^9/L → 11.5 10^9/L",
+    "result: plain\tright\tNeutrophils 5.9 10^9/L → 5.9 10^9/L",
+    "result: plain\tright\tHaemoglobin 10.1 g/dL → 10.1 g/dL",
+    "result: plain\tright\tChloride 107 mmol/L → 107 mmol/L",
+    "result: plain\tright\tALP 65 U/L → 65 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: comment\tmissed\tRandom glucose Haemolysed mmol/L",
+    "result: plain\tright\tPotassium 3.9 mmol/L → 3.9 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCreatinine 0.88 mg/dL → 0.88 mg/dL",
+    "result: plain\tright\tMCV 89 fL → 89 fL"
+   ]
+  },
+  {
+   "file": "014.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 3137,
+   "notes": [
+    "name\tright\tAnjali Nobodi → Anjali Nobodi",
+    "record number\tright\tTEST-7686 → TEST-7686",
+    "date of birth\tright\t1963-06-01 → 1963-06-01",
+    "collected\tright\t2026-11-10T20:50 → 2026-11-10T20:50",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT 74 U/L → 74 U/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tAlbumin 3.5 g/dL → 3.5 g/dL",
+    "result: nounit\theld\tMCV 94  → 94 - noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tRandom glucose 5.8 mmol/L → 5.8 mmol/L",
+    "result: plain\tright\tSodium 136 mmol/L → 136 mmol/L",
+    "result: plain\tright\tCalcium 2.30 mmol/L → 2.30 mmol/L",
+    "result: plain\tright\tALP 146 U/L → 146 U/L",
+    "result: plain\tright\tNeutrophils 10.0 x10^9/L → 10.0 10^9/L",
+    "result: plain\tright\tMagnesium 0.87 mmol/L → 0.87 mmol/L"
+   ]
+  },
+  {
+   "file": "015.jpg",
+   "layout": "receipt",
+   "condition": "photo",
+   "ms": 5034,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-7349 → TEST-7349",
+    "date of birth\tright\t1985-10-11 → 1985-10-11",
+    "collected\tright\t2026-10-07T06:35 → 2026-10-07T06:35",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tPlatelet count 304 10^9/L → 304 10^9/L",
+    "result: plain\theld\tChloride 111 mmol/L → 11 mmol/L faint+pen+flag",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tAlbumin 3.4 g/dL → 3.4 g/dL pen",
+    "result: plain\tright\tHemoglobin 95 g/L → 95 g/L",
+    "result: plain\theld\tCRP 51 mg/L → 51 mg/L decimal",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\tright\tCreatinine 1.02 mg/dL → 1.02 mg/dL",
+    "result: plain\tright\tRandom glucose 104 mg/dL → 104 mg/dL",
+    "result: struck\tmissed\tNeutrophils 4.6 10^9/L"
+   ]
+  },
+  {
+   "file": "016.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3294,
+   "notes": [
+    "name\tright\tGreta Pretendson → Greta Pretendson",
+    "record number\tright\tTEST-7997 → TEST-7997",
+    "date of birth\tright\t1970-09-20 → 1970-09-20",
+    "collected\tright\t2026-09-10T06:35 → 2026-09-10T06:35",
+    "result: plain\tright\tAlbumin 2.9 g/dL → 2.9 g/dL",
+    "result: plain\tright\tChloride 106 mmol/L → 106 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tSerum creatinine 1.88 mg/dL → 1.88 mg/dL",
+    "result: hand\theld\tRandom glucose 106 mg/dL →  mg/dL noValue",
+    "result: plain\theld\tCRP 62 mg/L → 62 mg/L decimal+pen",
+    "result: lessthan\theld\tHaemoglobin <14.7 g/dL → <14.7 g/dL bound",
+    "result: plain\tright\tLactate 1.5 mmol/L → 1.5 mmol/L",
+    "result: plain\tright\tPlatelet count 207 10^9/L → 207 10^9/L",
+    "result: plain\theld\tNeutrophils 5.4 x10^9/L → 5.4 - noValue+noUnit",
+    "result: plain\tright\tPotassium 4.9 mmol/L → 4.9 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "017.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3258,
+   "notes": [
+    "name\tright\tWen Pretendson → Wen Pretendson",
+    "record number\tright\tTEST-1181 → TEST-1181",
+    "date of birth\tright\t1957-05-23 → 1957-05-23",
+    "collected\tright\t2026-12-06T07:45 → 2026-12-06T07:45",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tALT (SGPT) 47 U/L → 47 U/L",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: comment\tmissed\tMagnesium Haemolysed mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tRandom glucose 112 mg/dL → 112 mg/dL",
+    "result: plain\theld\tAlbumin 3.7 g/dL → 3.7 - noValue+noUnit",
+    "result: plain\tright\tNeutrophils 7.2 10^9/L → 7.2 10^9/L",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tHb 13.6 g/dL → 13.6 g/dL",
+    "result: nounit\theld\tC-reactive protein 103  → 103 - noUnit",
+    "result: lessthan\theld\tChloride <103 mmol/L → <103 mmol/L bound"
+   ]
+  },
+  {
+   "file": "018.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 5703,
+   "notes": [
+    "name\tright\tIdris Samplewala → Idris Samplewala",
+    "record number\tright\tTEST-1540 → TEST-1540",
+    "date of birth\tright\t1965-05-18 → 1965-05-18",
+    "collected\tright\t2026-11-04T09:20 → 2026-11-04T09:20",
+    "result: plain\tright\tRandom glucose 10.6 mmol/L → 10.6 mmol/L",
+    "result: plain\tright\tALT (SGPT) 35 U/L → 35 U/L",
+    "result: plain\tright\tSerum sodium 140 mmol/L → 140 mmol/L",
+    "result: plain\theld\tC-reactive protein 106 mg/L → 106 mg/L decimal",
+    "result: plain\tright\tChloride 107 mmol/L → 107 mmol/L",
+    "result: plain\tright\tBilirubin 28 umol/L → 28 umol/L",
+    "result: struck\theld\tAlbumin 33 g/L → 3543 g/L faint+pen+range+flag",
+    "result: plain\tmissed\tTotal WBC count 18.0 10^9/L",
+    "result: plain\tright\tK 4.1 mmol/L → 4.1 mmol/L",
+    "result: plain\tright\tMCV 77 fL → 77 fL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tLactate 1.6 mmol/L → 1.6 mmol/L pen"
+   ]
+  },
+  {
+   "file": "019.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 4942,
+   "notes": [
+    "name\tright\tMarek Pretendson → Marek Pretendson",
+    "record number\tright\tTEST-2194 → TEST-2194",
+    "date of birth\tright\t1966-12-21 → 1966-12-21",
+    "collected\tright\t2026-12-14T16:05 → 2026-12-14T16:05",
+    "result: plain\theld\tTotal calcium 2.39 mmol/L → 2.39 mmol/L pen",
+    "result: plain\theld\tNeutrophils 4.1 x10^9/L → 4.1 10^9/L pen",
+    "result: plain\theld\tNa 138 mmol/L → 138 mmol/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tAlbumin 34 g/L → 34 g/L faint+pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tTotal bilirubin 2.0 mg/dL → 2.0 mg/dL faint+pen",
+    "result: plain\theld\tLymphocytes 3.4 10^9/L → 3.4 10^9/L faint+pen",
+    "result: plain\theld\tAlkaline phosphatase 90 U/L → 90 U/L pen",
+    "result: nounit\theld\tTotal WBC count 9.5  → 9.5 - faint+pen+noUnit",
+    "result: plain\theld\tCreatinine 18 µmol/L → 18 umol/L pen",
+    "result: plain\theld\tLactate 1.6 mmol/L → 1.6 mmol/L pen",
+    "result: plain\theld\tC-reactive protein 27 mg/L → 27 mg/L decimal+pen+noValue",
+    "result: plain\theld\tPotassium 3.5 mmol/L → 3.5 mmol/L faint+pen",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L"
+   ]
+  },
+  {
+   "file": "020.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3722,
+   "notes": [
+    "name\tright\tAnjali Samplewala → Anjali Samplewala",
+    "record number\tright\tTEST-1568 → TEST-1568",
+    "date of birth\tright\t1987-02-02 → 1987-02-02",
+    "collected\tright\t2026-09-25T01:35 → 2026-09-25T01:35",
+    "result: struck\theld\tHaemoglobin 8.1 g/dL → 10.5 g/dL faint+pen+noValue",
+    "result: plain\theld\tBilirubin 0.8 mg/dL → 0.8 mg/dL pen",
+    "result: lessthan\theld\tLymphocytes <1.1 x10^9/L → <1.1 10^9/L bound",
+    "result: plain\tright\tAlkaline phosphatase 89 U/L → 89 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tSerum potassium 3.2 mmol/L → 3.2 mmol/L pen",
+    "result: plain\theld\tWhite cell count 6.3 10^9/L → 6.3 10^9/L pen",
+    "result: plain\tright\tMCV 88 fL → 88 fL",
+    "result: plain\tright\tSerum creatinine 99 µmol/L → 99 umol/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: plain\tright\tNa 134 mmol/L → 134 mmol/L",
+    "result: nounit\theld\tLactate 1.9  → 1.9 - pen+noUnit",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "021.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3362,
+   "notes": [
+    "name\tright\tIdris Samplewala → Idris Samplewala",
+    "record number\tright\tTEST-7215 → TEST-7215",
+    "date of birth\tright\t2001-12-08 → 2001-12-08",
+    "collected\tright\t2026-10-09T07:05 → 2026-10-09T07:05",
+    "result: plain\theld\tC-reactive protein 48 mg/L → 48 mg/L decimal",
+    "result: plain\tright\tAlbumin 3.8 g/dL → 3.8 g/dL",
+    "result: plain\theld\tGlucose 9.4 mmol/L → 9.4 mmol/L pen",
+    "result: plain\tright\tALP 148 U/L → 148 U/L",
+    "result: plain\tright\tBicarbonate 25 mmol/L → 25 mmol/L",
+    "result: plain\theld\tLactate 3.5 mmol/L → 3.5 - noValue+noUnit",
+    "result: plain\tright\tWBC 12.8 10^9/L → 12.8 10^9/L",
+    "result: plain\tright\tTotal bilirubin 24 umol/L → 24 umol/L",
+    "result: plain\theld\tTotal calcium 9.4 mg/dL → 9.4 - pen+noValue+noUnit",
+    "result: plain\tright\tHemoglobin 125 g/L → 125 g/L",
+    "result: plain\tright\tSerum potassium 5.1 mmol/L → 5.1 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 2.5 10^9/L → 2.5 10^9/L",
+    "result: lessthan\theld\tSerum creatinine <0.60 mg/dL → <0.60 - bound+noValue+noUnit",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "022.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3307,
+   "notes": [
+    "name\tright\tMarek Samplewala → Marek Samplewala",
+    "record number\tright\tTEST-8821 → TEST-8821",
+    "date of birth\tright\t1959-06-22 → 1959-06-22",
+    "collected\tright\t2026-10-20T15:10 → 2026-10-20T15:10",
+    "result: plain\tright\tChloride 103 mmol/L → 103 mmol/L",
+    "result: plain\tright\tALT 34 U/L → 34 U/L",
+    "result: plain\tright\tSodium 149 mmol/L → 149 mmol/L",
+    "result: plain\tright\tWhite cell count 21.8 10^9/L → 21.8 10^9/L",
+    "result: plain\tright\tLactate 1.7 mmol/L → 1.7 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMCV 81 fL → 81 fL",
+    "result: plain\tright\tHemoglobin 118 g/L → 118 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tC-reactive protein 50 mg/L → 50 mg/L decimal",
+    "result: plain\tright\tBicarbonate 12 mmol/L → 12 mmol/L",
+    "result: struck\theld\tBilirubin 40 µmol/L → 40  52 umol/L twoNumbers+pen",
+    "result: plain\tright\tSerum creatinine 94 µmol/L → 94 umol/L"
+   ]
+  },
+  {
+   "file": "023.jpg",
+   "layout": "receipt",
+   "condition": "poor",
+   "ms": 3582,
+   "notes": [
+    "name\tright\tSofia Pretendson → Sofia Pretendson",
+    "record number\tright\tTEST-9854 → TEST-9854",
+    "date of birth\tright\t1999-07-07 → 1999-07-07",
+    "collected\tright\t2026-10-12T04:35 → 2026-10-12T04:35",
+    "result: plain\theld\tLactate 1.4 mmol/L → 1.4 mmol/L faint+pen",
+    "result: plain\theld\tALT 46 U/L → 46 U/L pen",
+    "result: plain\theld\tHaemoglobin 109 g/L → 109 g/L pen",
+    "result: plain\theld\tPlatelet count 338 10^9/L → 338 10^9/L pen",
+    "result: plain\theld\tGlucose 177 mg/dL → 177 mg/dL pen",
+    "result: plain\theld\tAlkaline phosphatase 201 U/L → 201 - pen+noValue+noUnit",
+    "result: plain\theld\tSerum potassium 5.9 mmol/L → 5.9 mmol/L faint+pen",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: lessthan\theld\tMCV <87 fL → <87 fL bound+pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tLymphocytes 3.2 10^9/L → 3.2 10^9/L pen",
+    "result: plain\theld\tBicarbonate 23 mmol/L → 23 mmol/L pen",
+    "result: plain\theld\tChloride 103 mmol/L → 103 mmol/L pen"
+   ]
+  },
+  {
+   "file": "024.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3492,
+   "notes": [
+    "name\tright\tIdris Nobodi → Idris Nobodi",
+    "record number\tright\tTEST-4515 → TEST-4515",
+    "date of birth\tright\t2001-09-09 → 2001-09-09",
+    "collected\tright\t2026-11-10T04:35 → 2026-11-10T04:35",
+    "result: plain\tright\tCalcium 2.20 mmol/L → 2.20 mmol/L",
+    "result: plain\theld\tSerum creatinine 1.43 mg/dL → 1.43 mg/dL pen",
+    "result: plain\theld\tC-reactive protein 78 mg/L → 78  5 mg/L twoNumbers+noValue",
+    "result: plain\tright\tK 3.6 mmol/L → 3.6 mmol/L",
+    "result: struck\theld\tAlbumin 2.5 g/dL → 25  3.2 g/dL twoNumbers",
+    "result: plain\tright\tLymphocytes 3.7 10^9/L → 3.7 10^9/L",
+    "result: plain\tright\tMCV 89 fL → 89 fL",
+    "result: plain\tright\tALT 59 U/L → 59 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tChloride 99 mmol/L → 99 mmol/L",
+    "result: plain\tright\tRandom glucose 4.6 mmol/L → 4.6 mmol/L",
+    "result: plain\theld\tPlatelets 178 x10^9/L → 178 10^9/L pen",
+    "result: plain\tright\tSodium 137 mmol/L → 137 mmol/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tTotal bilirubin 13 µmol/L → 13 umol/L"
+   ]
+  },
+  {
+   "file": "025.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3916,
+   "notes": [
+    "name\tright\tAnjali Samplewala → Anjali Samplewala",
+    "record number\tright\tTEST-2613 → TEST-2613",
+    "date of birth\tright\t1955-05-26 → 1955-05-26",
+    "collected\tright\t2026-09-26T05:05 → 2026-09-26T05:05",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tWhite cell count 8.4 10^9/L → 8.4 10^9/L",
+    "result: struck\theld\tAlkaline phosphatase 89 U/L → 89 U/L pen",
+    "result: hand\theld\tChloride 102 mmol/L → 102 mmol/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: comment\theld\tLymphocytes Haemolysed 10^9/L →  10^9/L noValue",
+    "result: plain\tright\tSerum creatinine 106 umol/L → 106 umol/L",
+    "result: plain\tright\tGlucose 239 mg/dL → 239 mg/dL",
+    "result: plain\tright\tSodium 126 mmol/L → 126 mmol/L",
+    "result: plain\tright\tMagnesium 0.68 mmol/L → 0.68 mmol/L",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L",
+    "result: plain\theld\tCRP 49 mg/L → 49 mg/L decimal+pen"
+   ]
+  },
+  {
+   "file": "026.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3909,
+   "notes": [
+    "name\tright\tAstrid Samplewala → Astrid Samplewala",
+    "record number\tright\tTEST-3671 → TEST-3671",
+    "date of birth\tright\t1944-11-21 → 1944-11-21",
+    "collected\tright\t2026-12-17T10:10 → 2026-12-17T10:10",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tC-reactive protein 92 mg/L → 92 mg/L decimal",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tCreatinine 84 µmol/L → 84 umol/L",
+    "result: hand\theld\tLymphocytes 2.7 10^9/L → 2.7 10^9/L pen",
+    "result: plain\tright\tChloride 108 mmol/L → 108 mmol/L",
+    "result: plain\tright\tNeutrophils 11.7 x10^9/L → 11.7 10^9/L",
+    "result: plain\tright\tHemoglobin 9.4 g/dL → 9.4 g/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tSerum potassium 5.8 mmol/L → 5.8 mmol/L",
+    "result: lessthan\theld\tMagnesium <0.81 mmol/L → <0.81 mmol/L bound",
+    "result: plain\tright\tCalcium 8.8 mg/dL → 8.8 mg/dL"
+   ]
+  },
+  {
+   "file": "027.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3502,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-7568 → TEST-7568",
+    "date of birth\tright\t1965-06-27 → 1965-06-27",
+    "collected\tright\t2026-12-05T01:20 → 2026-12-05T01:20",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tMCV 82 fL → 82 fL",
+    "result: plain\theld\tCreatinine 79 umol/L → 79 umol/L pen",
+    "result: struck\theld\tTotal calcium 2.26 mmol/L → 2.26  2.94 mmol/L twoNumbers+pen",
+    "result: plain\tright\tWBC 5.5 x10^9/L → 5.5 10^9/L",
+    "result: plain\tright\tALP 83 U/L → 83 U/L",
+    "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
+    "result: plain\tright\tTotal bilirubin 1.7 mg/dL → 1.7 mg/dL",
+    "result: lessthan\theld\tK <3.6 mmol/L → <3.6 mmol/L bound",
+    "result: plain\tright\tAlbumin 44 g/L → 44 g/L",
+    "result: hand\theld\tHemoglobin 12.2 g/dL → 12.2 g/dL pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tNa 142 mmol/L → 142 mmol/L",
+    "result: plain\tright\tBicarbonate 17 mmol/L → 17 mmol/L"
+   ]
+  },
+  {
+   "file": "028.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3743,
+   "notes": [
+    "name\tright\tGreta Inventado → Greta Inventado",
+    "record number\tright\tTEST-6539 → TEST-6539",
+    "date of birth\tright\t1948-07-02 → 1948-07-02",
+    "collected\tright\t2026-10-03T11:35 → 2026-10-03T11:35",
+    "result: plain\tright\tSerum creatinine 1.32 mg/dL → 1.32 mg/dL",
+    "result: lessthan\theld\tGlucose <82 mg/dL → <82 mg/dL bound",
+    "result: plain\tright\tMagnesium 0.73 mmol/L → 0.73 mmol/L",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: struck\theld\tSerum sodium 137 mmol/L → 137  178 mmol/L twoNumbers+pen",
+    "result: plain\tright\tWBC 3.7 x10^9/L → 3.7 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tPlatelet count 286 10^9/L → 286 10^9/L",
+    "result: plain\tright\tCalcium 9.0 mg/dL → 9.0 mg/dL",
+    "result: hand\theld\tChloride 102 mmol/L → 102 mmol/L pen",
+    "result: plain\tright\tAlkaline phosphatase 108 U/L → 108 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 3.6 g/dL → 3.6 g/dL"
+   ]
+  },
+  {
+   "file": "029.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3886,
+   "notes": [
+    "name\tright\tSofia Nobodi → Sofia Nobodi",
+    "record number\tright\tTEST-9232 → TEST-9232",
+    "date of birth\tright\t1953-10-01 → 1953-10-01",
+    "collected\tright\t2026-12-27T07:10 → 2026-12-27T07:10",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tC-reactive protein 44  → 44  5 - twoNumbers+noValue+noUnit",
+    "result: plain\theld\tPotassium 3.3 mmol/L → 3.3 mmol/L faint",
+    "result: plain\tright\tCreatinine 1.15 mg/dL → 1.15 mg/dL",
+    "result: plain\tright\tMCV 79 fL → 79 fL",
+    "result: plain\tright\tLymphocytes 0.8 10^9/L → 0.8 10^9/L",
+    "result: plain\tright\tALT (SGPT) 56 U/L → 56 U/L",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: struck\theld\tRandom glucose 4.0 mmol/L → 5.2 mmol/L pen",
+    "result: hand\theld\tNeutrophils 8.6 x10^9/L → 8.6 10^9/L pen",
+    "result: plain\tright\tAlbumin 3.7 g/dL → 3.7 g/dL",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "030.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 3169,
+   "notes": [
+    "name\tright\tPaolo Inventado → Paolo Inventado",
+    "record number\tright\tTEST-7260 → TEST-7260",
+    "date of birth\tright\t1956-11-18 → 1956-11-18",
+    "collected\tright\t2026-09-14T13:10 → 2026-09-14T13:10",
+    "result: plain\tright\tPlatelets 407 10^9/L → 407 10^9/L",
+    "result: plain\tright\tAlbumin 3.9 g/dL → 3.9 g/dL",
+    "result: hand\theld\tSerum potassium 4.4 mmol/L → 4.4 mmol/L pen",
+    "result: plain\tright\tSerum creatinine 177 µmol/L → 177 umol/L",
+    "result: plain\tright\tALT 49 U/L → 49 U/L",
+    "result: plain\tright\tALP 140 U/L → 140 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tNeutrophils 4.0 10^9/L → 4.0 10^9/L",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tSodium 149 mmol/L → 149 mmol/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L →  mg/L noValue",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tLactate 2.5  → 2.5 - noUnit",
+    "result: comment\theld\tMagnesium Haemolysed mmol/L →  mmol/L noValue"
+   ]
+  },
+  {
+   "file": "031.jpg",
+   "layout": "unitafter",
+   "condition": "clean",
+   "ms": 4342,
+   "notes": [
+    "name\tright\tPaolo Nobodi → Paolo Nobodi",
+    "record number\tright\tTEST-4594 → TEST-4594",
+    "date of birth\tright\t1968-05-27 → 1968-05-27",
+    "collected\tright\t2026-10-27T20:50 → 2026-10-27T20:50",
+    "result: plain\theld\tNa 133 mmol/L → 133 mmol/L pen",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L",
+    "result: plain\tright\tMagnesium 1.07 mmol/L → 1.07 mmol/L",
+    "result: plain\tright\tChloride 104 mmol/L → 104 mmol/L",
+    "result: plain\tright\tWhite cell count 17.7 x10^9/L → 17.7 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tMCV 93 fL → 93 fL pen",
+    "result: plain\tright\tNeutrophils 9.9 10^9/L → 9.9 10^9/L",
+    "result: plain\tright\tLactate 1.8 mmol/L → 1.8 mmol/L",
+    "result: plain\tright\tLymphocytes 2.1 x10^9/L → 2.1 10^9/L",
+    "result: plain\tright\tHemoglobin 124 g/L → 124 g/L",
+    "result: comment\theld\tPlatelet count Clotted 10^9/L →  10^9/L noValue"
+   ]
+  },
+  {
+   "file": "032.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 3487,
+   "notes": [
+    "name\tright\tAnjali Inventado → Anjali Inventado",
+    "record number\tright\tTEST-1071 → TEST-1071",
+    "date of birth\tright\t1952-10-20 → 1952-10-20",
+    "collected\tright\t2026-11-11T06:45 → 2026-11-11T06:45",
+    "result: plain\tright\tSerum potassium 3.1 mmol/L → 3.1 mmol/L",
+    "result: plain\tright\tLymphocytes 3.1 x10^9/L → 3.1 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tSerum creatinine 60 µmol/L → 60 umol/L",
+    "result: plain\tright\tSodium 142 mmol/L → 142 mmol/L",
+    "result: plain\tright\tPlatelet count 235 10^9/L → 235 10^9/L",
+    "result: plain\tright\tWhite cell count 10.6 10^9/L → 10.6 10^9/L",
+    "result: plain\tright\tHemoglobin 145 g/L → 145 g/L",
+    "result: nounit\theld\tRandom glucose 87  → 87 - noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tCalcium 10.6 mg/dL → 10.6 mg/dL",
+    "result: plain\theld\tCRP 0 mg/L → 0 mg/L decimal"
+   ]
+  },
+  {
+   "file": "033.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 4288,
+   "notes": [
+    "name\tright\tMarek Samplewala → Marek Samplewala",
+    "record number\tright\tTEST-8211 → TEST-8211",
+    "date of birth\tright\t1960-10-04 → 1960-10-04",
+    "collected\tright\t2026-11-13T21:20 → 2026-11-13T21:20",
+    "result: plain\tright\tGlucose 92 mg/dL → 92 mg/dL",
+    "result: nounit\theld\tWhite cell count 15.9  → 15.9 - noUnit",
+    "result: plain\tright\tChloride 102 mmol/L → 102 mmol/L",
+    "result: plain\tright\tLymphocytes 2.1 10^9/L → 2.1 10^9/L",
+    "result: lessthan\theld\tBicarbonate <23 mmol/L → <23 mmol/L bound+pen",
+    "result: plain\tright\tSerum sodium 137 mmol/L → 137 mmol/L",
+    "result: plain\tright\tMagnesium 0.99 mmol/L → 0.99 mmol/L",
+    "result: struck\theld\tCalcium 2.19 mmol/L → 2.19  2.85 mmol/L twoNumbers+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tNeutrophils 6.0 x10^9/L → 6.0 10^9/L"
+   ]
+  },
+  {
+   "file": "034.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 3989,
+   "notes": [
+    "name\tright\tWen Nobodi → Wen Nobodi",
+    "record number\tright\tTEST-2940 → TEST-2940",
+    "date of birth\tright\t1989-01-07 → 1989-01-07",
+    "collected\tright\t2026-09-11T03:20 → 2026-09-11T03:20",
+    "result: nounit\theld\tChloride 107  → 107 - noUnit",
+    "result: hand\theld\tALT 39 U/L → 37 U/L faint+pen",
+    "result: plain\tright\tWhite cell count 12.1 10^9/L → 12.1 10^9/L",
+    "result: plain\tright\tSodium 141 mmol/L → 141 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tRandom glucose 149 mg/dL → 149 mg/dL",
+    "result: plain\tright\tAlkaline phosphatase 72 U/L → 72 U/L",
+    "result: plain\tmissed\tCRP 50 mg/L",
+    "result: plain\tright\tMagnesium 0.75 mmol/L → 0.75 mmol/L",
+    "result: plain\tright\tPlatelet count 200 10^9/L → 200 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: struck\theld\tMCV 94 fL → 94  122 fL twoNumbers+pen"
+   ]
+  },
+  {
+   "file": "035.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 4186,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-6399 → TEST-6399",
+    "date of birth\tright\t1948-06-04 → 1948-06-04",
+    "collected\tright\t2026-11-26T12:45 → 2026-11-26T12:45",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tSerum potassium 3.7 mmol/L → 3.7 mmol/L",
+    "result: plain\theld\tC-reactive protein 37 mg/L → 37 mg/L decimal",
+    "result: plain\tright\tChloride 95 mmol/L → 95 mmol/L",
+    "result: plain\tright\tTotal WBC count 2.9 x10^9/L → 2.9 10^9/L",
+    "result: plain\tright\tBilirubin 20 umol/L → 20 umol/L",
+    "result: plain\tright\tALP 155 U/L → 155 U/L",
+    "result: plain\tright\tAlbumin 3.2 g/dL → 3.2 g/dL",
+    "result: plain\tright\tNeutrophils 8.4 x10^9/L → 8.4 10^9/L",
+    "result: plain\tright\tTotal calcium 9.0 mg/dL → 9.0 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tSerum creatinine 1.26 mg/dL → 1.26 mg/dL",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: nounit\theld\tLactate 2.5  → 2.5 - noUnit",
+    "result: plain\tright\tRandom glucose 62 mg/dL → 62 mg/dL"
+   ]
+  },
+  {
+   "file": "036.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 5156,
+   "notes": [
+    "name\tright\tAstrid Samplewala → Astrid Samplewala",
+    "record number\tright\tTEST-7216 → TEST-7216",
+    "date of birth\tright\t1967-06-24 → 1967-06-24",
+    "collected\tright\t2026-12-08T04:45 → 2026-12-08T04:45",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: comment\theld\tRandom glucose Insufficient mg/dL →  mg/dL noValue",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tSerum potassium 3.7 mmol/L → 3.7 mmol/L",
+    "result: plain\tright\tLymphocytes 1.9 10^9/L → 1.9 10^9/L",
+    "result: plain\tright\tPlatelets 219 10^9/L → 219 10^9/L",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: plain\tright\tTotal calcium 8.8 mg/dL → 8.8 mg/dL",
+    "result: lessthan\theld\tNeutrophils <7.5 x10^9/L → <7.5 10^9/L bound",
+    "result: hand\theld\tLactate 0.7 mmol/L →  mmol/L noValue",
+    "result: plain\tright\tWBC 5.3 10^9/L → 5.3 10^9/L",
+    "result: plain\tright\tSodium 131 mmol/L → 131 mmol/L",
+    "result: plain\theld\tCRP 12 mg/L → 12 mg/L decimal"
+   ]
+  },
+  {
+   "file": "037.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 5974,
+   "notes": [
+    "name\tright\tMarek Pretendson → Marek Pretendson",
+    "record number\tright\tTEST-1326 → TEST-1326",
+    "date of birth\tright\t1959-06-12 → 1959-06-12",
+    "collected\tright\t2026-09-20T18:10 → 2026-09-20T18:10",
+    "result: plain\tright\tPlatelets 161 10^9/L → 161 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tSerum potassium 4.8 mmol/L → 4.8 mmol/L",
+    "result: comment\theld\tMCV Clotted fL →  fL noValue",
+    "result: plain\tright\tBilirubin 2.0 mg/dL → 2.0 mg/dL",
+    "result: lessthan\theld\tWBC <12.3 10^9/L → <12.3 10^9/L bound",
+    "result: plain\tright\tHb 14.5 g/dL → 14.5 g/dL",
+    "result: plain\tright\tSerum creatinine 121 µmol/L → 121 umol/L",
+    "result: plain\tright\tTotal calcium 2.06 mmol/L → 2.06 mmol/L",
+    "result: plain\tright\tLactate 2.4 mmol/L → 2.4 mmol/L",
+    "result: plain\tright\tALT 84 U/L → 84 U/L",
+    "result: plain\tright\tMagnesium 0.91 mmol/L → 0.91 mmol/L"
+   ]
+  },
+  {
+   "file": "038.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 3386,
+   "notes": [
+    "name\tright\tSofia Inventado → Sofia Inventado",
+    "record number\tright\tTEST-7530 → TEST-7530",
+    "date of birth\tright\t1964-01-25 → 1964-01-25",
+    "collected\tright\t2026-10-03T17:05 → 2026-10-03T17:05",
+    "result: plain\tright\tAlbumin 3.9 g/dL → 3.9 g/dL",
+    "result: plain\tright\tCreatinine 2.23 mg/dL → 2.23 mg/dL",
+    "result: plain\tright\tMCV 97 fL → 97 fL",
+    "result: nounit\theld\tBicarbonate 24  → 24 - pen+noUnit",
+    "result: plain\tright\tRandom glucose 180 mg/dL → 180 mg/dL",
+    "result: plain\tright\tLymphocytes 0.9 10^9/L → 0.9 10^9/L",
+    "result: comment\theld\tHemoglobin Haemolysed g/L →  g/L noValue",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tSodium 137 mmol/L → 137 mmol/L",
+    "result: plain\theld\tChloride 106 mmol/L → 106 mmol/L pen",
+    "result: plain\tright\tWBC 19.2 10^9/L → 19.2 10^9/L",
+    "result: plain\tright\tMagnesium 0.22 mmol/L → 0.22 mmol/L",
+    "result: hand\theld\tK 4.1 mmol/L → 4.1 mmol/L pen"
+   ]
+  },
+  {
+   "file": "039.jpg",
+   "layout": "unitafter",
+   "condition": "photo",
+   "ms": 6965,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-3597 → TEST-3597",
+    "date of birth\tright\t1977-01-15 → 1977-01-15",
+    "collected\tright\t2026-09-01T02:10 → 2026-09-01T02:10",
+    "result: lessthan\theld\tMagnesium <0.87 mmol/L → <0.87 mmol/L bound",
+    "result: plain\tright\tLactate 1.4 mmol/L → 1.4 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tSodium 145 mmol/L → 145 mmol/L pen",
+    "result: plain\tright\tAlbumin 3.4 g/dL → 3.4 g/dL",
+    "result: plain\theld\tTotal bilirubin 1.9 mg/dL → 1.9 mg/dL pen",
+    "result: plain\tright\tPlatelets 290 10^9/L → 290 10^9/L",
+    "result: plain\tright\tCreatinine 138 umol/L → 138 umol/L",
+    "result: plain\tright\tNeutrophils 5.3 x10^9/L → 5.3 10^9/L",
+    "result: plain\tright\tAlkaline phosphatase 117 U/L → 117 U/L",
+    "result: plain\tright\tTotal calcium 2.16 mmol/L → 2.16 mmol/L",
+    "result: hand\theld\tALT (SGPT) 17 U/L →  U/L noValue"
+   ]
+  },
+  {
+   "file": "040.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 5781,
+   "notes": [
+    "name\tright\tAstrid Inventado → Astrid Inventado",
+    "record number\tright\tTEST-5661 → TEST-5661",
+    "date of birth\tright\t1952-02-02 → 1952-02-02",
+    "collected\tright\t2026-12-26T05:50 → 2026-12-26T05:50",
+    "result: plain\tright\tTotal calcium 1.74 mmol/L → 1.74 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tWhite cell count 12.9 x10^9/L → 12.9 10^9/L pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tPlatelet count 204 x10^9/L → 204 10^9/L",
+    "result: plain\tright\tLymphocytes 2.3 x10^9/L → 2.3 10^9/L",
+    "result: plain\theld\tCRP 63 mg/L → 63 mg/L decimal",
+    "result: struck\theld\tChloride 100 mmol/L → 100  150 mmol/L twoNumbers+pen",
+    "result: plain\tright\tALT 5 U/L → 5 U/L",
+    "result: plain\tright\tMagnesium 0.67 mmol/L → 0.67 mmol/L",
+    "result: plain\tright\tBicarbonate 23 mmol/L → 23 mmol/L",
+    "result: plain\tright\tNeutrophils 12.3 10^9/L → 12.3 10^9/L",
+    "result: plain\tright\tK 5.5 mmol/L → 5.5 mmol/L",
+    "result: plain\tright\tSerum sodium 134 mmol/L → 134 mmol/L"
+   ]
+  },
+  {
+   "file": "041.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 3494,
+   "notes": [
+    "name\tright\tMarek Inventado → Marek Inventado",
+    "record number\tright\tTEST-6969 → TEST-6969",
+    "date of birth\tright\t1991-03-02 → 1991-03-02",
+    "collected\tright\t2026-12-15T10:50 → 2026-12-15T10:50",
+    "result: plain\tright\tAlkaline phosphatase 124 U/L → 124 U/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tCalcium 2.29 mmol/L → 2.29 mmol/L",
+    "result: plain\tright\tAlbumin 27 g/L → 27 g/L",
+    "result: plain\tright\tMCV 98 fL → 98 fL",
+    "result: plain\tright\tHaemoglobin 103 g/L → 103 g/L",
+    "result: hand\theld\tALT (SGPT) 55 U/L → 55 U/L pen",
+    "result: plain\tright\tBicarbonate 19 mmol/L → 19 mmol/L",
+    "result: plain\tright\tPlatelet count 227 10^9/L → 227 10^9/L",
+    "result: plain\tright\tMagnesium 0.89 mmol/L → 0.89 mmol/L",
+    "result: plain\tright\tTotal bilirubin 0.1 mg/dL → 0.1 mg/dL",
+    "result: plain\tright\tPotassium 3.8 mmol/L → 3.8 mmol/L",
+    "result: plain\tright\tLactate 0.9 mmol/L → 0.9 mmol/L",
+    "result: plain\tright\tNeutrophils 8.1 10^9/L → 8.1 10^9/L"
+   ]
+  },
+  {
+   "file": "042.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 4342,
+   "notes": [
+    "name\tright\tAstrid Nobodi → Astrid Nobodi",
+    "record number\tright\tTEST-9421 → TEST-9421",
+    "date of birth\tright\t1989-01-13 → 1989-01-13",
+    "collected\tright\t2026-10-22T13:10 → 2026-10-22T13:10",
+    "result: plain\tright\tPlatelet count 392 x10^9/L → 392 10^9/L",
+    "result: plain\theld\tK 5.3 mmol/L → 5.3 mmol/L pen",
+    "result: plain\tright\tHemoglobin 149 g/L → 149 g/L",
+    "result: plain\tright\tTotal bilirubin 4 µmol/L → 4 umol/L",
+    "result: plain\tright\tMCV 86 fL → 86 fL",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: hand\theld\tSerum sodium 142 mmol/L → 142 mmol/L pen",
+    "result: plain\tright\tMagnesium 0.55 mmol/L → 0.55 mmol/L",
+    "result: plain\theld\tALT 9 U/L → 9 U/L pen",
+    "result: plain\tright\tSerum creatinine 162 µmol/L → 162 umol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tLactate 3.6 mmol/L → 3.6 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tGlucose 154 mg/dL → 154 mg/dL",
+    "result: plain\tright\tAlkaline phosphatase 55 U/L → 55 U/L"
+   ]
+  },
+  {
+   "file": "043.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 3595,
+   "notes": [
+    "name\tright\tIdris Samplewala → Idris Samplewala",
+    "record number\tright\tTEST-3691 → TEST-3691",
+    "date of birth\tright\t1996-09-25 → 1996-09-25",
+    "collected\tright\t2026-09-03T07:05 → 2026-09-03T07:05",
+    "result: plain\tright\tSerum potassium 4.0 mmol/L → 4.0 mmol/L",
+    "result: plain\tright\tLymphocytes 3.1 x10^9/L → 3.1 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tGlucose 120 mg/dL → 120 mg/dL",
+    "result: plain\tright\tALT (SGPT) 41 U/L → 41 U/L",
+    "result: plain\tright\tSerum sodium 142 mmol/L → 142 mmol/L",
+    "result: plain\tright\tChloride 101 mmol/L → 101 mmol/L",
+    "result: plain\tright\tMagnesium 0.65 mmol/L → 0.65 mmol/L",
+    "result: nounit\theld\tTotal bilirubin 1.8  → 1.8 - pen+noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tMCV 92 fL → 92 fL"
+   ]
+  },
+  {
+   "file": "044.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 3019,
+   "notes": [
+    "name\tright\tPaolo Inventado → Paolo Inventado",
+    "record number\tright\tTEST-2165 → TEST-2165",
+    "date of birth\tright\t1989-05-08 → 1989-05-08",
+    "collected\tright\t2026-10-20T23:35 → 2026-10-20T23:35",
+    "result: plain\theld\tC-reactive protein 58 mg/L → 58 mg/L decimal+pen",
+    "result: plain\tright\tLactate 2.3 mmol/L → 2.3 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tGlucose 125 mg/dL → 125 mg/dL",
+    "result: comment\theld\tBicarbonate Clotted mmol/L →  mmol/L noValue",
+    "result: hand\theld\tNeutrophils 6.5 10^9/L → 6.5 10^9/L faint+pen",
+    "result: plain\tright\tTotal WBC count 18.4 x10^9/L → 18.4 10^9/L",
+    "result: plain\tright\tCreatinine 1.79 mg/dL → 1.79 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tPlatelets 282 x10^9/L → 282 10^9/L",
+    "result: plain\tright\tALT (SGPT) 91 U/L → 91 U/L"
+   ]
+  },
+  {
+   "file": "045.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 3962,
+   "notes": [
+    "name\tright\tGreta Nobodi → Greta Nobodi",
+    "record number\tright\tTEST-3164 → TEST-3164",
+    "date of birth\tright\t1951-05-20 → 1951-05-20",
+    "collected\tright\t2026-10-19T01:10 → 2026-10-19T01:10",
+    "result: plain\tright\tLactate 0.4 mmol/L → 0.4 mmol/L",
+    "result: plain\tright\tMCV 96 fL → 96 fL",
+    "result: plain\tright\tNeutrophils 4.1 x10^9/L → 4.1 10^9/L",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\tright\tLymphocytes 1.1 x10^9/L → 1.1 10^9/L",
+    "result: plain\tright\tWBC 9.8 x10^9/L → 9.8 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tK 3.2 mmol/L → 3.2 mmol/L",
+    "result: plain\theld\tCRP 95 mg/L → 95 mg/L decimal",
+    "result: plain\tright\tPlatelet count 287 10^9/L → 287 10^9/L",
+    "result: struck\theld\tGlucose 5.6 mmol/L → 5.0  75 mmol/L twoNumbers+pen",
+    "result: plain\tright\tAlbumin 27 g/L → 27 g/L",
+    "result: plain\tright\tChloride 111 mmol/L → 111 mmol/L",
+    "result: plain\tright\tHaemoglobin 130 g/L → 130 g/L"
+   ]
+  },
+  {
+   "file": "046.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 5843,
+   "notes": [
+    "name\tright\tWen Nobodi → Wen Nobodi",
+    "record number\tright\tTEST-7023 → TEST-7023",
+    "date of birth\tright\t1976-09-17 → 1976-09-17",
+    "collected\tright\t2026-12-27T04:05 → 2026-12-27T04:05",
+    "result: plain\tright\tChloride 113 mmol/L → 113 mmol/L",
+    "result: plain\tright\tRandom glucose 131 mg/dL → 131 mg/dL",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal+faint+noValue",
+    "result: plain\theld\tBicarbonate 26 mmol/L → 26 mmol/L pen",
+    "result: plain\tright\tMCV 93 fL → 93 fL",
+    "result: plain\tright\tNa 146 mmol/L → 146 mmol/L",
+    "result: plain\tright\tALT 57 U/L → 57 U/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\theld\tWBC 11.5 10^9/L → 11.5 10^9/L faint+pen",
+    "result: plain\tright\tAlbumin 41 g/L → 41 g/L",
+    "result: plain\theld\tLactate 2.5 mmol/L → 2.5 mmol/L pen",
+    "result: lessthan\theld\tPlatelet count <181 10^9/L → <181 10^9/L bound+faint+pen",
+    "result: plain\theld\tCreatinine 1.61 mg/dL → 1.61 mg/dL faint+pen",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: plain\theld\tPotassium 4.9 mmol/L → 4.9 mmol/L pen"
+   ]
+  },
+  {
+   "file": "047.jpg",
+   "layout": "unitafter",
+   "condition": "poor",
+   "ms": 3540,
+   "notes": [
+    "name\tright\tSofia Inventado → Sofia Inventado",
+    "record number\tright\tTEST-4809 → TEST-4809",
+    "date of birth\tright\t1966-11-20 → 1966-11-20",
+    "collected\tright\t2026-09-17T22:50 → 2026-09-17T22:50",
+    "result: comment\theld\tLymphocytes Haemolysed x10^9/L →  10^9/L noValue",
+    "result: plain\tright\tPlatelet count 49 10^9/L → 49 10^9/L",
+    "result: plain\theld\tGlucose 6.7 mmol/L → 6.7 mmol/L pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tTotal WBC count 2.2 10^9/L → 2.2 10^9/L pen",
+    "result: plain\theld\tPotassium 4.9 mmol/L → 4.9 mmol/L pen",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tMCV 83 fL → 83 fL",
+    "result: plain\tright\tSodium 140 mmol/L → 140 mmol/L",
+    "result: plain\theld\tC-reactive protein 33 mg/L → 33  5 mg/L twoNumbers+noValue",
+    "result: plain\tmissed\tALT (SGPT) 54 U/L",
+    "result: plain\theld\tLactate 0.5 mmol/L → 0.5 mmol/L faint+pen"
+   ]
+  },
+  {
+   "file": "048.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 3938,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-3846 → TEST-3846",
+    "date of birth\tright\t1999-03-23 → 1999-03-23",
+    "collected\tright\t2026-10-20T05:35 → 2026-10-20T05:35",
+    "result: twocolumns\theld\tC-reactive protein 93 mg/L → 99  93 mg/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tLactate 1.8 mmol/L → 2.0  1.8 mmol/L twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 92 mg/dL → 106  92 mg/dL twoNumbers",
+    "result: comment\theld\tWhite cell count Insufficient x10^9/L →  10^9/L noValue",
+    "result: twocolumns\theld\tMagnesium 1.09 mmol/L → 1.19  1.09 mmol/L twoNumbers",
+    "result: twocolumns\theld\tHaemoglobin 14.3 g/dL → 14.8  14.3 g/dL twoNumbers",
+    "result: plain\tright\tLymphocytes 1.5 x10^9/L → 1.5 10^9/L",
+    "result: twocolumns\theld\tSodium 143 mmol/L → 165  143 mmol/L twoNumbers",
+    "result: twocolumns\theld\tMCV 102 fL → 115  102 fL twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tBicarbonate 21 mmol/L → 21 mmol/L"
+   ]
+  },
+  {
+   "file": "049.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 3588,
+   "notes": [
+    "name\tright\tIdris Pretendson → Idris Pretendson",
+    "record number\tright\tTEST-7401 → TEST-7401",
+    "date of birth\tright\t2000-08-14 → 2000-08-14",
+    "collected\tright\t2026-09-25T23:50 → 2026-09-25T23:50",
+    "result: twocolumns\theld\tNeutrophils 2.7 10^9/L → 2.9  2.7 10^9/L twoNumbers",
+    "result: plain\tright\tLymphocytes 1.8 x10^9/L → 1.8 10^9/L",
+    "result: hand\theld\tChloride 96 mmol/L → 96 mmol/L faint+pen+noValue",
+    "result: twocolumns\theld\tPlatelet count 120 10^9/L → 106  120 10^9/L twoNumbers",
+    "result: plain\theld\tPotassium 4.3 mmol/L → 4.3 mmol/L faint",
+    "result: plain\tright\tMagnesium 0.62 mmol/L → 0.62 mmol/L",
+    "result: plain\theld\tBilirubin 0.0 mg/dL → 0.0 mg/dL range",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tTotal calcium 2.07 mmol/L → 2.53  2.07 mmol/L twoNumbers",
+    "result: twocolumns\theld\tSerum creatinine 2.50 mg/dL → 2.31  2.50 mg/dL twoNumbers",
+    "result: twocolumns\theld\tSodium 140 mmol/L → 163  140 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tHaemoglobin 12.9 g/dL → 11.1  12.9 g/dL twoNumbers",
+    "result: twocolumns\theld\tWhite cell count 15.9 x10^9/L → 17.3  15.9 10^9/L twoNumbers",
+    "result: plain\tright\tBicarbonate 26 mmol/L → 26 mmol/L"
+   ]
+  },
+  {
+   "file": "050.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 4258,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-8248 → TEST-8248",
+    "date of birth\tright\t1949-02-28 → 1949-02-28",
+    "collected\tright\t2026-10-18T15:50 → 2026-10-18T15:50",
+    "result: twocolumns\theld\tWBC 3.7 x10^9/L → 4.0  3.7 10^9/L twoNumbers",
+    "result: plain\tright\tMagnesium 0.98 mmol/L → 0.98 mmol/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tLactate 2.2 mmol/L → 1.9  2.2 mmol/L twoNumbers",
+    "result: nounit\theld\tBicarbonate 23  → 23 - noUnit",
+    "result: twocolumns\theld\tCalcium 9.9 mg/dL → 10.0  9.9 mg/dL twoNumbers",
+    "result: plain\theld\tBilirubin 24 µmol/L → 24 - noValue+noUnit",
+    "result: lessthan\theld\tPlatelets <211 x10^9/L → <211 10^9/L bound",
+    "result: struck\theld\tHb 8.7 g/dL → 113 g/dL decimal+faint+pen+noValue+flag",
+    "result: twocolumns\theld\tNa 142 mmol/L → 116  142 mmol/L twoNumbers",
+    "result: twocolumns\theld\tPotassium 5.1 mmol/L → 5.0  5.1 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 3.6 g/dL → 3.6 g/dL",
+    "result: twocolumns\theld\tChloride 102 mmol/L → 97  102 mmol/L twoNumbers"
+   ]
+  },
+  {
+   "file": "051.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 4445,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-7060 → TEST-7060",
+    "date of birth\tright\t1945-07-02 → 1945-07-02",
+    "collected\tright\t2026-11-13T09:45 → 2026-11-13T09:45",
+    "result: twocolumns\theld\tTotal WBC count 8.6 x10^9/L → 10.4  8.6 10^9/L twoNumbers",
+    "result: twocolumns\theld\tSerum creatinine 0.75 mg/dL → 0.81  0.75 mg/dL twoNumbers",
+    "result: twocolumns\theld\tPotassium 5.2 mmol/L → 5.9  5.2 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tTotal bilirubin 1.6 mg/dL → 1.4  1.6 mg/dL twoNumbers",
+    "result: nounit\theld\tMagnesium 0.83  → 0.83 - noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\theld\tCRP 109 mg/L → 109 mg/L decimal",
+    "result: twocolumns\theld\tNeutrophils 5.1 10^9/L → 4.4  5.1 10^9/L twoNumbers",
+    "result: lessthan\theld\tALT <50 U/L → 41  <50 U/L twoNumbers",
+    "result: twocolumns\theld\tALP 95 U/L → 79  95 U/L twoNumbers",
+    "result: plain\tright\tMCV 77 fL → 77 fL",
+    "result: twocolumns\theld\tSerum sodium 141 mmol/L → 116  141 mmol/L twoNumbers",
+    "result: twocolumns\theld\tLymphocytes 2.0 10^9/L → 2.3  2.0 10^9/L twoNumbers"
+   ]
+  },
+  {
+   "file": "052.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 3614,
+   "notes": [
+    "name\tright\tAstrid Nobodi → Astrid Nobodi",
+    "record number\tright\tTEST-1665 → TEST-1665",
+    "date of birth\tright\t1969-04-27 → 1969-04-27",
+    "collected\tright\t2026-10-15T00:35 → 2026-10-15T00:35",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tALP 60 U/L → 57  60 U/L twoNumbers",
+    "result: twocolumns\theld\tLactate 2.4 mmol/L → 2.3  2.4 mmol/L twoNumbers",
+    "result: plain\tright\tPlatelets 419 10^9/L → 419 10^9/L",
+    "result: hand\theld\tMCV 86 fL → 93  86 fL twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 5.9 mmol/L → 6.7  5.9 mmol/L twoNumbers",
+    "result: twocolumns\theld\tAlbumin 38 g/L → 32  38 g/L twoNumbers",
+    "result: plain\tright\tK 3.6 mmol/L → 3.6 mmol/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: nounit\theld\tC-reactive protein 63  → 57  63 - twoNumbers+noUnit",
+    "result: plain\tright\tWBC 4.1 10^9/L → 4.1 10^9/L",
+    "result: twocolumns\theld\tALT 54 U/L → 55  54 U/L twoNumbers",
+    "result: twocolumns\theld\tMagnesium 0.80 mmol/L → 0.76  0.80 mmol/L twoNumbers",
+    "result: plain\tright\tSodium 130 mmol/L → 130 mmol/L",
+    "result: twocolumns\theld\tNeutrophils 5.1 x10^9/L → 5.7  5.1 - twoNumbers+noValue+noUnit"
+   ]
+  },
+  {
+   "file": "053.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 3289,
+   "notes": [
+    "name\tright\tAnjali Inventado → Anjali Inventado",
+    "record number\tright\tTEST-9055 → TEST-9055",
+    "date of birth\tright\t1963-06-09 → 1963-06-09",
+    "collected\tright\t2026-10-02T11:10 → 2026-10-02T11:10",
+    "result: twocolumns\theld\tTotal bilirubin 1.2 mg/dL → 1.4  1.2 mg/dL twoNumbers",
+    "result: plain\tright\tLactate 2.3 mmol/L → 2.3 mmol/L",
+    "result: twocolumns\theld\tCRP 85 mg/L → 81  85 mg/L twoNumbers",
+    "result: struck\theld\tAlbumin 2.8 g/dL → 2.6  3.6 g/dL twoNumbers+pen",
+    "result: twocolumns\theld\tNa 126 mmol/L → 156  126 mmol/L twoNumbers",
+    "result: twocolumns\theld\tHaemoglobin 15.8 g/dL → 15.5  15.8 g/dL twoNumbers",
+    "result: twocolumns\theld\tCreatinine 93 umol/L → 114  93 umol/L twoNumbers",
+    "result: plain\tright\tNeutrophils 7.5 x10^9/L → 7.5 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tMagnesium 0.74 mmol/L → 0.85  0.74 mmol/L twoNumbers",
+    "result: twocolumns\theld\tCalcium 9.9 mg/dL → 11.1  9.9 mg/dL twoNumbers",
+    "result: plain\tright\tALT (SGPT) 58 U/L → 58 U/L",
+    "result: lessthan\theld\tMCV <74 fL → 83  <74 fL twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "054.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 3477,
+   "notes": [
+    "name\tright\tPaolo Samplewala → Paolo Samplewala",
+    "record number\tright\tTEST-3407 → TEST-3407",
+    "date of birth\tright\t1941-01-27 → 1941-01-27",
+    "collected\tright\t2026-09-21T16:05 → 2026-09-21T16:05",
+    "result: twocolumns\theld\tLymphocytes 3.2 x10^9/L → 2.6  3.2 10^9/L twoNumbers",
+    "result: nounit\theld\tGlucose 8.4  → 8.4 - noUnit",
+    "result: hand\theld\tC-reactive protein 73 mg/L → 73  73 mg/L twoNumbers+pen",
+    "result: plain\tright\tNeutrophils 5.1 x10^9/L → 5.1 10^9/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tAlbumin 3.7 g/dL → 3.8  3.7 g/dL twoNumbers",
+    "result: twocolumns\theld\tPotassium 4.1 mmol/L → 3.3  4.1 mmol/L twoNumbers",
+    "result: plain\tright\tMCV 100 fL → 100 fL",
+    "result: struck\theld\tLactate 1.3 mmol/L → 1.4  17 mmol/L twoNumbers",
+    "result: twocolumns\theld\tSerum creatinine 1.31 mg/dL → 1.62  1.31 mg/dL twoNumbers",
+    "result: plain\tright\tWhite cell count 15.9 x10^9/L → 15.9 10^9/L",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tMagnesium 0.87 mmol/L → 0.87 mmol/L"
+   ]
+  },
+  {
+   "file": "055.jpg",
+   "layout": "previous",
+   "condition": "clean",
+   "ms": 4445,
+   "notes": [
+    "name\tright\tGreta Samplewala → Greta Samplewala",
+    "record number\tright\tTEST-3764 → TEST-3764",
+    "date of birth\tright\t1995-05-13 → 1995-05-13",
+    "collected\tright\t2026-12-04T19:05 → 2026-12-04T19:05",
+    "result: nounit\theld\tAlbumin 4.6  → 4.6 - noUnit",
+    "result: twocolumns\theld\tSerum creatinine 1.72 mg/dL → 1.42  1.72 mg/dL twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 197 mg/dL → 194  197 mg/dL twoNumbers",
+    "result: plain\tright\tCalcium 9.2 mg/dL → 9.2 mg/dL",
+    "result: plain\theld\tC-reactive protein 0 mg/L → 0 mg/L decimal+faint+pen",
+    "result: twocolumns\theld\tMagnesium 0.84 mmol/L → 0.86  0.84 mmol/L twoNumbers",
+    "result: twocolumns\theld\tMCV 93 fL → 85  93 - twoNumbers+noUnit",
+    "result: struck\theld\tPotassium 4.5 mmol/L → 3.8  5.9 mmol/L twoNumbers+noValue+pen",
+    "result: twocolumns\theld\tNeutrophils 8.1 x10^9/L → 6.8  8.1 10^9/L twoNumbers",
+    "result: twocolumns\theld\tPlatelet count 209 x10^9/L → 230  209 10^9/L twoNumbers",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: twocolumns\theld\tAlkaline phosphatase 131 U/L → 118  131 U/L twoNumbers",
+    "result: twocolumns\theld\tALT (SGPT) 44 U/L → 41  44 U/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "056.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 4540,
+   "notes": [
+    "name\tright\tWen Nobodi → Wen Nobodi",
+    "record number\tright\tTEST-6077 → TEST-6077",
+    "date of birth\tright\t1982-08-05 → 1982-08-05",
+    "collected\tright\t2026-09-03T22:45 → 2026-09-03T22:45",
+    "result: twocolumns\theld\tNa 121 mmol/L → 127  121 mmol/L twoNumbers",
+    "result: twocolumns\theld\tAlkaline phosphatase 68 U/L → 79  68 U/L twoNumbers",
+    "result: twocolumns\theld\tHb 83 g/L → 81  83 g/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tAlbumin 47 g/L → 45  47 g/L twoNumbers",
+    "result: twocolumns\theld\tBicarbonate 22 mmol/L → 23  22 mmol/L twoNumbers",
+    "result: plain\tright\tLymphocytes 4.0 x10^9/L → 4.0 10^9/L",
+    "result: twocolumns\theld\tBilirubin 4 µmol/L → 4  4 umol/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tChloride 103 mmol/L → 106  103 mmol/L twoNumbers",
+    "result: comment\theld\tRandom glucose Haemolysed mmol/L →  mmol/L noValue",
+    "result: struck\theld\tLactate 3.1 mmol/L → 3.7  3.5  4.0 mmol/L twoNumbers+pen",
+    "result: hand\theld\tSerum creatinine 1.45 mg/dL → 1.81  1.45 mg/dL twoNumbers+pen",
+    "result: twocolumns\theld\tK 2.1 mmol/L → 1.9  2.1 mmol/L twoNumbers"
+   ]
+  },
+  {
+   "file": "057.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 3455,
+   "notes": [
+    "name\tright\tGreta Inventado → Greta Inventado",
+    "record number\tright\tTEST-6595 → TEST-6595",
+    "date of birth\tright\t1942-08-16 → 1942-08-16",
+    "collected\tright\t2026-12-06T07:50 → 2026-12-06T07:50",
+    "result: nounit\theld\tPlatelets 105  → 100  105 - twoNumbers+noUnit",
+    "result: comment\theld\tGlucose Clotted mg/dL →  mg/dL noValue",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tAlbumin 44 g/L → 44 g/L",
+    "result: twocolumns\theld\tAlkaline phosphatase 83 U/L → 90  83 U/L twoNumbers",
+    "result: plain\tright\tK 4.3 mmol/L → 4.3 mmol/L",
+    "result: twocolumns\theld\tLactate 0.1 mmol/L → 0.1  0.1 mmol/L twoNumbers",
+    "result: twocolumns\theld\tHemoglobin 11.3 g/dL → 11.3  11.3 g/dL twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tTotal bilirubin 0.4 mg/dL → 0.4 mg/dL",
+    "result: lessthan\theld\tTotal calcium <2.12 mmol/L → 1.77  <2.12 mmol/L twoNumbers",
+    "result: twocolumns\theld\tALT (SGPT) 18 U/L → 21  18 U/L twoNumbers",
+    "result: twocolumns\theld\tNeutrophils 5.8 x10^9/L → 6.9  5.8 10^9/L twoNumbers"
+   ]
+  },
+  {
+   "file": "058.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 3496,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-7444 → TEST-7444",
+    "date of birth\tright\t1975-08-17 → 1975-08-17",
+    "collected\tright\t2026-10-21T16:50 → 2026-10-21T16:50",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: twocolumns\theld\tALT (SGPT) 68 U/L → 68  68 U/L twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\tright\tHemoglobin 12.9 g/dL → 12.9 g/dL",
+    "result: twocolumns\theld\tMagnesium 0.85 mmol/L → 1.06  0.85 mmol/L twoNumbers",
+    "result: twocolumns\theld\tPlatelets 258 x10^9/L → 277  258 10^9/L twoNumbers",
+    "result: twocolumns\theld\tPotassium 3.5 mmol/L → 2.8  3.5 mmol/L twoNumbers",
+    "result: twocolumns\theld\tGlucose 5.6 mmol/L → 6.9  5.6 mmol/L twoNumbers",
+    "result: twocolumns\theld\tBicarbonate 21 mmol/L → 26  21 mmol/L twoNumbers",
+    "result: twocolumns\theld\tNeutrophils 2.3 10^9/L → 2.7  2.3 10^9/L twoNumbers",
+    "result: twocolumns\theld\tChloride 105 mmol/L → 87  105 mmol/L twoNumbers",
+    "result: nounit\theld\tLactate 0.8  → 0.7  0.8 - twoNumbers+noUnit",
+    "result: twocolumns\theld\tSerum sodium 133 mmol/L → 136  133 mmol/L twoNumbers"
+   ]
+  },
+  {
+   "file": "059.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 3449,
+   "notes": [
+    "name\tright\tAstrid Pretendson → Astrid Pretendson",
+    "record number\tright\tTEST-2350 → TEST-2350",
+    "date of birth\tright\t1972-12-12 → 1972-12-12",
+    "collected\tright\t2026-09-24T07:20 → 2026-09-24T07:20",
+    "result: twocolumns\theld\tSerum sodium 143 mmol/L → 160  143 mmol/L twoNumbers",
+    "result: plain\tright\tChloride 105 mmol/L → 105 mmol/L",
+    "result: lessthan\theld\tMagnesium <0.62 mmol/L → 0.59  <0.62 mmol/L twoNumbers",
+    "result: hand\theld\tGlucose 148 mg/dL → 151  148 mg/dL twoNumbers+pen",
+    "result: plain\tright\tHaemoglobin 14.2 g/dL → 14.2 g/dL",
+    "result: plain\tright\tTotal calcium 2.06 mmol/L → 2.06 mmol/L",
+    "result: twocolumns\theld\tMCV 79 fL → 89  79 fL twoNumbers",
+    "result: plain\tright\tBicarbonate 22 mmol/L → 22 mmol/L",
+    "result: plain\tright\tSerum creatinine 1.49 mg/dL → 1.49 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: struck\theld\tALT 75 U/L → 5  98 U/L twoNumbers",
+    "result: twocolumns\theld\tLymphocytes 0.8 10^9/L → 0.7  0.8 10^9/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tCRP 133 mg/L → 157  133 mg/L twoNumbers",
+    "result: twocolumns\theld\tBilirubin 2.4 mg/dL → 2.4  2.4 mg/dL twoNumbers"
+   ]
+  },
+  {
+   "file": "060.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 3359,
+   "notes": [
+    "name\tright\tGreta Inventado → Greta Inventado",
+    "record number\tright\tTEST-2217 → TEST-2217",
+    "date of birth\tright\t1960-11-27 → 1960-11-27",
+    "collected\tright\t2026-11-06T00:45 → 2026-11-06T00:45",
+    "result: plain\tright\tRandom glucose 147 mg/dL → 147 mg/dL",
+    "result: twocolumns\theld\tK 4.8 mmol/L → 6.0  4.8 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: hand\theld\tC-reactive protein 0 mg/L → 0  0 mg/L twoNumbers+pen",
+    "result: twocolumns\theld\tWhite cell count 15.3 x10^9/L → 16.7  15.3 10^9/L twoNumbers",
+    "result: struck\theld\tBicarbonate 29 mmol/L → 33  29  38 mmol/L twoNumbers+pen",
+    "result: twocolumns\theld\tALT 22 U/L → 27  22 U/L twoNumbers",
+    "result: plain\theld\tAlkaline phosphatase 88 U/L → 88 U/L pen",
+    "result: comment\theld\tSodium Clotted mmol/L →  mmol/L noValue",
+    "result: twocolumns\theld\tLymphocytes 2.7 x10^9/L → 2.5  2.7 10^9/L twoNumbers",
+    "result: plain\tright\tBilirubin 0.3 mg/dL → 0.3 mg/dL"
+   ]
+  },
+  {
+   "file": "061.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 4860,
+   "notes": [
+    "name\tright\tAstrid Samplewala → Astrid Samplewala",
+    "record number\tright\tTEST-3941 → TEST-3941",
+    "date of birth\tright\t1999-08-20 → 1999-08-20",
+    "collected\tright\t2026-10-21T19:20 → 2026-10-21T19:20",
+    "result: twocolumns\theld\tSerum potassium 3.1 mmol/L → 3.2  3.1 mmol/L twoNumbers",
+    "result: plain\tright\tLactate 2.5 mmol/L → 2.5 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tALP 110 U/L → 110  110 U/L twoNumbers",
+    "result: twocolumns\theld\tNeutrophils 6.3 x10^9/L → 6.3  6.3 10^9/L twoNumbers",
+    "result: twocolumns\theld\tMagnesium 0.65 mmol/L → 0.73  0.65 mmol/L twoNumbers",
+    "result: twocolumns\theld\tHaemoglobin 10.1 g/dL → 10.6  10.1 g/dL twoNumbers",
+    "result: twocolumns\theld\tLymphocytes 0.8 10^9/L → 0.8  0.8 10^9/L twoNumbers",
+    "result: lessthan\theld\tAlbumin <27 g/L → 31  <27 g/L twoNumbers",
+    "result: plain\tright\tGlucose 165 mg/dL → 165 mg/dL",
+    "result: twocolumns\theld\tCRP 18 mg/L → 21  18 mg/L twoNumbers",
+    "result: twocolumns\theld\tPlatelet count 416 10^9/L → 482  416 10^9/L twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L"
+   ]
+  },
+  {
+   "file": "062.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 3494,
+   "notes": [
+    "name\tright\tMarek Inventado → Marek Inventado",
+    "record number\tright\tTEST-9609 → TEST-9609",
+    "date of birth\tright\t1940-07-09 → 1940-07-09",
+    "collected\tright\t2026-11-22T19:45 → 2026-11-22T19:45",
+    "result: twocolumns\theld\tWBC 23.1 10^9/L → 22.6  23.1 10^9/L twoNumbers",
+    "result: plain\tright\tBicarbonate 30 mmol/L → 30 mmol/L",
+    "result: plain\tright\tCreatinine 0.75 mg/dL → 0.75 mg/dL",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: struck\theld\tBilirubin 34 umol/L →  umol/L noValue",
+    "result: plain\tright\tALP 92 U/L → 92 U/L",
+    "result: twocolumns\theld\tRandom glucose 1.6 mmol/L → 1.8  1.6 mmol/L twoNumbers",
+    "result: twocolumns\theld\tChloride 102 mmol/L → 88  102 mmol/L twoNumbers",
+    "result: twocolumns\theld\tCalcium 2.08 mmol/L → 2.13  2.08 mmol/L twoNumbers",
+    "result: comment\theld\tNeutrophils Clotted x10^9/L →  10^9/L noValue",
+    "result: twocolumns\theld\tSerum potassium 4.9 mmol/L → 5.0  4.9 mmol/L twoNumbers",
+    "result: nounit\theld\tPlatelet count 87  → 87 - noUnit",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: twocolumns\theld\tMagnesium 0.98 mmol/L → 0.83  0.98 mmol/L twoNumbers"
+   ]
+  },
+  {
+   "file": "063.jpg",
+   "layout": "previous",
+   "condition": "photo",
+   "ms": 2978,
+   "notes": [
+    "name\tright\tGreta Nobodi → Greta Nobodi",
+    "record number\tright\tTEST-9722 → TEST-9722",
+    "date of birth\tright\t1997-01-19 → 1997-01-19",
+    "collected\tright\t2026-11-02T07:05 → 2026-11-02T07:05",
+    "result: twocolumns\theld\tPlatelets 339 x10^9/L → 312  339 10^9/L twoNumbers",
+    "result: twocolumns\theld\tHemoglobin 81 g/L → 95  81 g/L twoNumbers",
+    "result: twocolumns\theld\tBilirubin 0.1 mg/dL → 0.1  0.1 mg/dL twoNumbers",
+    "result: twocolumns\theld\tChloride 99 mmol/L → 121  99 mmol/L twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 11.7 mmol/L → 14.0  11.7 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: plain\theld\tBicarbonate 24 mmol/L → 24 mmol/L pen",
+    "result: twocolumns\theld\tSodium 136 mmol/L → 135  136 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: nounit\theld\tLactate 1.1  → 1.1  1.1 - twoNumbers+noUnit",
+    "result: hand\theld\tAlbumin 39 g/L → 39 g/L pen",
+    "result: comment\theld\tALT (SGPT) Insufficient U/L →  U/L noValue",
+    "result: twocolumns\theld\tMCV 94 fL → 115  94 fL twoNumbers"
+   ]
+  },
+  {
+   "file": "064.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 4050,
+   "notes": [
+    "name\tright\tMarek Inventado → Marek Inventado",
+    "record number\tright\tTEST-7393 → TEST-7393",
+    "date of birth\tright\t1971-01-13 → 1971-01-13",
+    "collected\tright\t2026-10-12T20:45 → 2026-10-12T20:45",
+    "result: twocolumns\theld\tAlbumin 31 g/L → 34  31 g/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: twocolumns\theld\tTotal calcium 2.35 mmol/L → 2.35 mmol/L pen+noValue",
+    "result: lessthan\theld\tWBC <9.2 10^9/L → <9.2 - bound+pen+noValue+noUnit",
+    "result: plain\tright\tChloride 102 mmol/L → 102 mmol/L",
+    "result: plain\tright\tBicarbonate 24 mmol/L → 24 mmol/L",
+    "result: struck\theld\tTotal bilirubin 2.2 mg/dL → 19 mg/dL decimal+pen+noValue",
+    "result: nounit\theld\tNa 147  → 165  147 - twoNumbers+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: twocolumns\theld\tK 4.6 mmol/L → 4.8  4.6 mmol/L twoNumbers+rangeUnit",
+    "result: twocolumns\theld\tALT (SGPT) 60 U/L → 71  60 U/L twoNumbers",
+    "result: twocolumns\theld\tCRP 170 mg/L → 190  170 mg/L twoNumbers",
+    "result: twocolumns\theld\tHaemoglobin 71 g/L → 68  71 g/L twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 90 mg/dL → 75  90 mg/dL twoNumbers",
+    "result: plain\tright\tALP 102 U/L → 102 U/L"
+   ]
+  },
+  {
+   "file": "065.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 4787,
+   "notes": [
+    "name\tright\tMarek Nobodi → Marek Nobodi",
+    "record number\tright\tTEST-9810 → TEST-9810",
+    "date of birth\tright\t1962-04-17 → 1962-04-17",
+    "collected\tright\t2026-10-24T18:50 → 2026-10-24T18:50",
+    "result: twocolumns\theld\tMCV 98 fL → 122  98 fL twoNumbers",
+    "result: twocolumns\theld\tBicarbonate 19 mmol/L → 19  19 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: plain\tright\tALT (SGPT) 34 U/L → 34 U/L",
+    "result: twocolumns\theld\tLactate 2.6 mmol/L → 3.1  2.6 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: struck\theld\tChloride 103 mmol/L → 118  405  134 mmol/L twoNumbers+pen",
+    "result: comment\theld\tTotal bilirubin Clotted umol/L →  umol/L noValue",
+    "result: twocolumns\theld\tHemoglobin 14.8 g/dL → 16.0  14.8 g/dL twoNumbers",
+    "result: twocolumns\theld\tPlatelet count 45 10^9/L → 55  45 10^9/L twoNumbers",
+    "result: nounit\theld\tCalcium 2.35  → 2.37  2.35 - twoNumbers+noUnit"
+   ]
+  },
+  {
+   "file": "066.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 3272,
+   "notes": [
+    "name\tright\tMarek Nobodi → Marek Nobodi",
+    "record number\tright\tTEST-8617 → TEST-8617",
+    "date of birth\tright\t1950-09-28 → 1950-09-28",
+    "collected\tright\t2026-12-17T16:35 → 2026-12-17T16:35",
+    "result: twocolumns\theld\tPlatelet count 368 10^9/L → 442  368 10^9/L twoNumbers",
+    "result: twocolumns\theld\tAlkaline phosphatase 180 U/L → 222  180 U/L twoNumbers",
+    "result: twocolumns\theld\tTotal WBC count 13.4 10^9/L → 11.6  13.4 10^9/L twoNumbers",
+    "result: twocolumns\theld\tTotal bilirubin 0.6 mg/dL → 0.5  0.6 mg/dL twoNumbers",
+    "result: twocolumns\theld\tMCV 84 fL → 84  84 - twoNumbers+noValue+noUnit",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tTotal calcium 10.0 mg/dL → 11.1  10.0 mg/dL twoNumbers",
+    "result: twocolumns\theld\tPotassium 2.5 mmol/L → 2.9  2.5 mmol/L twoNumbers",
+    "result: twocolumns\theld\tNeutrophils 11.8 x10^9/L → 10.8  11.8 10^9/L twoNumbers",
+    "result: plain\tright\tCreatinine 0.80 mg/dL → 0.80 mg/dL",
+    "result: twocolumns\theld\tRandom glucose 7.9 mmol/L → 8.2  7.9 mmol/L twoNumbers",
+    "result: nounit\theld\tLymphocytes 1.8  → 2.0  1.8 - twoNumbers+noUnit",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: twocolumns\theld\tAlbumin 2.8 g/dL → 2.3  2.8 g/dL twoNumbers"
+   ]
+  },
+  {
+   "file": "067.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 3989,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-1496 → TEST-1496",
+    "date of birth\tright\t1974-02-18 → 1974-02-18",
+    "collected\tright\t2026-10-09T09:35 → 2026-10-09T09:35",
+    "result: twocolumns\theld\tHemoglobin 11.3 g/dL → 10.8  11.3 g/dL twoNumbers",
+    "result: twocolumns\theld\tMCV 79 fL → 95  79 fL twoNumbers",
+    "result: nounit\theld\tNeutrophils 4.1  → 4.5  4.1 - twoNumbers+noUnit",
+    "result: twocolumns\theld\tCRP 0 mg/L → 0  0 mg/L twoNumbers",
+    "result: twocolumns\theld\tRandom glucose 8.2 mmol/L → 7.3  8.2 mmol/L twoNumbers",
+    "result: twocolumns\theld\tWBC 11.7 10^9/L → 9.8  11.7 10^9/L twoNumbers",
+    "result: twocolumns\theld\tLymphocytes 3.8 x10^9/L → 4.6  3.8 10^9/L twoNumbers",
+    "result: hand\theld\tChloride 102 mmol/L → 116  102 mmol/L twoNumbers+pen",
+    "result: plain\tright\tLactate 0.7 mmol/L → 0.7 mmol/L",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L",
+    "result: unsupported\tlisted\tTotal protein 68 g/L"
+   ]
+  },
+  {
+   "file": "068.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 3472,
+   "notes": [
+    "name\tright\tWen Samplewala → Wen Samplewala",
+    "record number\tright\tTEST-5281 → TEST-5281",
+    "date of birth\tright\t1953-11-27 → 1953-11-27",
+    "collected\tright\t2026-11-14T15:05 → 2026-11-14T15:05",
+    "result: comment\theld\tALT (SGPT) Insufficient U/L →  U/L noValue",
+    "result: twocolumns\theld\tMagnesium 0.95 mmol/L → 0.77  0.95 mmol/L twoNumbers",
+    "result: twocolumns\theld\tLactate 0.6 mmol/L → 0.5  0.6 mmol/L twoNumbers",
+    "result: plain\tright\tSerum creatinine 1.01 mg/dL → 1.01 mg/dL",
+    "result: twocolumns\theld\tHaemoglobin 109 g/L → 89  109 g/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tNeutrophils 1.5 x10^9/L → 1.3  1.5 10^9/L twoNumbers",
+    "result: plain\tright\tMCV 96 fL → 96 fL",
+    "result: plain\tright\tLymphocytes 1.8 10^9/L → 1.8 10^9/L",
+    "result: plain\tright\tBilirubin 16 umol/L → 16 umol/L",
+    "result: plain\tright\tGlucose 153 mg/dL → 153 mg/dL",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: hand\theld\tC-reactive protein 76 mg/L → 91  76 mg/L twoNumbers",
+    "result: twocolumns\theld\tWBC 25.3 10^9/L → 28.5  25.3 10^9/L twoNumbers"
+   ]
+  },
+  {
+   "file": "069.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 5071,
+   "notes": [
+    "name\tright\tAnjali Samplewala → Anjali Samplewala",
+    "record number\tright\tTEST-6664 → TEST-6664",
+    "date of birth\tright\t1980-03-16 → 1980-03-16",
+    "collected\tright\t2026-12-14T21:50 → 2026-12-14T21:50",
+    "result: twocolumns\theld\tHb 13.4 g/dL → 12.8  13.4 g/dL twoNumbers",
+    "result: twocolumns\theld\tPlatelets 219 x10^9/L → 247  219 10^9/L twoNumbers",
+    "result: struck\theld\tNeutrophils 6.3 x10^9/L → 7.2  6.5  12 10^9/L twoNumbers+pen",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: lessthan\theld\tSerum potassium <4.1 mmol/L → 3.5  <4.1 mmol/L twoNumbers",
+    "result: twocolumns\theld\tSerum creatinine 89 µmol/L → 89  89 umol/L twoNumbers",
+    "result: twocolumns\theld\tLymphocytes 1.9 x10^9/L → 2.4  1.9 10^9/L twoNumbers",
+    "result: plain\theld\tGlucose 6.8 mmol/L → 6.8 mmol/L pen",
+    "result: comment\theld\tBilirubin Clotted mg/dL →  mg/dL noValue",
+    "result: unsupported\tlisted\tGlobulin 28 g/L",
+    "result: twocolumns\theld\tNa 139 mmol/L → 133  139 mmol/L twoNumbers"
+   ]
+  },
+  {
+   "file": "070.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 4318,
+   "notes": [
+    "name\tright\tIdris Inventado → Idris Inventado",
+    "record number\tright\tTEST-6945 → TEST-6945",
+    "date of birth\tright\t1970-08-16 → 1970-08-16",
+    "collected\tright\t2026-11-13T21:35 → 2026-11-13T21:35",
+    "result: twocolumns\theld\tChloride 110 mmol/L → 88  110 mmol/L twoNumbers",
+    "result: plain\tright\tALT 58 U/L → 58 U/L",
+    "result: hand\theld\tK 3.4 mmol/L → 3.4  3.4 mmol/L twoNumbers",
+    "result: plain\tright\tPlatelets 228 10^9/L → 228 10^9/L",
+    "result: comment\theld\tCRP Clotted mg/L →  mg/L noValue",
+    "result: nounit\theld\tMagnesium 0.58  → 0.64  0.58 - twoNumbers+noUnit",
+    "result: plain\tright\tMCV 97 fL → 97 fL",
+    "result: twocolumns\theld\tSerum creatinine 1.65 mg/dL → 1.99  1.65 mg/dL twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: plain\tright\tBicarbonate 28 mmol/L → 28 mmol/L",
+    "result: twocolumns\theld\tALP 104 U/L → 113  104 U/L twoNumbers",
+    "result: unsupported\tlisted\tBasophils 0.04 10^9/L"
+   ]
+  },
+  {
+   "file": "071.jpg",
+   "layout": "previous",
+   "condition": "poor",
+   "ms": 5993,
+   "notes": [
+    "name\tright\tGreta Inventado → Greta Inventado",
+    "record number\tright\tTEST-3055 → TEST-3055",
+    "date of birth\tright\t1959-11-01 → 1959-11-01",
+    "collected\tright\t2026-10-21T08:45 → 2026-10-21T08:45",
+    "result: hand\theld\tLymphocytes 2.0 10^9/L → 2.5  2.0 10^9/L twoNumbers",
+    "result: twocolumns\theld\tALT 95 U/L → 86  95 U/L twoNumbers",
+    "result: twocolumns\theld\tBilirubin 1.0 mg/dL → 1.0  1.0 mg/dL twoNumbers",
+    "result: plain\tright\tLactate 0.2 mmol/L → 0.2 mmol/L",
+    "result: twocolumns\theld\tRandom glucose 7.3 mmol/L → 8.7  7.3 mmol/L twoNumbers",
+    "result: twocolumns\theld\tSodium 136 mmol/L → 142  136 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tTotal protein 68 g/L",
+    "result: twocolumns\theld\tMagnesium 0.83 mmol/L → 0.89  0.83 mmol/L twoNumbers",
+    "result: unsupported\tlisted\tAmylase 61 U/L",
+    "result: twocolumns\theld\tPlatelets 211 10^9/L → 224  211 10^9/L twoNumbers",
+    "result: plain\tright\tHemoglobin 7.8 g/dL → 7.8 g/dL",
+    "result: twocolumns\theld\tNeutrophils 8.2 x10^9/L → 9.9  8.2 10^9/L twoNumbers",
+    "result: comment\theld\tChloride Clotted mmol/L →  mmol/L noValue"
+   ]
+  },
+  {
+   "file": "072.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 3714,
+   "notes": [
+    "name\tright\tSofia Nobodi → Sofia Nobodi",
+    "record number\tright\tTEST-9751 → TEST-9751",
+    "date of birth\tright\t1942-08-21 → 1942-08-21",
+    "collected\tright\t2026-11-25T21:30 → 2026-11-25T21:30",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: printed\tright\tpmh \"Nil of note\" → \"Nil of note\"",
+    "history: printed\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "073.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 3115,
+   "notes": [
+    "name\tright\tSofia Inventado → Sofia Inventado",
+    "record number\tright\tTEST-5600 → TEST-5600",
+    "date of birth\tright\t1945-07-03 → 1945-07-03",
+    "collected\tright\t2026-12-27T15:00 → 2026-12-27T15:00",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" faint",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: printed\tright\tsocial \"Lives alone, independent. Never smoked.\" → \"Lives alone, independent. Never smoked.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "074.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 4542,
+   "notes": [
+    "name\tright\tWen Inventado → Wen Inventado",
+    "record number\tright\tTEST-5197 → TEST-5197",
+    "date of birth\tright\t1996-01-16 → 1996-01-16",
+    "collected\tright\t2026-10-16T19:00 → 2026-10-16T19:00",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: printed\tright\tpmh \"Asthma since childhood\" → \"Asthma since childhood\"",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" faint",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "075.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 3837,
+   "notes": [
+    "name\tright\tGreta Samplewala → Greta Samplewala",
+    "record number\tright\tTEST-2335 → TEST-2335",
+    "date of birth\tright\t1951-11-05 → 1951-11-05",
+    "collected\tright\t2026-10-06T08:30 → 2026-10-06T08:30",
+    "history: printed\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen faint",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\tright\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\""
+   ]
+  },
+  {
+   "file": "076.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 4036,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-4044 → TEST-4044",
+    "date of birth\tright\t1960-01-16 → 1960-01-16",
+    "collected\tright\t2026-10-04T10:00 → 2026-10-04T10:00",
+    "history: handwritten\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: handwritten\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\tright\tmeds \"None\" → \"None\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: handwritten\theld\tsocial \"Retired teacher. Occasional alcohol.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "077.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 4444,
+   "notes": [
+    "name\tright\tAstrid Pretendson → Astrid Pretendson",
+    "record number\tright\tTEST-1176 → TEST-1176",
+    "date of birth\tright\t1966-12-24 → 1966-12-24",
+    "collected\tright\t2026-10-06T22:00 → 2026-10-06T22:00",
+    "history: handwritten\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"Central, heavy, started at rest. Radiates to the left arm.\"",
+    "history: printed\tright\tpmh \"Hypertension, type 2 diabetes\" → \"Hypertension, type 2 diabetes\"",
+    "history: handwritten\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "078.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 4324,
+   "notes": [
+    "name\tright\tPaolo Nobodi → Paolo Nobodi",
+    "record number\tright\tTEST-9264 → TEST-9264",
+    "date of birth\tright\t1964-04-05 → 1964-04-05",
+    "collected\tright\t2026-11-07T21:15 → 2026-11-07T21:15",
+    "history: printed\tright\tpc \"Fever and cough for 5 days\" → \"Fever and cough for 5 days\"",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\tright\tpmh \"Hypertension, type 2 diabetes\" → \"Hypertension, type 2 diabetes\"",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: printed\tright\tallergies \"Trimethoprim (swelling)\" → \"Trimethoprim (swelling)\"",
+    "history: printed\tright\tsocial \"Office worker. Non-smoker.\" → \"Office worker. Non-smoker.\"",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: handwritten\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "079.jpg",
+   "layout": "colon",
+   "condition": "clean",
+   "ms": 4615,
+   "notes": [
+    "name\tright\tAnjali Samplewala → Anjali Samplewala",
+    "record number\tright\tTEST-9209 → TEST-9209",
+    "date of birth\tright\t1981-01-20 → 1981-01-20",
+    "collected\tright\t2026-12-02T20:00 → 2026-12-02T20:00",
+    "history: handwritten\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen faint",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\tright\tallergies \"No known drug allergies\" → \"No known drug allergies\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "080.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 7678,
+   "notes": [
+    "name\tright\tWen Pretendson → Wen Pretendson",
+    "record number\tright\tTEST-1484 → TEST-1484",
+    "date of birth\tright\t1958-09-26 → 1958-09-26",
+    "collected\tright\t2026-11-17T03:30 → 2026-11-17T03:30",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\"",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\tright\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\""
+   ]
+  },
+  {
+   "file": "081.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 4633,
+   "notes": [
+    "name\tright\tIdris Pretendson → Idris Pretendson",
+    "record number\tright\tTEST-4024 → TEST-4024",
+    "date of birth\tright\t1961-01-28 → 1961-01-28",
+    "collected\tright\t2026-12-04T15:00 → 2026-12-04T15:00",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\tright\tmeds \"None\" → \"None\"",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: printed\tright\tfamily \"Mother has type 2 diabetes\" → \"Mother has type 2 diabetes\"",
+    "history: printed\tright\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\""
+   ]
+  },
+  {
+   "file": "082.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 4983,
+   "notes": [
+    "name\tright\tIdris Nobodi → Idris Nobodi",
+    "record number\tright\tTEST-2737 → TEST-2737",
+    "date of birth\tright\t1944-10-24 → 1944-10-24",
+    "collected\tright\t2026-12-26T02:30 → 2026-12-26T02:30",
+    "history: printed\tright\tpc \"Abdominal pain since yesterday\" → \"Abdominal pain since yesterday\"",
+    "history: printed\tright\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\"",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: handwritten\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Retired teacher. Occasional alcohol.\" → \"\" pen faint",
+    "history: printed\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "083.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 4761,
+   "notes": [
+    "name\tright\tAstrid Pretendson → Astrid Pretendson",
+    "record number\tright\tTEST-6549 → TEST-6549",
+    "date of birth\tright\t1940-06-05 → 1940-06-05",
+    "collected\tright\t2026-12-05T14:00 → 2026-12-05T14:00",
+    "history: handwritten\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen faint",
+    "history: handwritten\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "084.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 5018,
+   "notes": [
+    "name\tright\tWen Samplewala → Wen Samplewala",
+    "record number\tright\tTEST-5788 → TEST-5788",
+    "date of birth\tright\t1979-11-11 → 1979-11-11",
+    "collected\tright\t2026-09-06T12:30 → 2026-09-06T12:30",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: blank\tright\tpmh \"\" → \"\"",
+    "history: printed\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "085.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 5139,
+   "notes": [
+    "name\tright\tAnjali Nobodi → Anjali Nobodi",
+    "record number\tright\tTEST-1911 → TEST-1911",
+    "date of birth\tright\t1944-08-28 → 1944-08-28",
+    "collected\tright\t2026-12-01T15:00 → 2026-12-01T15:00",
+    "history: printed\tright\tpc \"Shortness of breath for 3 days\" → \"Shortness of breath for 3 days\"",
+    "history: printed\tright\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"Productive cough with green sputum. Appetite poor. No recent travel.\"",
+    "history: handwritten\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\tright\tsocial \"Retired teacher. Occasional alcohol.\" → \"Retired teacher. Occasional alcohol.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: handwritten\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "086.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 4889,
+   "notes": [
+    "name\tright\tAnjali Nobodi → Anjali Nobodi",
+    "record number\tright\tTEST-2222 → TEST-2222",
+    "date of birth\tright\t1985-01-03 → 1985-01-03",
+    "collected\tright\t2026-10-16T14:30 → 2026-10-16T14:30",
+    "history: printed\tright\tpc \"Chest pain for 2 hours\" → \"Chest pain for 2 hours\"",
+    "history: printed\tright\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"Started around the umbilicus and moved to the right side. Vomited twice.\"",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen faint",
+    "history: printed\tright\tmeds \"Salbutamol inhaler as needed\" → \"Salbutamol inhaler as needed\"",
+    "history: printed\tright\tallergies \"Penicillin (rash)\" → \"Penicillin (rash)\"",
+    "history: printed\tright\tsocial \"Lives with partner. 20 pack years.\" → \"Lives with partner. 20 pack years.\"",
+    "history: printed\tright\tfamily \"Nothing relevant\" → \"Nothing relevant\"",
+    "history: printed\theld\tobs \"HR 104, BP 138/84, RR 22, SpO2 93%, T 37.9\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "087.jpg",
+   "layout": "colon",
+   "condition": "photo",
+   "ms": 6826,
+   "notes": [
+    "name\tright\tPaolo Samplewala → Paolo Samplewala",
+    "record number\tright\tTEST-4406 → TEST-4406",
+    "date of birth\tright\t1940-10-17 → 1940-10-17",
+    "collected\tright\t2026-09-20T17:00 → 2026-09-20T17:00",
+    "history: handwritten\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: printed\tright\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"Central, heavy, started at rest. Radiates to the left arm.\"",
+    "history: printed\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\tright\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\"",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Lives alone, independent. Never smoked.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\tright\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\""
+   ]
+  },
+  {
+   "file": "088.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 4690,
+   "notes": [
+    "name\tright\tGreta Nobodi → Greta Nobodi",
+    "record number\tright\tTEST-8137 → TEST-8137",
+    "date of birth\tright\t1972-09-24 → 1972-09-24",
+    "collected\tright\t2026-09-20T13:30 → 2026-09-20T13:30",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: handwritten\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" faint"
+   ]
+  },
+  {
+   "file": "089.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 5199,
+   "notes": [
+    "name\tright\tGreta Inventado → Greta Inventado",
+    "record number\tright\tTEST-4962 → TEST-4962",
+    "date of birth\tright\t1962-04-07 → 1962-04-07",
+    "collected\tright\t2026-11-21T05:00 → 2026-11-21T05:00",
+    "history: printed\theld\tpc \"Shortness of breath for 3 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"None\" → \"\" pen",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: printed\theld\tsocial \"Lives with partner. 20 pack years.\" → \"\" pen",
+    "history: handwritten\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "090.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 3206,
+   "notes": [
+    "name\tright\tAnjali Pretendson → Anjali Pretendson",
+    "record number\tright\tTEST-4897 → TEST-4897",
+    "date of birth\tright\t1974-07-11 → 1974-07-11",
+    "collected\tright\t2026-09-15T12:00 → 2026-09-15T12:00",
+    "history: printed\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: printed\theld\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"\" pen faint",
+    "history: printed\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\theld\tmeds \"None\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"Penicillin (rash)\" → \"\" pen faint",
+    "history: printed\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: handwritten\theld\tfamily \"Father had a heart attack at 60\" → \"\" pen faint",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "091.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 4469,
+   "notes": [
+    "name\tright\tIdris Nobodi → Idris Nobodi",
+    "record number\tright\tTEST-5507 → TEST-5507",
+    "date of birth\tright\t1980-07-09 → 1980-07-09",
+    "collected\tright\t2026-11-12T22:00 → 2026-11-12T22:00",
+    "history: printed\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen faint",
+    "history: handwritten\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: printed\theld\tmeds \"Salbutamol inhaler as needed\" → \"\" pen",
+    "history: printed\theld\tallergies \"No known drug allergies\" → \"\" pen",
+    "history: handwritten\theld\tsocial \"Office worker. Non-smoker.\" → \"\" pen",
+    "history: blank\tright\tfamily \"\" → \"\"",
+    "history: printed\theld\tobs \"HR 76, BP 122/70, RR 14, SpO2 99%, T 36.9\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "092.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 4604,
+   "notes": [
+    "name\tright\tSofia Inventado → Sofia Inventado",
+    "record number\tright\tTEST-1285 → TEST-1285",
+    "date of birth\tright\t1997-06-04 → 1997-06-04",
+    "collected\tright\t2026-12-18T04:00 → 2026-12-18T04:00",
+    "history: printed\theld\tpc \"Abdominal pain since yesterday\" → \"\" pen",
+    "history: printed\theld\tstory \"Started around the umbilicus and moved to the right side. Vomited twice.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Hypertension, type 2 diabetes\" → \"\" pen",
+    "history: handwritten\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: handwritten\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "093.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 3517,
+   "notes": [
+    "name\tright\tMarek Nobodi → Marek Nobodi",
+    "record number\tright\tTEST-9482 → TEST-9482",
+    "date of birth\tright\t1980-06-28 → 1980-06-28",
+    "collected\tright\t2026-09-11T04:30 → 2026-09-11T04:30",
+    "history: handwritten\theld\tpc \"Chest pain for 2 hours\" → \"\" pen",
+    "history: handwritten\theld\tstory \"Productive cough with green sputum. Appetite poor. No recent travel.\" → \"\" pen",
+    "history: handwritten\theld\tpmh \"Nil of note\" → \"\" pen",
+    "history: printed\theld\tmeds \"Aspirin 75 mg, bisoprolol 2.5 mg, ramipril 5 mg\" → \"\" pen faint",
+    "history: printed\theld\tallergies \"Penicillin (rash)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: printed\theld\tfamily \"Nothing relevant\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen faint"
+   ]
+  },
+  {
+   "file": "094.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 3890,
+   "notes": [
+    "name\tright\tMarek Inventado → Marek Inventado",
+    "record number\tright\tTEST-3694 → TEST-3694",
+    "date of birth\tright\t1957-09-03 → 1957-09-03",
+    "collected\tright\t2026-09-14T00:00 → 2026-09-14T00:00",
+    "history: handwritten\theld\tpc \"Fever and cough for 5 days\" → \"\" pen faint",
+    "history: printed\theld\tstory \"Gradual onset, worse on lying flat. No chest pain. Sleeping on three pillows.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Ischaemic heart disease, CKD stage 3\" → \"\" pen",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen",
+    "history: printed\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: handwritten\theld\tfamily \"Mother has type 2 diabetes\" → \"\" pen",
+    "history: printed\theld\tobs \"HR 112, BP 104/62, RR 24, SpO2 91%, T 38.6\" → \"\" pen"
+   ]
+  },
+  {
+   "file": "095.jpg",
+   "layout": "colon",
+   "condition": "poor",
+   "ms": 7200,
+   "notes": [
+    "name\tright\tWen Pretendson → Wen Pretendson",
+    "record number\tright\tTEST-7948 → TEST-7948",
+    "date of birth\tright\t1988-01-18 → 1988-01-18",
+    "collected\tright\t2026-10-10T19:15 → 2026-10-10T19:15",
+    "history: printed\theld\tpc \"Fever and cough for 5 days\" → \"\" pen",
+    "history: printed\theld\tstory \"Central, heavy, started at rest. Radiates to the left arm.\" → \"\" pen",
+    "history: printed\theld\tpmh \"Asthma since childhood\" → \"\" pen",
+    "history: printed\theld\tmeds \"Amlodipine 5 mg once daily, metformin 500 mg twice daily\" → \"\" pen",
+    "history: handwritten\theld\tallergies \"Trimethoprim (swelling)\" → \"\" pen",
+    "history: blank\tright\tsocial \"\" → \"\"",
+    "history: handwritten\theld\tfamily \"Father had a heart attack at 60\" → \"\" pen faint",
+    "history: printed\theld\tobs \"HR 88, BP 152/90, RR 16, SpO2 98%, T 36.7\" → \"\" pen faint"
+   ]
+  }
+ ]
+}
